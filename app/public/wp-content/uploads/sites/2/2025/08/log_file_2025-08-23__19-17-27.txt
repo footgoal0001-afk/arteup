@@ -1,0 +1,78 @@
+
+---Downloaded files---
+The import files for: Second demo were successfully downloaded!
+Initial max execution time = 1200
+Files info:
+Site URL = http://qa.arteup.local
+Data file = /Users/admin/LOCAL/arteup/app/public/wp-content/uploads/sites/2/2025/08/demo-content-import-file_2025-08-23__19-17-27.xml
+Widget file = /Users/admin/LOCAL/arteup/app/public/wp-content/uploads/sites/2/2025/08/demo-widgets-import-file_2025-08-23__19-17-27.json
+Customizer file = not defined!
+Redux files:
+not defined!
+
+------
+New AJAX call!
+
+
+------
+New AJAX call!
+
+
+------
+New AJAX call!
+
+
+------
+New AJAX call!
+
+
+---pt-ocdi/before_widgets_import---
+
+
+---Importing widgets---
+Sidebar : 
+
+WPQA - Buttons - Ask question - Imported
+WPQA - Stats - No Title - Imported
+WPQA - Tabs - Tabs - Imported
+WPQA - Related Questions or Posts - Related Questions - Imported
+activities-widget - Recent Activities - Site does not support widget
+WPQA - Users - Top Members - Imported
+Tag Cloud - Trending Tags - Imported
+
+widgets : Sidebar does not exist in theme (moving widget to Inactive)
+
+widget_counter - Social Statistics - Site does not support widget
+WPQA - Login - Login - Imported to Inactive
+notifications-widget - Notifications - Site does not support widget
+Discy - Facebook - Facebook - Imported to Inactive
+WPQA - Signup - Signup - Imported to Inactive
+WPQA - Stats - Stats - Imported to Inactive
+Discy - Subscribe - Subscribe - Imported to Inactive
+twitter-widget - Latest Tweets - Site does not support widget
+Discy - Video - Video - Imported to Inactive
+
+footer_1c_sidebar : Sidebar does not exist in theme (moving widget to Inactive)
+
+Discy - About - empty - Imported to Inactive
+
+footer_2c_sidebar : Sidebar does not exist in theme (moving widget to Inactive)
+
+Navigation Menu - About Us - Imported to Inactive
+
+footer_3c_sidebar : Sidebar does not exist in theme (moving widget to Inactive)
+
+Navigation Menu - Legal Stuff - Imported to Inactive
+
+footer_4c_sidebar : Sidebar does not exist in theme (moving widget to Inactive)
+
+Navigation Menu - Help - Imported to Inactive
+
+footer_5c_sidebar : Sidebar does not exist in theme (moving widget to Inactive)
+
+Discy - Social media - Follow - Imported to Inactive
+
+
+
+---pt-ocdi/after_import---
+

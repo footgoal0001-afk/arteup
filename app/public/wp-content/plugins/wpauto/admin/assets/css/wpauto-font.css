@@ -1,0 +1,253 @@
+@font-face {
+  font-family: 'wpauto';
+  src:  url('../fonts/wpauto.eot?vvsgqf');
+  src:  url('../fonts/wpauto.eot?vvsgqf#iefix') format('embedded-opentype'),
+    url('../fonts/wpauto.ttf?vvsgqf') format('truetype'),
+    url('../fonts/wpauto.woff?vvsgqf') format('woff'),
+    url('../fonts/wpauto.svg?vvsgqf#wpauto') format('svg');
+  font-weight: normal;
+  font-style: normal;
+  font-display: block;
+}
+
+[class^="aip-"], [class*=" aip-"] {
+  /* use !important to prevent issues with browser extensions that change fonts */
+  font-family: 'wpauto' !important;
+  speak: never;
+  font-style: normal;
+  font-weight: normal;
+  font-variant: normal;
+  text-transform: none;
+  line-height: 1;
+
+  /* Better Font Rendering =========== */
+  -webkit-font-smoothing: antialiased;
+  -moz-osx-font-smoothing: grayscale;
+}
+
+.aip-crown:before {
+  content: "\e94a";
+}
+.aip-openrouter:before {
+  content: "\e949";
+}
+.aip-auto:before {
+  content: "\e945";
+}
+.aip-seo-settings:before {
+  content: "\e946";
+}
+.aip-ai:before {
+  content: "\e947";
+}
+.aip-meta:before {
+  content: "\e948";
+}
+.aip-letter-i:before {
+  content: "\e944";
+}
+.aip-spinner:before {
+  content: "\e941";
+}
+.aip-communication-skills:before {
+  content: "\e942";
+}
+.aip-tornado:before {
+  content: "\e943";
+}
+.aip-pixabay:before {
+  content: "\e93d";
+}
+.aip-image-gallery:before {
+  content: "\e93e";
+}
+.aip-chatgpt:before {
+  content: "\e93f";
+}
+.aip-free:before {
+  content: "\e940";
+}
+.aip-corner:before {
+  content: "\e93c";
+  color: #fff;
+}
+.aip-element-4:before {
+  content: "\e93b";
+}
+.aip-status-up:before {
+  content: "\e939";
+}
+.aip-setting-2:before {
+  content: "\e93a";
+}
+.aip-language:before {
+  content: "\e938";
+}
+.aip-play1:before {
+  content: "\e934";
+}
+.aip-image1:before {
+  content: "\e935";
+}
+.aip-cms:before {
+  content: "\e936";
+}
+.aip-dashboard:before {
+  content: "\e937";
+}
+.aip-trash:before {
+  content: "\e933";
+}
+.aip-play:before {
+  content: "\e932";
+}
+.aip-logo-icon:before {
+  content: "\e931";
+}
+.aip-add-square:before {
+  content: "\e928";
+}
+.aip-arrow-square-down:before {
+  content: "\e929";
+}
+.aip-category-2:before {
+  content: "\e92a";
+}
+.aip-command-square:before {
+  content: "\e92b";
+}
+.aip-document:before {
+  content: "\e92c";
+}
+.aip-import:before {
+  content: "\e92d";
+}
+.aip-key:before {
+  content: "\e92e";
+}
+.aip-setting:before {
+  content: "\e92f";
+}
+.aip-shop:before {
+  content: "\e930";
+}
+.aip-log:before {
+  content: "\e927";
+}
+.aip-right-arrow:before {
+  content: "\e907";
+}
+.aip-left-arrow:before {
+  content: "\e926";
+}
+.aip-down-arrow:before {
+  content: "\e924";
+}
+.aip-up-arrow:before {
+  content: "\e925";
+}
+.aip-deepl:before {
+  content: "\e923";
+}
+.aip-windows:before {
+  content: "\e922";
+}
+.aip-feeds:before {
+  content: "\e921";
+}
+.aip-google-translate:before {
+  content: "\e91f";
+}
+.aip-rewriter:before {
+  content: "\e920";
+}
+.aip-shield:before {
+  content: "\e91e";
+}
+.aip-import-export:before {
+  content: "\e91a";
+}
+.aip-settings:before {
+  content: "\e91b";
+}
+.aip-add-campaign:before {
+  content: "\e91c";
+}
+.aip-campaign:before {
+  content: "\e91d";
+}
+.aip-amazon:before {
+  content: "\e918";
+}
+.aip-html5:before {
+  content: "\e919";
+}
+.aip-search:before {
+  content: "\e914";
+}
+.aip-eye:before {
+  content: "\e915";
+}
+.aip-gallery:before {
+  content: "\e916";
+}
+.aip-na:before {
+  content: "\e917";
+}
+.aip-open-ai:before {
+  content: "\e913";
+}
+.aip-google-news:before {
+  content: "\e912";
+}
+.aip-layout-media-center:before {
+  content: "\e910";
+}
+.aip-layout-grid2-thumb:before {
+  content: "\e911";
+}
+.aip-harddrive:before {
+  content: "\e90e";
+}
+.aip-harddrives:before {
+  content: "\e90f";
+}
+.aip-check:before {
+  content: "\e90c";
+}
+.aip-check-box:before {
+  content: "\e90d";
+}
+.aip-filter:before {
+  content: "\e901";
+}
+.aip-paragraph:before {
+  content: "\e902";
+}
+.aip-image:before {
+  content: "\e903";
+}
+.aip-text:before {
+  content: "\e904";
+}
+.aip-link:before {
+  content: "\e905";
+}
+.aip-cart:before {
+  content: "\e906";
+}
+.aip-download:before {
+  content: "\e908";
+}
+.aip-close:before {
+  content: "\e909";
+}
+.aip-layout-list:before {
+  content: "\e90a";
+}
+.aip-layout-grid:before {
+  content: "\e90b";
+}
+.aip-arrow-right:before {
+  content: "\e900";
+}

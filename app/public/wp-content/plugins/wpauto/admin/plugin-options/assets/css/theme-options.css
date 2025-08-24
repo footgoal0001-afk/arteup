@@ -1,0 +1,856 @@
+/* Tab Styles */
+.wpauto-admin-content-wrap {
+    background: #fff;
+}
+.wpauto-inner-wrap {
+    margin-top: 35px;
+}
+.wpauto-tab {
+    display: block;
+    overflow: hidden;
+	background-color: #F1F4FA;
+}
+.wpauto-tab-list {
+    width: 80%;
+    padding: 8px;
+    margin: 0 auto;
+}
+.wpauto-customizer-select-field {
+    width: 200px;
+    margin-top: 20px;
+	display: block;
+}
+.wpauto-customizer-text-field {
+    max-width: 50%;
+    display: block;
+}
+.wpauto-customizer-textarea-field {
+    height: 200px !important;
+    max-width: 50%;
+    display: block;
+}
+span.description.customize-control-description {
+    display: block;
+    margin: 0;
+    padding: 10px 0;
+}
+ul.tablinks-list {
+    display: block;
+    -ms-flex-line-pack: center;
+    align-content: center;
+    -webkit-box-pack: justify;
+    -ms-flex-pack: justify;
+    justify-content: space-between;
+    border-radius: 10px;
+    margin: 0 !important;
+}
+.wpauto-tab-list .tablinks > span {
+    font-size: 16px;
+    font-weight: 500;
+    color: #041137;
+    display: -webkit-box;
+    display: -ms-flexbox;
+    display: flex;
+    -webkit-box-align: center;
+    -ms-flex-align: center;
+    align-items: center;
+    padding: 9px 27px;
+    border-radius: 8px;
+	transition: all ease 0.35s;
+	cursor: pointer;
+}
+.wpauto-tab-list .tablinks > span i {
+    margin-right: 10px;
+}
+.wpauto-tab-list .tablinks:hover > span,
+.wpauto-tab-list .tablinks.active > span {
+	color: #ff415c;
+    background: #ffffff;
+    -webkit-box-shadow: 0px 6px 6px rgb(53 66 134 / 10%);
+    box-shadow: 0px 6px 6px rgb(53 66 134 / 10%);
+}
+.wpauto-tab .tab-hide {
+	display: none;
+}
+.wpauto-tab .tab-hide.active {
+    display: block;
+}
+.wpauto-tab .customize-control-description {
+    display: block;
+    margin-bottom: 15px;
+    color: #5c5b5b;
+    line-height: 1.7;
+    letter-spacing: 0px;
+    font-weight: 400;
+    font-style: normal;
+    font-size: 15px;
+}
+.wpauto-tab .customize-control-title {
+    display: block;
+    margin-bottom: 8px;
+    color: #000;
+    line-height: 30px;
+    letter-spacing: 0px;
+    font-weight: 700;
+    font-style: normal;
+    font-size: 18px;
+}
+.wpauto-tab-contents {
+    background: #ffffff;
+    border-radius: 5px;
+    -webkit-box-shadow: 0px 1px 2px rgb(23 57 97 / 10%);
+    box-shadow: 0px 1px 2px rgb(23 57 97 / 10%);
+    padding: 25px 45px;
+}
+.wpauto-tab .tabcontent .wpauto-control:first-child:not(.label-control) {
+    padding-top: 0;
+}
+.wpauto-control:last-child {
+    margin-bottom: 0;
+    border-bottom: 0;
+    padding-bottom: 0;
+}
+#maintenance-general-tab .wpauto-control {
+    border-bottom: 0;
+}
+ul.link-colors-list, ul.wp-border-list, ul.wp-dimensions-list, ul.wp-width-height-list, ul.wp-multi-check-list,
+.wp-picker-container .wp-color-result.button {
+    margin: 0;
+}
+.wp-picker-container .wp-color-result.button {
+    vertical-align: middle;
+    height: 30px;
+    border-color: #e1e1e1;
+}
+.wp-picker-container .wp-color-result.button:focus {
+    border-color: #e1e1e1;
+    outline: #e1e1e1;
+    box-shadow: none;
+}
+.wp-picker-container input[type=text].wp-color-picker {
+    height: 30px;
+}
+.wp-color-result-text {
+    height: 28px;
+    line-height: 28px;
+    font-size: 13px;
+}
+.wpauto-image-upload-field {
+    margin-top: 10px;
+}
+.wp-picker-input-wrap .button.wp-picker-clear {
+    height: 30px;
+}
+
+#site-typo-settings .wpauto-control label.customize-control-title,
+#heading-typo-settings .wpauto-control label.customize-control-title {
+    background: #F0F0F1;
+    padding: 16px 25px;
+    margin-bottom: 15px;
+}
+#site-typo-settings .wpauto-control, #heading-typo-settings .wpauto-control {
+    padding-top: 0;
+    padding-bottom: 50px;
+}
+#site-typo-settings .wpauto-control:last-child, #heading-typo-settings .wpauto-control:last-child {
+    padding-bottom: 0px;
+}
+/* Fields Styles */
+.wpauto-customizer-text-field {
+    width: 100%;
+}
+.wpauto-customizer-text-field, .wpauto-customizer-textarea-field {
+    width: 100%;
+}
+.wpauto-customizer-textarea-field {
+    height: 300px;
+    border-color: #e1e1e1;
+    margin-top: 15px;
+}
+input[type=text] {
+    border-color: #e1e1e1;
+    height: 44px;
+    line-height: 44px;
+}
+.wpauto-customizer-ajax-hid-wrap {
+    height: 0;
+    overflow: hidden;
+}
+select option.bold-font {
+    font-weight: bold;
+    margin-top: 20px;
+}
+ul.wp-fonts-fields-list {
+    display: block;
+    margin: 0 -15px;
+    margin-bottom: -6px;
+}
+ul.wp-fonts-fields-list > li > span {
+    position: absolute;
+    top: 0;
+    color: #999999;
+    font-size: 12px;
+    line-height: 1.4;
+}
+ul.wp-fonts-fields-list > li {
+    display: inline-block;
+    width: 33%;
+    position: relative;
+    padding-left: 15px;
+    padding-right: 15px;
+    padding-top: 23px;
+    margin-bottom: 15px;
+}
+ul.wp-fonts-fields-list > li > input, ul.wp-fonts-fields-list > li > select {
+    width: 100%;
+    height: 28px;
+    border-color: #e1e1e1;
+}
+ul.wp-fonts-fields-list > li > span.wp-font-abs-units {
+    right: 33px;
+    top: 45%;
+    line-height: 25px;
+    height: 28px;
+    padding: 0 5px;
+    background: #eee;
+}
+.wp-core-ui select {
+    border-color: #e1e1e1;
+    height: 35px;
+}
+.wpauto-image-upload-field .img-place img.wpauto-bg-img {
+    max-height: 100px;
+    margin: 10px 0;
+}
+ul.wp-border-list,
+ul.wp-dimensions-list,
+ul.link-colors-list,
+ul.wp-radio-image-list,
+ul.wp-width-height-list {
+    display: block;
+}
+.wp-border-list > li,
+.wp-dimensions-list > li,
+.link-colors-list > li,
+.wp-radio-image-list > li,
+.wp-width-height-list > li {
+    display: inline-block;
+    position: relative;
+	vertical-align: top;
+    margin-bottom: 0;
+    margin-right: 10px;
+}
+.wp-picker-container .wp-color-result.button {
+    padding: 0 0 0 28px;
+}
+.wp-border-list input.wp-border-field,
+.wp-dimensions-list input.wp-dimensions-field,
+.wp-width-height-list input.wp-wh-field {
+    width: 70px;
+    display: block;
+    padding-right: 0;
+    border-color: #e1e1e1;
+    height: 28px;
+    margin-bottom: 10px;
+    min-height: 28px;
+    font-size: 14px;
+}
+.wp-border-list select {
+    height: 28px;
+}
+input::-webkit-outer-spin-button, input::-webkit-inner-spin-button {
+    display: block;
+    opacity: 1;
+}
+.wp-fonts-fields input::-webkit-outer-spin-button, .wp-fonts-fields input::-webkit-inner-spin-button {
+    height: 42px;
+}
+input::-webkit-outer-spin-button, input::-webkit-inner-spin-button {
+    height: 36px;
+}
+ul.wp-fonts-fields-list > li > input {
+    padding-right: 0;
+}
+span.wp-border-info, span.wp-dimensions-info, span.wp-color-info, span.wp-radio-info, span.wp-wh-info {
+    color: #7f7c7c;
+    font-size: 11px;
+    margin-left: 0px;
+    text-align: center;
+    display: block;
+    line-height: 15px;
+    margin-top: 5px;
+    font-weight: 500;
+}
+ul.wp-radio-image-list {
+    margin-bottom: 0;
+}
+ul.wp-radio-image-list li {
+    margin-bottom: 20px;
+}
+ul.wp-radio-image-list img {
+    max-width: 150px;
+}
+span.field-seperator {
+    display: block;
+    height: 1px;
+    border-top: solid 0px #e1e1e1;
+}
+span.field-seperator.seperator-before {
+	margin-bottom: 0px;
+}
+span.field-seperator.seperator-after {
+	margin-top: 0px;
+}
+.wpauto-image-upload-field .img-place img {
+    max-width: 30%;
+    background: #dbdbdb;
+    padding: 17px 20px;
+}
+/* Check Box Styles */
+ul.wp-multi-check-list {
+    list-style: none;
+    padding: 0;
+}
+ul.wp-multi-check-list li{
+	display: inline-block;
+    position: relative;
+	margin: 0 2px 2px 2px;
+}
+ul.wp-multi-check-list li label{
+    display: inline-block;
+    background-color: rgba(255, 255, 255, .9);
+    border: 2px solid rgba(139, 139, 139, .3);
+    color: #adadad;
+    border-radius: 6px;
+    white-space: nowrap;
+    margin: 3px 0px;
+    -webkit-touch-callout: none;
+    -webkit-user-select: none;
+    -moz-user-select: none;
+    -ms-user-select: none;
+    user-select: none;
+    -webkit-tap-highlight-color: transparent;
+    transition: all .2s;
+}
+ul.wp-multi-check-list li label {
+    padding: 8px 12px;
+    cursor: pointer;
+}
+ul.wp-multi-check-list li input[type="checkbox"]:checked + label {
+    border: 2px solid #ff415c;
+    background-color: #ff415c;
+    color: #fff;
+    transition: all .2s;
+}
+ul.wp-multi-check-list li input[type="checkbox"] {
+	display: block;
+    width: 100%;
+    height: 40px;
+    top: 6px;
+}
+ul.wp-multi-check-list li input[type="checkbox"] {
+  position: absolute;
+  opacity: 0;
+}
+ul.wp-multi-check-list li input[type="checkbox"]:focus + label {
+  border: 2px solid #e9a1ff;
+}
+
+/* Radio Image Field */
+span.wp-radio-image-field {
+    display: block;
+    margin: 0 2px 2px;
+	position: relative;
+}
+ul.wp-radio-image-list li > input {
+    position: absolute;
+    height: 100%;
+    width: 100%;
+    opacity: 0;
+	z-index: 1;
+}
+ul.wp-radio-image-list li input[type="radio"]:checked + span:after {
+    content: "\f15e";
+    position: absolute;
+    font-family: dashicons;
+    left: 0;
+    text-align: center;
+    right: 0;
+    margin: 0 auto;
+    top: 50%;
+    transform: translateY(-50%);
+    font-size: 28px;
+}
+ul.wp-radio-image-list li input[type="radio"]:checked + span:before {
+    content: "";
+    position: absolute;
+    height: 100%;
+    width: 100%;
+    left: 0;
+    top: 0;
+    background: rgba(255,255,255,0.8);
+}
+ul.wp-width-height-list li > input {
+    display: block;
+}
+
+/* header */
+.wpauto-tab div#header-general ul.wp-radio-image-list li img,
+.wpauto-tab div#site-general-settings ul.wp-radio-image-list li img,
+.wpauto-tab div#footer-general ul.wp-radio-image-list li img,
+.wpauto-tab div#footer-insta ul.wp-radio-image-list li img,
+.wpauto-tab div#footer-widgets ul.wp-radio-image-list li img,
+.wpauto-tab div#copyright-section ul.wp-radio-image-list li img {
+    max-width: 120px;
+}
+
+/* Toggle Field */
+.wpauto-switch {
+	position: relative;
+	display: inline-block;
+	width: 60px;
+	height: 34px;
+}
+.wpauto-switch input {
+    opacity: 0;
+    width: 100%;
+    height: 100%;
+    position: absolute;
+    left: 0;
+    top: 4px;
+    z-index: 1;
+}
+.wpauto-switch .slider {
+  position: absolute;
+  cursor: pointer;
+  top: 0;
+  left: 0;
+  right: 0;
+  bottom: 0;
+  background-color: #ccc;
+  -webkit-transition: .4s;
+  transition: .4s;
+}
+.wpauto-switch .slider:before {
+  position: absolute;
+  content: "";
+  height: 26px;
+  width: 26px;
+  left: 4px;
+  bottom: 4px;
+  background-color: white;
+  -webkit-transition: .4s;
+  transition: .4s;
+}
+.wpauto-switch input:checked + .slider {
+  background-color: #2196F3;
+}
+.wpauto-switch input:focus + .slider {
+  box-shadow: 0 0 1px #2196F3;
+}
+.wpauto-switch input:checked + .slider:before {
+  -webkit-transform: translateX(26px);
+  -ms-transform: translateX(26px);
+  transform: translateX(26px);
+}
+.wpauto-switch .slider.round {
+  border-radius: 34px;
+}
+.wpauto-switch .slider.round:before {
+  border-radius: 50%;
+}
+
+/* Drag and Drop Field */
+ul.wpauto-dd-items {
+    display: block;
+    padding: 10px;
+    border: dashed 3px #e3e3e3;
+    background: #f7f7f7;
+}
+ul.wpauto-dd-items > li {
+    display: inline-block;
+    padding: 10px 16px;
+    margin: 2px;
+    background: #1c0a7a;
+    font-size: 12px;
+    color: #fff;
+    border-radius: 2px;
+	margin-bottom: 10px;
+    margin-top: 10px;
+	cursor: grab;
+}
+ul.wpauto-dd-items > li.ui-sortable-helper {
+	cursor: grabbing;
+}
+.wpauto-dd-items > li {
+    position: relative;
+}
+.wpauto-dd-items .drag-drop-custom-value {
+    position: absolute;
+    left: 50%;
+    top: -30px;
+    transform: translateX(-50%);
+    opacity: 0;
+    visibility: hidden;
+}
+.wpauto-dd-items .drag-drop-custom-value.active {
+    opacity: 1;
+    visibility: visible;
+}
+ul.wpauto-dd-items > li > i {
+    display: block;
+    text-align: center;
+    margin: -16px;
+    padding: 20px;
+}
+.drag-drop-custom-value.active:after {
+    width: 0;
+    bottom: -4px;
+    left: 50%;
+    height: 0;
+    position: absolute;
+    content: "";
+    border-left: 6px solid transparent;
+    border-right: 6px solid transparent;
+    border-top: 6px solid #fff;
+    transform: translateX(-50%);
+}
+
+/* Background Field Styles */
+.wp-backgrounds-fields > * {
+    display: inline-block;
+    width: 30%;
+	margin-bottom: 10px;
+}
+.wp-backgrounds-fields > *.wpauto-image-upload-field {
+    display: block;
+    width: 100%;
+}
+.wpauto-control.label-control > label {
+    font-weight: bold;
+    margin-bottom: 0;
+}
+button.option-btn-fixed {
+    position: fixed;
+    top: 50px;
+}
+/*Import/Export Styles*/
+textarea#customize-import-value-box {
+    width: 100%;
+}
+
+
+/* Custom Styles */
+a.wpauto-save-settings,
+a.wpauto-sticky-btn {
+    border-radius: 3px;
+    background-color: #ff415c;
+    background-image: -moz-linear-gradient( 174deg, #c21830 0%, #ff415c 100% );
+    background-image: -webkit-linear-gradient( 174deg, #c21830 0%, #ff415c 100% );
+    background-image: -ms-linear-gradient( 174deg, #c21830 0%, #ff415c 100% );
+    width: 200px;
+    height: 50px;
+    line-height: 2.5;
+    text-align: center;
+    transition: all 300ms ease-in-out;
+    color: #fff;
+    padding: 14px 20px;
+    border: none;
+    box-shadow: none;
+    font-size: 14px;
+    height: auto;
+    text-transform: uppercase;
+    text-shadow: none;
+    letter-spacing: 0.05em;
+    text-decoration: none;       
+}
+.wpauto-sticky-meta-btn .wpauto-sticky-btn {
+    background-image: -moz-linear-gradient( 29deg, #c21830 0%, #ff415c 100% );
+    background-image: -webkit-linear-gradient( 29deg, #c21830 0%, #ff415c 100% );
+    background-image: -ms-linear-gradient( 29deg, #c21830 0%, #ff415c 100% );
+}
+a.wpauto-save-settings {
+	right: -98px;
+	position: fixed; 
+}
+a.wpauto-sticky-btn > i {
+    background: #fff;
+    border-radius: 50%;
+    height: 30px;
+    width: 30px;
+    display: inline-block;
+    line-height: 30px;
+    color: #111;
+    margin-left: 13px;
+    font-size: 16px;
+	text-align: center;
+}
+.wpauto-sticky-meta-btn > a.loading i {
+    animation-name: wpauto-spin;
+    animation-duration: 5000ms;
+    animation-iteration-count: infinite;
+    animation-timing-function: linear;
+}
+.wpauto-admin-content-wrap.overlay-active {
+    position: relative;
+}
+.wpauto-admin-content-wrap.overlay-active:before {
+    content: "";
+    position: absolute;
+    height: 100%;
+    width: 100%;
+    top: 0;
+    left: 0;
+	z-index: 99;
+    background: rgba(255,255,255,0.8);
+}
+.wpauto-sticky-meta-btn {
+	position: fixed;
+    left: 0;
+    right: auto;
+    top: auto;
+    bottom: 25%;
+    z-index: 999;
+    text-align: right;
+    transform: translateX(calc(-100% + 60px));
+}
+.wpauto-sticky-meta-btn > a {
+    display: none;
+    margin-bottom: 10px;
+    text-align: right;
+	padding-left: 5px;
+	transition: all ease 0.35s;
+}
+.wpauto-sticky-meta-btn > a:hover {
+    transform: translateX(calc(100% - 60px) );
+}
+a.wpauto-save-settings > span {
+    display: inline-block;
+    vertical-align: middle;
+	line-height: 14px;
+    margin-right: 10px;
+    height: 30px;
+    width: 14px;
+    font-size: 14px;
+}
+a.wpauto-save-settings.processing > span {
+	animation-name: wpauto-spin;
+	animation-duration: 5000ms;
+	animation-iteration-count: infinite;
+	animation-timing-function: linear; 
+}
+a.wpauto-save-settings.success > span:before {
+	content: "\f15e";
+}
+a.wpauto-save-settings:hover {
+    right: 0;
+}
+@keyframes wpauto-spin {
+    from {
+        transform:rotate(0deg);
+    }
+    to {
+        transform:rotate(360deg);
+    }
+}
+.wpauto-tab {
+    display: flex;
+}
+.postbox .inside {
+    padding: 0 !important;
+	margin: 0 !important;
+}
+#wpauto-meta-boxes ul.tablinks-list li {
+    -webkit-box-align: center;
+    -ms-flex-align: center;
+    align-items: center;
+    border-bottom: 2px solid rgb(205 209 215 / 60%);
+    background: #ff415c;
+    color: #fff;
+    cursor: pointer;
+    font-weight: 500;
+    display: -webkit-box;
+    display: -ms-flexbox;
+    display: flex;
+    font-size: 16px;
+    -webkit-box-pack: justify;
+    -ms-flex-pack: justify;
+    justify-content: space-between;
+    padding: 16px 24px 16px 26px;
+    -webkit-transition: 0.8s all ease;
+    -o-transition: 0.8s all ease;
+    transition: 0.8s all ease;
+    margin-bottom: 0 !important;
+}
+
+.wpauto-tab-contents {
+    background-color: #fff;
+    -webkit-box-shadow: rgb(100 100 111 / 20%) 0px 7px 29px 0px;
+    box-shadow: rgb(100 100 111 / 20%) 0px 7px 29px 0px;
+    margin-left: 20px;
+    padding: 0 25px 25px;
+    width: 80%;
+}
+#wpauto-meta-boxes ul.tablinks-list {
+    justify-content: center;
+}
+
+/* Popup Styles */
+.mfp-content .tabcontent {
+    background: #ffffff;
+    padding: 60px;
+    text-align: left;
+    max-width: 50%;
+    margin: 40px auto;
+    position: relative;
+    border-radius: 5px;
+}
+a.wpauto-save-individual-settings.btn-primary {
+    background: #ff415c;
+    color: #ffffff;
+    border-color: #ff415c;
+    padding: 10px 20px;
+    border-radius: 5px;
+    font-size: 14px;
+    font-weight: 500;
+    vertical-align: middle;
+    display: inline-block;
+    margin-top: 20px;
+}
+.wpauto-control {
+    padding: 20px 0;
+}
+.wpauto-control .customize-control-title {
+    font-size: 15px;
+    font-weight: 500;
+}
+.checkbox_switch {
+	display: flex;
+    vertical-align: middle;
+    align-items: center;
+}
+.checkbox_switch .customize-control-title {
+	margin-right: 10px;
+}	
+.wpauto-control .customize-control-description {
+    font-size: 14px;
+    font-weight: 400;
+    align-items: center;
+    vertical-align: middle;
+	margin-left: 10px;
+}
+.wpauto-control h3.customize-control-title {
+    font-size: 18px;
+    font-weight: 700;
+}
+.wpauto-control img.label-img {
+    text-align: center;
+    margin: 0 auto 20px;
+    display: block;
+    max-width: 150px;
+}
+.wpauto-control.label-control.notice-label span {
+    display: block;
+    margin-left: 0 !important;
+}
+.wpauto-control.label-control.setting-title {
+    padding: 0;
+    margin-bottom: 10px;
+}
+
+/* Checkbox Styles */
+.wpauto-checkbox {
+	--background: #fff;
+	--border: #d1d6ee;
+	--border-hover: #bbc1e1;
+	--border-active: #ff415c;
+	--tick: #fff;
+	position: relative;
+	margin-right: 15px;
+}
+.wpauto-checkbox input, .wpauto-checkbox svg {
+	width: 25px;
+	height: 25px;
+	display: block;
+}
+.wpauto-checkbox input {
+	-webkit-appearance: none;
+	-moz-appearance: none;
+	position: relative;
+	outline: none;
+	background: var(--background);
+	border: none;
+	margin: 0;
+	padding: 0;
+	cursor: pointer;
+	border-radius: 4px;
+	transition: box-shadow 0.3s;
+	box-shadow: inset 0 0 0 var(--s, 1px) var(--b, var(--border));
+}
+.wpauto-checkbox input:hover {
+	--s: 2px;
+	--b: var(--border-hover);
+}
+.wpauto-checkbox input:checked {
+	--b: var(--border-active);
+}
+.wpauto-checkbox svg {
+	pointer-events: none;
+	fill: none;
+	stroke-width: 2px;
+	stroke-linecap: round;
+	stroke-linejoin: round;
+	stroke: var(--stroke, var(--border-active));
+	position: absolute;
+	top: 0;
+	left: 0;
+	width: 25px;
+	height: 25px;
+	transform: scale(var(--scale, 1)) translateZ(0);
+}
+.wpauto-checkbox.path input:checked {
+	--s: 2px;
+	transition-delay: 0.4s;
+}
+.wpauto-checkbox.path input:checked + svg {
+	--a: 16.1 86.12;
+	--o: 102.22;
+}
+.wpauto-checkbox.path svg {
+	stroke-dasharray: var(--a, 86.12);
+	stroke-dashoffset: var(--o, 86.12);
+	transition: stroke-dasharray 0.6s, stroke-dashoffset 0.6s;
+}
+.wpauto-checkbox input:focus {
+    box-shadow: inset 0 0 0 var(--s, 1px) var(--b, var(--border));
+}
+.wpauto-checkbox input[type=checkbox]:checked::before {
+    content: "";
+}
+.wpauto-checkbox-wrap {
+    display: flex;
+}
+.wpauto-checkbox-wrap > * {
+    line-height: 25px;
+}
+.wpauto-control .customize-control-description span {
+    font-size: 16px;
+    font-weight: 500;
+}
+.curl-cmd {
+    background-color: #FFFBCC;
+    border: 1px solid #E6DB55;
+    color: #555555;
+    width: 97%;
+    padding: 12px;
+    margin-top: 15px;
+}
+
+/* Welcome Page Styles */
+.wpb-container {
+    max-width: 90%;
+    margin: 0 auto;
+}
+.wpb-flex {
+	display: flex;
+}	

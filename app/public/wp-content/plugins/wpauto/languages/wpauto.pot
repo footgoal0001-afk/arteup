@@ -1,0 +1,873 @@
+msgid ""
+msgstr ""
+"Project-Id-Version: WPAuto\n"
+"POT-Creation-Date: 2025-04-15 18:52+0530\n"
+"PO-Revision-Date: 2025-04-15 18:52+0530\n"
+"Last-Translator: \n"
+"Language-Team: pluginnetwork\n"
+"Language: en_US\n"
+"MIME-Version: 1.0\n"
+"Content-Type: text/plain; charset=UTF-8\n"
+"Content-Transfer-Encoding: 8bit\n"
+"Plural-Forms: nplurals=2; plural=(n != 1);\n"
+"X-Generator: Poedit 3.2\n"
+"X-Poedit-Basepath: .\n"
+"X-Poedit-SourceCharset: UTF-8\n"
+"X-Poedit-KeywordsList: __;_e;__ngettext:1,2;_n:1,2;__ngettext_noop:1,2;"
+"_n_noop:1,2;_c;_nc:4c,1,2;_x:1,2c;_nx:4c,1,2;_nx_noop:4c,1,2;_ex:1,2c;"
+"esc_attr__;esc_attr_e;esc_attr_x:1,2c;esc_html__;esc_html_e;esc_html_x:1,2c\n"
+"X-Poedit-SearchPath-0: .\n"
+
+#: admin/class.admin-menu.php:91 admin/class.admin-menu.php:92
+#: admin/parts/header.php:21
+msgid "WPAuto"
+msgstr ""
+
+#: admin/class.admin-menu.php:103 admin/class.admin-menu.php:104
+#: admin/parts/header.php:24
+msgid "Dashboard"
+msgstr ""
+
+#: admin/class.admin-menu.php:113 admin/class.admin-menu.php:114
+#: admin/parts/header.php:25
+msgid "All Campaigns"
+msgstr ""
+
+#: admin/class.admin-menu.php:126 admin/class.admin-menu.php:127
+#: admin/parts/header.php:27 seo/admin/plugin-options/config.php:119
+msgid "SEO"
+msgstr ""
+
+#: admin/class.admin-menu.php:136 admin/class.admin-menu.php:137
+#: admin/parts/header.php:28
+msgid "Settings"
+msgstr ""
+
+#: admin/class.admin-menu.php:146 admin/class.admin-menu.php:147
+#: admin/pages/seo.php:55
+msgid "SEO Table"
+msgstr ""
+
+#: admin/class.admin-menu.php:156 admin/class.admin-menu.php:157
+msgid "SEO Logs"
+msgstr ""
+
+#: admin/pages/dashboard.php:16 admin/parts/header.php:26
+msgid "New Campaign"
+msgstr ""
+
+#: admin/pages/dashboard.php:34
+msgid "Last processed 7 days records."
+msgstr ""
+
+#: admin/pages/dashboard.php:37 admin/pages/dashboard.php:61
+#: admin/parts/header.php:29 wpauto-init.php:34
+msgid "Get Pro"
+msgstr ""
+
+#: admin/pages/dashboard.php:50
+msgid "WPAuto Logs"
+msgstr ""
+
+#: admin/pages/dashboard.php:64 admin/pages/dashboard.php:242
+msgid "ID"
+msgstr ""
+
+#: admin/pages/dashboard.php:65
+msgid "Campaign Name"
+msgstr ""
+
+#: admin/pages/dashboard.php:66
+msgid "Initial Log"
+msgstr ""
+
+#: admin/pages/dashboard.php:89
+msgid "Blogs/Tutorial"
+msgstr ""
+
+#: admin/pages/dashboard.php:91
+msgid "How to Auto Post Articles or Content using WPAuto Pro?"
+msgstr ""
+
+#: admin/pages/dashboard.php:92
+msgid "How to generate SEO Meta Automatically Using WPAuto?"
+msgstr ""
+
+#: admin/pages/dashboard.php:93
+msgid "How to generate or get the OpenAI ChatGPT API Key?"
+msgstr ""
+
+#: admin/pages/dashboard.php:94
+msgid "How to generate or get the OpenRouter API Key?"
+msgstr ""
+
+#: admin/pages/dashboard.php:96
+msgid "View All"
+msgstr ""
+
+#: admin/pages/dashboard.php:103
+msgid "Review Us"
+msgstr ""
+
+#: admin/pages/dashboard.php:108
+msgid "WordPress.org"
+msgstr ""
+
+#: admin/pages/dashboard.php:113
+msgid "Trustpilot"
+msgstr ""
+
+#: admin/pages/dashboard.php:141
+msgid "WPAuto SEO Overview"
+msgstr ""
+
+#: admin/pages/dashboard.php:145 seo/admin/pages/dashboard.php:44
+#: seo/admin/pages/table.php:80
+msgid "Post"
+msgstr ""
+
+#: admin/pages/dashboard.php:151 seo/admin/pages/dashboard.php:50
+#: seo/admin/pages/table.php:80
+msgid "Page"
+msgstr ""
+
+#: admin/pages/dashboard.php:157 seo/admin/pages/dashboard.php:56
+msgid "Products"
+msgstr ""
+
+#: admin/pages/dashboard.php:163 seo/admin/pages/dashboard.php:62
+msgid "Total"
+msgstr ""
+
+#: admin/pages/dashboard.php:174
+msgid "WPAuto SEO Table"
+msgstr ""
+
+#: admin/pages/dashboard.php:175
+msgid "Go To Table"
+msgstr ""
+
+#: admin/pages/dashboard.php:191 seo/admin/pages/dashboard.php:89
+#: seo/admin/pages/table.php:101 seo/admin/plugin-options/config.php:132
+#: seo/admin/plugin-options/config.php:150
+#: seo/admin/plugin-options/config.php:167
+msgid "Title"
+msgstr ""
+
+#: admin/pages/dashboard.php:192 seo/admin/pages/dashboard.php:90
+#: seo/admin/pages/table.php:102
+msgid "AI Title"
+msgstr ""
+
+#: admin/pages/dashboard.php:193 seo/admin/pages/dashboard.php:91
+#: seo/admin/pages/table.php:103
+msgid "AI Description"
+msgstr ""
+
+#: admin/pages/dashboard.php:229 seo/admin/pages/dashboard.php:145
+msgid "WPAuto SEO Logs"
+msgstr ""
+
+#: admin/pages/dashboard.php:230
+msgid "Go to SEO Log"
+msgstr ""
+
+#: admin/pages/dashboard.php:243 seo/admin/pages/dashboard.php:146
+msgid "Log Details"
+msgstr ""
+
+#: admin/pages/dashboard.php:264
+msgid "Documentation"
+msgstr ""
+
+#: admin/pages/dashboard.php:269
+msgid "Help Center"
+msgstr ""
+
+#: admin/pages/seo.php:21 seo/admin/pages/settings.php:18
+msgid "WPAuto SEO Settings"
+msgstr ""
+
+#: admin/pages/seo.php:62
+msgid "Update"
+msgstr ""
+
+#: admin/pages/seo.php:63
+msgid "AI Settings"
+msgstr ""
+
+#: admin/pages/seo.php:64
+msgid "Meta Settings"
+msgstr ""
+
+#: admin/pages/seo.php:65
+msgid "SEO Settings"
+msgstr ""
+
+#: admin/pages/seo.php:66
+msgid "Translator Settings"
+msgstr ""
+
+#: admin/pages/seo.php:67
+msgid "Cron Settings"
+msgstr ""
+
+#: admin/pages/settings.php:18
+msgid "WPAuto Settings"
+msgstr ""
+
+#: admin/pages/settings.php:36
+msgid "Save"
+msgstr ""
+
+#: admin/parts/admin-footer.php:14
+msgid "Select campaign type for content generation"
+msgstr ""
+
+#: admin/parts/admin-footer.php:19 seo/inc/class.wpauto-seo-ajax.php:86
+#: seo/inc/wpauto-seo-server-toi-733b.php:30
+msgid "OpenAI GPT"
+msgstr ""
+
+#: admin/parts/admin-footer.php:25 admin/plugin-options/config.php:72
+#: seo/inc/class.wpauto-seo-ajax.php:83
+#: seo/inc/wpauto-seo-server-toi-733b.php:27
+msgid "OpenRouter"
+msgstr ""
+
+#: admin/parts/admin-footer.php:31
+msgid "Feed"
+msgstr ""
+
+#: admin/parts/admin-footer.php:37
+msgid "Multi"
+msgstr ""
+
+#: admin/parts/admin-footer.php:43
+msgid "Single"
+msgstr ""
+
+#: admin/parts/admin-footer.php:49 admin/plugin-options/config.php:116
+msgid "Amazon"
+msgstr ""
+
+#: admin/plugin-options/config.php:44
+msgid "OpenAI"
+msgstr ""
+
+#: admin/plugin-options/config.php:57
+msgid "OpenAI GPT Model"
+msgstr ""
+
+#: admin/plugin-options/config.php:92
+msgid "Image"
+msgstr ""
+
+#: admin/plugin-options/config.php:104 seo/admin/plugin-options/config.php:207
+msgid "Translator"
+msgstr ""
+
+#: admin/plugin-options/config.php:128
+msgid "Spinner Settings"
+msgstr ""
+
+#: admin/plugin-options/config.php:140 seo/admin/plugin-options/config.php:231
+msgid "Cron"
+msgstr ""
+
+#: admin/plugin-options/framework.php:204
+msgid "Search new keyword..."
+msgstr ""
+
+#: admin/plugin-options/framework.php:223
+msgid "Bulk keyword box"
+msgstr ""
+
+#: admin/plugin-options/framework.php:224
+msgid "All Keywords"
+msgstr ""
+
+#: admin/plugin-options/framework.php:253
+#: admin/plugin-options/framework.php:616
+#: admin/plugin-options/framework.php:691
+#: admin/plugin-options/framework.php:769
+msgid "Add more"
+msgstr ""
+
+#: admin/plugin-options/framework.php:432
+msgid "Starting post time:"
+msgstr ""
+
+#: admin/plugin-options/framework.php:449
+msgid "Ending post time:"
+msgstr ""
+
+#: admin/plugin-options/framework.php:512
+msgid "Choose custom hours:minutes"
+msgstr ""
+
+#: admin/plugin-options/framework.php:656
+msgid "Meta Key"
+msgstr ""
+
+#: admin/plugin-options/framework.php:663
+msgid "Value/Shortcode"
+msgstr ""
+
+#: admin/plugin-options/framework.php:731
+msgid "Text"
+msgstr ""
+
+#: admin/plugin-options/framework.php:735
+msgid "Link"
+msgstr ""
+
+#: admin/plugin-options/framework.php:739
+msgid "Number of Changes"
+msgstr ""
+
+#: admin/plugin-options/framework.php:998
+msgid "From Language"
+msgstr ""
+
+#: admin/plugin-options/framework.php:1010
+msgid "To Language"
+msgstr ""
+
+#: admin/plugin-options/framework.php:1153
+#: seo/admin/plugin-options/framework.php:469
+msgid "Upload Image"
+msgstr ""
+
+#: admin/plugin-options/framework.php:1154
+#: seo/admin/plugin-options/framework.php:470
+msgid "Remove Image"
+msgstr ""
+
+#: admin/plugin-options/framework.php:1429
+msgid "Enter url"
+msgstr ""
+
+#: admin/plugin-options/framework.php:1442
+msgid "Visible"
+msgstr ""
+
+#: admin/plugin-options/framework.php:1443
+msgid "Disabled"
+msgstr ""
+
+#: admin/plugin-options/framework.php:1444
+msgid "Left"
+msgstr ""
+
+#: admin/plugin-options/framework.php:1445
+msgid "Center"
+msgstr ""
+
+#: admin/plugin-options/framework.php:1446
+msgid "Right"
+msgstr ""
+
+#: admin/plugin-options/framework.php:1447
+msgid "Normal"
+msgstr ""
+
+#: admin/plugin-options/framework.php:1448
+msgid "Sticky"
+msgstr ""
+
+#: seo/admin/class.admin-menu.php:125
+msgid "First"
+msgstr ""
+
+#: seo/admin/class.admin-menu.php:127
+msgid "previous"
+msgstr ""
+
+#: seo/admin/class.admin-menu.php:142
+msgid "next"
+msgstr ""
+
+#: seo/admin/class.admin-menu.php:146
+msgid "Last"
+msgstr ""
+
+#: seo/admin/meta/class.wpauto-meta.php:46
+msgid "WPAuto SEO"
+msgstr ""
+
+#: seo/admin/meta/class.wpauto-meta.php:128
+#: seo/inc/class.wpauto-seo-ajax.php:31
+#, php-format
+msgid ""
+"Check whether current post type is choosed or not from settings page -> "
+"<strong>Enable AI Meta for %1$s</strong>: %2$s"
+msgstr ""
+
+#: seo/admin/meta/class.wpauto-meta.php:135
+#: seo/admin/meta/class.wpauto-meta.php:161 seo/admin/pages/log.php:81
+#: seo/inc/class.wpauto-seo-ajax.php:38 seo/inc/class.wpauto-seo-ajax.php:65
+msgid "Go to Settings"
+msgstr ""
+
+#: seo/admin/meta/class.wpauto-meta.php:155
+#: seo/inc/class.wpauto-seo-ajax.php:59
+#, php-format
+msgid ""
+"Check whether installed/actived SEO plugin is choosed or not from settings "
+"page -> <strong>Choose Installed SEO Plugin</strong>: %s"
+msgstr ""
+
+#: seo/admin/meta/class.wpauto-meta.php:177
+msgid "Generate All with AI"
+msgstr ""
+
+#: seo/admin/meta/class.wpauto-meta.php:182
+msgid "Regenerate All with AI"
+msgstr ""
+
+#: seo/admin/meta/class.wpauto-meta.php:204
+msgid "Selected SEO Plugin:"
+msgstr ""
+
+#: seo/admin/meta/class.wpauto-meta.php:208
+#: seo/admin/meta/class.wpauto-meta.php:220
+#: seo/admin/meta/class.wpauto-meta.php:232
+#: seo/admin/meta/class.wpauto-meta.php:246 seo/admin/pages/table.php:107
+#: seo/admin/pages/table.php:115
+msgid "Regenerate"
+msgstr ""
+
+#: seo/admin/meta/class.wpauto-meta.php:208
+#: seo/admin/meta/class.wpauto-meta.php:220
+#: seo/admin/meta/class.wpauto-meta.php:232
+#: seo/admin/meta/class.wpauto-meta.php:246 seo/admin/pages/table.php:115
+msgid "Generate"
+msgstr ""
+
+#: seo/admin/meta/class.wpauto-meta.php:211
+msgid "AI Meta Title:"
+msgstr ""
+
+#: seo/admin/meta/class.wpauto-meta.php:214
+msgid "meta title"
+msgstr ""
+
+#: seo/admin/meta/class.wpauto-meta.php:223
+msgid "AI Meta Description:"
+msgstr ""
+
+#: seo/admin/meta/class.wpauto-meta.php:226
+msgid "meta description"
+msgstr ""
+
+#: seo/admin/meta/class.wpauto-meta.php:235
+msgid "AI Focus Keyword:"
+msgstr ""
+
+#: seo/admin/meta/class.wpauto-meta.php:238
+msgid "meta keywords"
+msgstr ""
+
+#: seo/admin/meta/class.wpauto-meta.php:249
+msgid "AI Post Tags:"
+msgstr ""
+
+#: seo/admin/meta/class.wpauto-meta.php:252
+msgid "post tags"
+msgstr ""
+
+#: seo/admin/meta/class.wpauto-meta.php:263
+msgid "Loader"
+msgstr ""
+
+#: seo/admin/meta/class.wpauto-meta.php:265
+msgid "Run after publishing the post"
+msgstr ""
+
+#: seo/admin/pages/dashboard.php:13 seo/admin/pages/log.php:21
+#: seo/admin/pages/table.php:37
+msgid "WPAuto SEO Dashboard"
+msgstr ""
+
+#: seo/admin/pages/dashboard.php:40
+msgid "Processed"
+msgstr ""
+
+#: seo/admin/pages/dashboard.php:72
+msgid "WPAuto SEO Processed Table"
+msgstr ""
+
+#: seo/admin/pages/dashboard.php:73
+msgid "Table"
+msgstr ""
+
+#: seo/admin/pages/dashboard.php:127
+msgid "AI Request per Day"
+msgstr ""
+
+#: seo/admin/pages/log.php:34
+msgid "WPAuto SEO Log"
+msgstr ""
+
+#: seo/admin/pages/log.php:45
+msgid "Index"
+msgstr ""
+
+#: seo/admin/pages/log.php:46
+msgid "Details"
+msgstr ""
+
+#: seo/admin/pages/log.php:78
+#, php-format
+msgid ""
+"There is no record stored yet. Run the prompt of WPAuto SEO from post/page/"
+"product. Before that, check settings properly -> WPAuto SEO Settings: %s"
+msgstr ""
+
+#: seo/admin/pages/settings.php:50 seo/admin/pages/settings.php:51
+msgid "Save Settings"
+msgstr ""
+
+#: seo/admin/pages/table.php:77
+msgid "Select Type: "
+msgstr ""
+
+#: seo/admin/pages/table.php:80
+msgid "Product"
+msgstr ""
+
+#: seo/admin/pages/table.php:89
+msgid "Search keyword"
+msgstr ""
+
+#: seo/admin/pages/table.php:104
+msgid "AI Keywords"
+msgstr ""
+
+#: seo/admin/pages/table.php:105
+msgid "AI Tags"
+msgstr ""
+
+#: seo/admin/pages/table.php:106 seo/admin/pages/table.php:128
+msgid "Edit"
+msgstr ""
+
+#: seo/admin/pages/table.php:144
+msgid "Sorry, no posts matched your criteria."
+msgstr ""
+
+#: seo/admin/plugin-options/config.php:22
+msgid "General"
+msgstr ""
+
+#: seo/admin/plugin-options/config.php:28
+msgid "Enable WPAuto SEO"
+msgstr ""
+
+#: seo/admin/plugin-options/config.php:35
+msgid "GPT"
+msgstr ""
+
+#: seo/admin/plugin-options/config.php:41
+msgid "Select AI"
+msgstr ""
+
+#: seo/admin/plugin-options/config.php:51
+msgid "Choose GPT Model"
+msgstr ""
+
+#: seo/admin/plugin-options/config.php:68
+msgid "Choose OpenRouter Model"
+msgstr ""
+
+#: seo/admin/plugin-options/config.php:78
+msgid "Choose an Installed SEO Plugin"
+msgstr ""
+
+#: seo/admin/plugin-options/config.php:81
+msgid ""
+"Select the installed SEO plugin on your site. This allows the generated SEO "
+"metadata to be placed in the selected SEO plugin."
+msgstr ""
+
+#: seo/admin/plugin-options/config.php:86
+msgid "Meta"
+msgstr ""
+
+#: seo/admin/plugin-options/config.php:92
+msgid "Meta Title Characters Length"
+msgstr ""
+
+#: seo/admin/plugin-options/config.php:98
+msgid "Meta Description Characters Length"
+msgstr ""
+
+#: seo/admin/plugin-options/config.php:104
+msgid "Number of Meta Tags"
+msgstr ""
+
+#: seo/admin/plugin-options/config.php:106
+msgid ""
+"Mention the number of WordPress tags to generate (e.g., enter \"2\" to "
+"generate two tags)."
+msgstr ""
+
+#: seo/admin/plugin-options/config.php:111
+msgid "Number of Keywords"
+msgstr ""
+
+#: seo/admin/plugin-options/config.php:113
+msgid ""
+"Mention the number of keywords to generate (e.g., enter \"2\" to generate "
+"two keywords. But this may limit by choosen SEo plugin)."
+msgstr ""
+
+#: seo/admin/plugin-options/config.php:125
+msgid "Enable Post Meta"
+msgstr ""
+
+#: seo/admin/plugin-options/config.php:126
+msgid ""
+"Enable this option to generate and add meta information for SEO in the post. "
+"Uncheck the field for which you don\"t want the meta to be generated."
+msgstr ""
+
+#: seo/admin/plugin-options/config.php:133
+#: seo/admin/plugin-options/config.php:151
+#: seo/admin/plugin-options/config.php:168
+msgid "Description"
+msgstr ""
+
+#: seo/admin/plugin-options/config.php:134
+#: seo/admin/plugin-options/config.php:152
+#: seo/admin/plugin-options/config.php:169
+msgid "Keyword"
+msgstr ""
+
+#: seo/admin/plugin-options/config.php:135
+#: seo/admin/plugin-options/config.php:170
+msgid "Tags"
+msgstr ""
+
+#: seo/admin/plugin-options/config.php:143
+msgid "Enable Page Meta"
+msgstr ""
+
+#: seo/admin/plugin-options/config.php:144
+msgid ""
+"Enable this option to generate and add meta information for SEO in the Page. "
+"Uncheck the field for which you don\"t want the meta to be generated."
+msgstr ""
+
+#: seo/admin/plugin-options/config.php:160
+msgid "Enable Product Meta"
+msgstr ""
+
+#: seo/admin/plugin-options/config.php:161
+msgid ""
+"Enable this option to generate and add meta information for SEO in the "
+"Products. Uncheck the field for which you don\"t want the meta to be "
+"generated."
+msgstr ""
+
+#: seo/admin/plugin-options/config.php:178
+msgid "Overwrite SEO Meta Title"
+msgstr ""
+
+#: seo/admin/plugin-options/config.php:179
+msgid ""
+"Check this option to overwrite the meta title. If meta already exists in the "
+"post type, it will be overwritten once. Uncheck to keep the existing meta "
+"title."
+msgstr ""
+
+#: seo/admin/plugin-options/config.php:185
+msgid "Overwrite SEO Meta Description"
+msgstr ""
+
+#: seo/admin/plugin-options/config.php:186
+msgid ""
+"Check this option to overwrite the meta description. If meta already exists "
+"in the post type, it will be overwritten once. Uncheck to keep the existing "
+"meta title."
+msgstr ""
+
+#: seo/admin/plugin-options/config.php:192
+msgid "Overwrite SEO Focus Keyword"
+msgstr ""
+
+#: seo/admin/plugin-options/config.php:193
+msgid ""
+"Check this option to overwrite the Focus Keyword. If meta already exists in "
+"the post type, it will be overwritten once. Uncheck to keep the existing "
+"meta title."
+msgstr ""
+
+#: seo/admin/plugin-options/config.php:199
+msgid "Overwrite WordPress Post/Product Tags"
+msgstr ""
+
+#: seo/admin/plugin-options/config.php:200
+msgid ""
+"Check this option to overwrite the Tag. If tag already exists in the post "
+"type, it will be overwritten once. Uncheck to keep the existing meta title."
+msgstr ""
+
+#: seo/admin/plugin-options/config.php:215
+msgid "Choose Language"
+msgstr ""
+
+#: seo/admin/plugin-options/config.php:218
+msgid "Select the desired output language. This uses Google Translator."
+msgstr ""
+
+#: seo/admin/plugin-options/config.php:224
+msgid "Enable AI Translator"
+msgstr ""
+
+#: seo/admin/plugin-options/config.php:225
+msgid ""
+"Enable this option to translate content using AI. Select your desired "
+"language in the \"Choose Language\" field."
+msgstr ""
+
+#: seo/admin/plugin-options/config.php:237
+msgid "Set Time Interval"
+msgstr ""
+
+#: seo/admin/plugin-options/config.php:244
+msgid "Choose Time Unit(Minutes/Hours/Days)"
+msgstr ""
+
+#: seo/admin/plugin-options/config.php:246
+msgid "Minutes"
+msgstr ""
+
+#: seo/admin/plugin-options/config.php:247
+msgid "Hours"
+msgstr ""
+
+#: seo/admin/plugin-options/config.php:248
+msgid "Days"
+msgstr ""
+
+#: seo/admin/plugin-options/config.php:256
+msgid "Pause Auto-Run"
+msgstr ""
+
+#: seo/admin/plugin-options/config.php:261
+msgid "Enable External SEO Cron"
+msgstr ""
+
+#: seo/admin/plugin-options/framework.php:122
+msgid "SEO Cron URL: "
+msgstr ""
+
+#: seo/inc/class.wpauto-seo-ai.php:297
+msgid ""
+"Overwrite failed. Due to \"Overwrite SEO Meta Title\" option is disabled."
+msgstr ""
+
+#: seo/inc/class.wpauto-seo-ai.php:314
+msgid ""
+"Overwrite failed. Due to \"Overwrite SEO Meta Description\" option is "
+"disabled."
+msgstr ""
+
+#: seo/inc/class.wpauto-seo-ai.php:331
+#, php-format
+msgid "Focus keyword option not available for %s"
+msgstr ""
+
+#: seo/inc/class.wpauto-seo-ai.php:347
+msgid ""
+"Overwrite failed. Due to \"Overwrite SEO Meta Keyword\" option is disabled."
+msgstr ""
+
+#: seo/inc/class.wpauto-seo-ai.php:369
+msgid ""
+"Overwrite failed. Due to \"Overwrite SEO Meta Tags\" option is disabled."
+msgstr ""
+
+#: seo/inc/class.wpauto-seo-ai.php:386
+#, php-format
+msgid " Meta %s information successfully added."
+msgstr ""
+
+#: seo/inc/class.wpauto-seo-ai.php:492
+msgid "Meta information successfully added."
+msgstr ""
+
+#: seo/inc/class.wpauto-seo-ai.php:500
+msgid ""
+"All informations already exists. Please check \"Overwrite SEO Meta\" Options "
+"in Settings."
+msgstr ""
+
+#: seo/inc/class.wpauto-seo-ajax.php:106
+#: seo/inc/wpauto-seo-server-toi-733b.php:113
+#: seo/inc/wpauto-seo-server-toi-733b.php:211
+#, php-format
+msgid "%s AI API key is missing.."
+msgstr ""
+
+#: seo/inc/class.wpauto-seo-schedule.php:37
+msgid "Every 1 Minute"
+msgstr ""
+
+#: seo/inc/wpauto-seo-server-toi-733b.php:242
+msgid "!Try after sometime.."
+msgstr ""
+
+#: seo/init.php:96
+msgid "Not yet selected"
+msgstr ""
+
+#: seo/init.php:97
+msgid "Yoast"
+msgstr ""
+
+#: seo/init.php:98
+msgid "Rank Math"
+msgstr ""
+
+#: seo/init.php:99
+msgid "All in One SEO"
+msgstr ""
+
+#: seo/init.php:100
+msgid "SEO Press"
+msgstr ""
+
+#: seo/init.php:101
+msgid "The SEO Framework"
+msgstr ""
+
+#: seo/init.php:102
+msgid "Squirrly SEO"
+msgstr ""
+
+#: seo/init.php:103
+msgid "SEO Simple Pack"
+msgstr ""
+
+#: seo/init.php:104
+msgid "Simple SEO"
+msgstr ""
+
+#: seo/init.php:105
+msgid "WP Meta SEO"
+msgstr ""
+
+#: seo/init.php:106
+msgid "Slim SEO"
+msgstr ""
+
+#: seo/init.php:107
+msgid "SmartCrawl SEO"
+msgstr ""
+
+#: wpauto-init.php:33
+msgid "Support"
+msgstr ""

@@ -1,0 +1,21 @@
+/* Import/Export Page Styles */
+
+.wpap-import-wrap-inner {
+    background: #fff;
+    padding: 50px 40px;
+    border-radius: 10px;
+	box-shadow: rgba(100, 100, 111, 0.2) 0px 7px 29px 0px;
+}	
+.wp-upload-form p {
+    font-size: 16px;
+}
+p.submit {
+    margin-top: 0;
+	padding: 0;
+}
+p.description {
+    margin-bottom: 15px !important;
+}
+fieldset {
+    margin-bottom: 15px;
+}

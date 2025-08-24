@@ -1,0 +1,202 @@
+/**
+ * @package 	WordPress
+ * @subpackage 	Pet Rescue
+ * @version 	1.3.9
+ */
+
+
+-----------------------------------------------------------------------
+				CHANGELOG
+-----------------------------------------------------------------------
+
+Version 1.3.9:
+
+	1. Fix for webp format in jQuery iLightBox
+	2. Fixed custom fonts in gutenberg editor.
+	3. Fixed fatal error on PHP 8
+	4. Fixed twitter connection
+	5. Updated plugins
+	6. Updated translates
+
+--------------------------------------
+
+Version 1.3.8:
+
+	1. Updated plugins.
+	2. Added local google fonts.
+	3. Added custom google fonts.
+	
+	
+--------------------------------------
+Version 1.3.7:
+
+	1. Added HubSpot to plugin activator
+	2. Update Plugins
+	
+	
+--------------------------------------
+Version 1.3.6:
+	1. Fixed Content Composer (WP 6)
+	2. Update Plugins
+
+
+--------------------------------------
+Version 1.3.5:
+	1. Replaced class name
+	2. Updated plugins
+
+--------------------------------------
+
+Version 1.3.4:
+	1. Fixed The Events Calendar updated design
+	2. Updated plugins
+	3. Updated translates
+
+--------------------------------------
+
+Version 1.3.3:
+
+	1. Fixed icon selection
+	2. Fixed demo content
+	3. Fixed isotope
+	4. Replaced postType with post-type
+	5. Fixed jquery migrate notices
+	6. RevSlider 6.11.8
+	7. LayerSlider 6.4.11
+
+--------------------------------------
+
+Version 1.3.2:
+
+	1. WP 5.6 pop-up fix
+	2. WP 5.6 drag&drop fix
+	3. WP 5.6 columns fix
+	4. WP 5.6 section and column update fix
+	5. revslider 6.3.3
+	6. Update ilightbox
+
+--------------------------------------
+
+Version 1.3.1:
+
+	1. Gutenberg styles fixes
+	2. Update Woocommerce 4.5.2
+	3. Envato theme check fix
+	4. Yoast SEO breadcrumbs fix
+	5. Classic Editor fix
+	6. PHP 7.4 implode fix
+	7. Gutenberg plugin notices and CC button fixes
+	8. Events List widget fix
+	9. Update isotope
+	10. Update plugins
+
+
+--------------------------------------
+
+Version 1.3.0:
+
+	1. Update sliders
+	2. Removed Form Builder plugin
+
+
+--------------------------------------
+
+Version 1.2.9:
+
+	1. Added categories and tags for custom post types in gutenberg editor
+	2. Revslider output shortcode fix
+	3. Fix for TGMPA on installing plugin warning
+	4. Update woocommerce
+	5. Fix widget event list
+	6. Fix for reCAPTCHA
+	7. Update Plugins
+
+	
+--------------------------------------
+
+Version 1.2.8:
+
+	1. Logo 2x(retina) must has width as 1x (no retina)
+	2. Woo update
+	3. Add into Theme Settings checkbox, which do cart icon hidden (even Woo active)
+	4. New version jquery.isotope.min.js
+	5. Removed word Custom from setting General\Content & General\Footer
+	6. Custom meta box functions are allowed for design only. Removed 'Read More' from post options if CC inactive
+	7. fix image alignment for guttenberg
+	8. Fix bug (WP 5.1<) when fullwidth page during the import are inserted into 'content-wrap'
+	9. Fixed Columns
+	10. Fixed theme description. Replaced 'columnns' to 'columns'
+	11. Fix active Gutenberg styles
+	12. Fix for single post title
+	13. Fix social icons
+	14. Update Translate
+	15. Update plugin CMSMasters Importer (1.0.5)
+	16. Update plugin CMSMasters Contact Form Builder (1.3.5)
+	17. Update plugin CMSMasters Content Composer (1.5.9)
+
+	
+--------------------------------------
+
+Version 1.2.7:
+
+	1. Add cmsmasters-importer in theme
+	2. Move twitter to CC
+	3. Fixed Tribe Bar Views for new version The Events Calendar.
+	4. Dequeue events calendar pro style for widgets
+	5. Changed escaping function attributes "esc_html|esc_html__" to "esc_attr|esc_attr__"
+	6. Update Woo 3.5.0
+	7. Update Woo 3.5.1
+	8. Fixed "website" in Contact Info Widget
+	9. Fixed style for input[type=date]
+	10. Fixed events navigation
+	11. Fixed Logo Type Text
+	12. Fixed Change layout to fullwidth if sidebar is empty
+	13. Fixed empty bottom sidebar
+	14. Deleted function sidebarDefaultText
+	15. Update for gutenberg
+	16. Move not changed widgets to plugin
+	17. Fix for function "register_widget"
+	18. Rename text domains in plugins
+	19. escaping data (echo $)
+	20. warning for $_SERVER['HTTP_USER_AGENT'], replace to getenv
+	21. warning for force_balance_tags
+	22. Fixed link in wp-caption
+	23. Gutenberg heading shortcode line-height fix in editor
+	24. Fix to subpage navigation items
+	25. Fix for social sharing shortcode (pin it button)
+	26. Change cookie notice plugin
+	27. Removed Google+ Button in Open Posts
+	28. Change margin-bottom to padding-bottom for p tag in gutenberg classic editor
+	29. Fix "background-image" for "default_select"
+	30. Fix for update_post_meta. Value must be a string
+	32. Fixed empty sidebar in gutenberg
+	33. Add scrolling for cmsms_table
+	34. Fix for settings upload images script
+	35. Remove overflow:visible from classic editor wrapper
+	36. Change margin-bottom to padding-bottom for p tag in editor
+	37. Fixed image in editor on FullWidth
+	38. Fix import meta for products
+	39. Fix for line-height in editor
+	40. Fix for table in Classic editor after updating post
+	41. Fix for wp-caption in editor
+	42. fix for Image Varible Product
+	43. Fix for comment-form-cookies (show if checked 'Show comments cookies opt-in checkbox.')
+	44. fix for dublicate variable without image on lightbox
+	45. Fix cookies checkbox if disabled.
+	46. fix for plugin Block Unit Test for Gutenberg
+	47. Update plugin Layer Slider (6.8.2)
+	48. Update plugin Rev Slider (5.4.8.3)
+	49. Update plugin CMSMasters Contact Form Builder (1.3.4)
+	50. Update plugin CMSMasters Content Composer (1.5.8)
+	51. Update plugin CMSMasters Mega Menu (1.2.5)
+	52. Update Translation
+
+	
+--------------------------------------
+
+Version 1.2.6:
+
+	1. Updates for Events Calendar
+	2. Updates for Gutenberg
+	3. Update plugins in theme
+

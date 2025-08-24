@@ -1,0 +1,180 @@
+.rotation { 
+  animation: rotate 8s linear infinite;
+}
+
+
+
+.animate {
+  animation-fill-mode: both;
+  animation-duration: 1s;
+  visibility: visible;
+}
+
+.animate-infinite {
+  animation-iteration-count: infinite;
+}
+
+.animate-delay-1 {
+  animation-delay: 1s;
+}
+
+.animate-duration-1 {
+  animation-duration: 1s;
+}
+
+.animate-delay-2 {
+  animation-delay: 2s;
+}
+
+.animate-duration-2 {
+  animation-duration: 2s;
+}
+
+.animate-delay-3 {
+  animation-delay: 3s;
+}
+
+.animate-duration-3 {
+  animation-duration: 3s;
+}
+
+.animate-delay-4 {
+  animation-delay: 4s;
+}
+
+.animate-duration-4 {
+  animation-duration: 4s;
+}
+
+.animate-delay-5 {
+  animation-delay: 5s;
+}
+
+.animate-duration-5 {
+  animation-duration: 5s;
+}
+
+.animate-delay-6 {
+  animation-delay: 6s;
+}
+
+.animate-duration-6 {
+  animation-duration: 6s;
+}
+
+.animate-delay-7 {
+  animation-delay: 7s;
+}
+
+.animate-duration-7 {
+  animation-duration: 7s;
+}
+
+.animate-delay-8 {
+  animation-delay: 8s;
+}
+
+.animate-duration-8 {
+  animation-duration: 8s;
+}
+
+.animate-delay-9 {
+  animation-delay: 9s;
+}
+
+.animate-duration-9 {
+  animation-duration: 9s;
+}
+
+.animate-delay-10 {
+  animation-delay: 10s;
+}
+
+.animate-duration-10 {
+  animation-duration: 10s;
+}
+
+.animate-delay-11 {
+  animation-delay: 11s;
+}
+
+.animate-duration-11 {
+  animation-duration: 11s;
+}
+
+.animate-delay-12 {
+  animation-delay: 12s;
+}
+
+.animate-duration-12 {
+  animation-duration: 12s;
+}
+
+.animate-shakeY {
+  animation-name: shakeY;
+  animation-iteration-count: infinite;
+}
+
+.animate-pulse {
+  animation-name: pulse;
+  animation-timing-function: ease-in-out;
+  animation-iteration-count: infinite;
+}
+.animate-rotation {
+  animation-name: rotate; 
+  animation-iteration-count: infinite;
+}
+.animate-slide-right {
+  animation-name: slideRight;
+}
+
+@keyframes shakeY {
+  from, to {
+    transform: translate3d(0, 0, 0);
+  }
+  10%, 30%, 50%, 70%, 90% {
+    transform: translate3d(0, -10px, 0);
+  }
+  20%, 40%, 60%, 80% {
+    transform: translate3d(0, 10px, 0);
+  }
+}
+@keyframes pulse {
+  from {
+    transform: scale3d(1, 1, 1);
+  }
+  50% {
+    transform: scale3d(1.05, 1.05, 1.05);
+  }
+  to {
+    transform: scale3d(1, 1, 1);
+  }
+}
+@keyframes slideInRight {
+  from {
+    transform: translate3d(100%, 0, 0);
+    visibility: visible;
+  }
+  to {
+    transform: translate3d(0, 0, 0);
+  }
+}
+
+@keyframes fadeIn {
+  0% {
+    opacity: 0;
+  }
+  100% {
+    opacity: 1;
+  }
+}
+
+
+@keyframes rotate {
+  from {
+    transform: rotate(0deg);
+  }
+  to {
+    transform: rotate(360deg);
+  }
+}

@@ -1,0 +1,46 @@
+{
+  "$schema": "https://schemas.wp.org/trunk/block.json",
+  "apiVersion": 3,
+  "name": "sabaiapps/drts-search",
+  "version": "0.1.0",
+  "title": "Directories: Search Form",
+  "category": "drts",
+  "icon": "smiley",
+  "description": "Renders a search form for your directory.",
+  "example": {},
+  "supports": {
+    "html": false
+  },
+  "textdomain": "directories",
+  "editorScript": "file:./index.js",
+  "editorStyle": "file:./index.css",
+  "attributes": {
+    "block": {
+      "type": "string"
+    },
+    "bundle": {
+      "type": "string"
+    },
+    "btnText": {
+      "type": "string"
+    },
+    "btnColor": {
+      "type": "string",
+      "default": "primary"
+    },
+    "size": {
+      "type": "string"
+    },
+    "delayShow": {
+      "type": "boolean",
+      "default": false
+    },
+    "responsive": {
+      "type": "integer",
+      "default": 1
+    },
+    "style": {
+      "type": "string"
+    }
+  }
+}

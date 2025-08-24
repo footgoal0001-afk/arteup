@@ -1,0 +1,347 @@
+<?xml version="1.0" encoding="UTF-8" ?>
+<rss version="2.0"
+	xmlns:excerpt="http://wordpress.org/export/1.2/excerpt/"
+	xmlns:content="http://purl.org/rss/1.0/modules/content/"
+	xmlns:wfw="http://wellformedweb.org/CommentAPI/"
+	xmlns:dc="http://purl.org/dc/elements/1.1/"
+	xmlns:wp="http://wordpress.org/export/1.2/"
+>
+
+<channel>
+	<title>Nano OffBeat Dance Q&amp;A</title>
+	<link>http://qa.arteup.local</link>
+	<description>Вопросы и ответы о танцевальной технике Nano OffBeat Роберта Захариаса</description>
+	<pubDate>Sat, 23 Aug 2025 23:00:00 +0000</pubDate>
+	<language>ru-RU</language>
+	<wp:wxr_version>1.2</wp:wxr_version>
+	<wp:base_site_url>http://arteup.local/</wp:base_site_url>
+	<wp:base_blog_url>http://qa.arteup.local</wp:base_blog_url>
+
+	<wp:author><wp:author_id>1</wp:author_id><wp:author_login><![CDATA[SubAdmin]]></wp:author_login><wp:author_email><![CDATA[mitalla1000@gmail.com]]></wp:author_email><wp:author_display_name><![CDATA[SubAdmin]]></wp:author_display_name><wp:author_first_name><![CDATA[]]></wp:author_first_name><wp:author_last_name><![CDATA[]]></wp:author_last_name></wp:author>
+	<wp:author><wp:author_id>10</wp:author_id><wp:author_login><![CDATA[RobertZacharias]]></wp:author_login><wp:author_email><![CDATA[robert.z@example.com]]></wp:author_email><wp:author_display_name><![CDATA[Robert Zacharias]]></wp:author_display_name><wp:author_first_name><![CDATA[Robert]]></wp:author_first_name><wp:author_last_name><![CDATA[Zacharias]]></wp:author_last_name></wp:author>
+	<wp:author><wp:author_id>11</wp:author_id><wp:author_login><![CDATA[BiomechExpert]]></wp:author_login><wp:author_email><![CDATA[bioexpert@example.com]]></wp:author_email><wp:author_display_name><![CDATA[Эксперт по Биомеханике]]></wp:author_display_name><wp:author_first_name><![CDATA[Анна]]></wp:author_first_name><wp:author_last_name><![CDATA[Эксперт]]></wp:author_last_name></wp:author>
+	<wp:author><wp:author_id>12</wp:author_id><wp:author_login><![CDATA[ExperiencedDancer]]></wp:author_login><wp:author_email><![CDATA[dancer@example.com]]></wp:author_email><wp:author_display_name><![CDATA[Опытный Танцор]]></wp:author_display_name><wp:author_first_name><![CDATA[Михаил]]></wp:author_first_name><wp:author_last_name><![CDATA[Танцор]]></wp:author_last_name></wp:author>
+
+	<generator>https://wordpress.org/?v=6.8.2</generator>
+
+	<item>
+		<title><![CDATA[В чем заключается главная идея танцевальной техники Nano OffBeat?]]></title>
+		<link>http://qa.arteup.local/question/main-idea-of-nano-offbeat/</link>
+		<pubDate>2025-08-23 22:31:00</pubDate>
+		<dc:creator><![CDATA[SubAdmin]]></dc:creator>
+		<guid isPermaLink="false">http://qa.arteup.local/?post_type=question&#038;p=301</guid>
+		<description></description>
+		<content:encoded><![CDATA[<p>Я слышал, что Nano OffBeat — это не просто набор движений, а целая философия. В чем ее ключевое отличие от классических танцевальных техник?</p>]]></content:encoded>
+		<excerpt:encoded><![CDATA[]]></excerpt:encoded>
+		<wp:post_id>301</wp:post_id>
+		<wp:post_date><![CDATA[2025-08-23 22:31:00]]></wp:post_date>
+		<wp:post_date_gmt><![CDATA[2025-08-23 22:31:00]]></wp:post_date_gmt>
+		<wp:comment_status><![CDATA[open]]></wp:comment_status>
+		<wp:ping_status><![CDATA[closed]]></wp:ping_status>
+		<wp:post_name><![CDATA[main-idea-of-nano-offbeat]]></wp:post_name>
+		<wp:status><![CDATA[publish]]></wp:status>
+		<wp:post_parent>0</wp:post_parent>
+		<wp:menu_order>0</wp:menu_order>
+		<wp:post_type><![CDATA[question]]></wp:post_type>
+		<wp:post_password><![CDATA[]]></wp:post_password>
+		<wp:is_sticky>1</wp:is_sticky>
+		<category domain="question-category" nicename="philosophy"><![CDATA[Философия и Основы]]></category>
+		<category domain="question_tags" nicename="biomechanics"><![CDATA[биомеханика]]></category>
+		<category domain="question_tags" nicename="offbeat"><![CDATA[offbeat]]></category>
+		<wp:postmeta>
+			<wp:meta_key><![CDATA[comment_count]]></wp:meta_key>
+			<wp:meta_value><![CDATA[2]]></wp:meta_value>
+		</wp:postmeta>
+		<wp:comment>
+			<wp:comment_id>201</wp:comment_id>
+			<wp:comment_author><![CDATA[RobertZacharias]]></wp:comment_author>
+			<wp:comment_author_email><![CDATA[robert.z@example.com]]></wp:comment_author_email>
+			<wp:comment_author_url></wp:comment_author_url>
+			<wp:comment_author_IP><![CDATA[192.168.1.5]]></wp:comment_author_IP>
+			<wp:comment_date><![CDATA[2025-08-23 22:35:00]]></wp:comment_date>
+			<wp:comment_date_gmt><![CDATA[2025-08-23 22:35:00]]></wp:comment_date_gmt>
+			<wp:comment_content><![CDATA[Ключевое отличие Nano OffBeat в том, что мы перестаем рассматривать тело как машину, которую нужно "толкать" и "тянуть" с помощью мышц. Вместо этого мы учимся использовать силы, которые и так действуют на нас, — в первую очередь, гравитацию. Движение рождается не из мышечного усилия, а из искусства перенаправления импульсов. Мы используем вес тела, опору и эластичность фасций, чтобы "перерабатывать" энергию, а не тратить ее. Это биомеханическая парадигма, где танец становится процессом сохранения и перенаправления энергии.]]></wp:comment_content>
+			<wp:comment_approved><![CDATA[1]]></wp:comment_approved>
+			<wp:comment_type><![CDATA[comment]]></wp:comment_type>
+			<wp:comment_parent>0</wp:comment_parent>
+			<wp:comment_user_id>10</wp:comment_user_id>
+		</wp:comment>
+		<wp:comment>
+			<wp:comment_id>202</wp:comment_id>
+			<wp:comment_author><![CDATA[ExperiencedDancer]]></wp:comment_author>
+			<wp:comment_author_email><![CDATA[dancer@example.com]]></wp:comment_author_email>
+			<wp:comment_author_url></wp:comment_author_url>
+			<wp:comment_author_IP><![CDATA[192.168.1.7]]></wp:comment_author_IP>
+			<wp:comment_date><![CDATA[2025-08-23 22:40:00]]></wp:comment_date>
+			<wp:comment_date_gmt><![CDATA[2025-08-23 22:40:00]]></wp:comment_date_gmt>
+			<wp:comment_content><![CDATA[Я бы добавил, что это меняет само мышление. Ты перестаешь бороться с физикой и делаешь ее своим союзником. Это как метафора с айсбергом: видимая часть (хореография) становится красивой только тогда, когда под водой есть огромный, прочный фундамент (базовые принципы техники). Большинство школ полируют "верхушку", а Роберт учит строить "подводную часть".]]></wp:comment_content>
+			<wp:comment_approved><![CDATA[1]]></wp:comment_approved>
+			<wp:comment_type><![CDATA[comment]]></wp:comment_type>
+			<wp:comment_parent>0</wp:comment_parent>
+			<wp:comment_user_id>12</wp:comment_user_id>
+		</wp:comment>
+	</item>
+	
+	<item>
+		<title><![CDATA[Что такое "Точка М" и почему она так важна в технике Nano OffBeat?]]></title>
+		<link>http://qa.arteup.local/question/what-is-point-m/</link>
+		<pubDate>2025-08-24 09:15:00</pubDate>
+		<dc:creator><![CDATA[SubAdmin]]></dc:creator>
+		<guid isPermaLink="false">http://qa.arteup.local/?post_type=question&#038;p=302</guid>
+		<description></description>
+		<content:encoded><![CDATA[<p>В материалах по Nano OffBeat постоянно упоминается "Точка М". Что это за точка, где она находится и какая у нее функция?</p>]]></content:encoded>
+		<excerpt:encoded><![CDATA[]]></excerpt:encoded>
+		<wp:post_id>302</wp:post_id>
+		<wp:post_date><![CDATA[2025-08-24 09:15:00]]></wp:post_date>
+		<wp:post_date_gmt><![CDATA[2025-08-24 09:15:00]]></wp:post_date_gmt>
+		<wp:comment_status><![CDATA[open]]></wp:comment_status>
+		<wp:ping_status><![CDATA[closed]]></wp:ping_status>
+		<wp:post_name><![CDATA[what-is-point-m]]></wp:post_name>
+		<wp:status><![CDATA[publish]]></wp:status>
+		<wp:post_parent>0</wp:post_parent>
+		<wp:menu_order>0</wp:menu_order>
+		<wp:post_type><![CDATA[question]]></wp:post_type>
+		<wp:post_password><![CDATA[]]></wp:post_password>
+		<wp:is_sticky>0</wp:is_sticky>
+		<category domain="question-category" nicename="technique-elements"><![CDATA[Элементы Техники]]></category>
+		<category domain="question_tags" nicename="point-m"><![CDATA[Точка М]]></category>
+		<wp:postmeta>
+			<wp:meta_key><![CDATA[comment_count]]></wp:meta_key>
+			<wp:meta_value><![CDATA[1]]></wp:meta_value>
+		</wp:postmeta>
+		<wp:comment>
+			<wp:comment_id>203</wp:comment_id>
+			<wp:comment_author><![CDATA[RobertZacharias]]></wp:comment_author>
+			<wp:comment_author_email><![CDATA[robert.z@example.com]]></wp:comment_author_email>
+			<wp:comment_author_url></wp:comment_author_url>
+			<wp:comment_author_IP><![CDATA[192.168.1.5]]></wp:comment_author_IP>
+			<wp:comment_date><![CDATA[2025-08-24 09:20:00]]></wp:comment_date>
+			<wp:comment_date_gmt><![CDATA[2025-08-24 09:20:00]]></wp:comment_date_gmt>
+			<wp:comment_content><![CDATA[Точка М (Midpoint) — это "сердце" нашей техники. Она расположена в районе солнечного сплетения и является центром соединения всех диагоналей тела. 
+Ее главная функция — быть инициатором всех импульсов. Любое движение в Nano OffBeat начинается именно из Точки М. От нее расходятся диагонали к рукам (М-3 и М-4) и к стопам (М-1 и М-2). Это создает эффект "пружины": импульс рождается в центре, а на периферию (руки и ноги) приходит с задержкой. Именно эта задержка и есть суть "OffBeat".]]></wp:comment_content>
+			<wp:comment_approved><![CDATA[1]]></wp:comment_approved>
+			<wp:comment_type><![CDATA[comment]]></wp:comment_type>
+			<wp:comment_parent>0</wp:comment_parent>
+			<wp:comment_user_id>10</wp:comment_user_id>
+		</wp:comment>
+	</item>
+
+	<item>
+		<title><![CDATA[Что такое "принцип перегнутого листа" и как он помогает исправлять ошибки?]]></title>
+		<link>http://qa.arteup.local/question/bent-sheet-principle/</link>
+		<pubDate>2025-08-24 11:00:00</pubDate>
+		<dc:creator><![CDATA[SubAdmin]]></dc:creator>
+		<guid isPermaLink="false">http://qa.arteup.local/?post_type=question&#038;p=303</guid>
+		<description></description>
+		<content:encoded><![CDATA[<p>Я слышал об интересной метафоре для исправления танцевальных ошибок — "принцип перегнутого листа". Не могли бы вы объяснить, что это значит и как это работает на практике?</p>]]></content:encoded>
+		<excerpt:encoded><![CDATA[]]></excerpt:encoded>
+		<wp:post_id>303</wp:post_id>
+		<wp:post_date><![CDATA[2025-08-24 11:00:00]]></wp:post_date>
+		<wp:post_date_gmt><![CDATA[2025-08-24 11:00:00]]></wp:post_date_gmt>
+		<wp:comment_status><![CDATA[open]]></wp:comment_status>
+		<wp:ping_status><![CDATA[closed]]></wp:ping_status>
+		<wp:post_name><![CDATA[bent-sheet-principle]]></wp:post_name>
+		<wp:status><![CDATA[publish]]></wp:status>
+		<wp:post_parent>0</wp:post_parent>
+		<wp:menu_order>0</wp:menu_order>
+		<wp:post_type><![CDATA[question]]></wp:post_type>
+		<wp:post_password><![CDATA[]]></wp:post_password>
+		<wp:is_sticky>0</wp:is_sticky>
+		<category domain="question-category" nicename="methodology"><![CDATA[Методология Обучения]]></category>
+		<category domain="question_tags" nicename="error-correction"><![CDATA[исправление ошибок]]></category>
+		<category domain="question_tags" nicename="neuroplasticity"><![CDATA[нейропластичность]]></category>
+		<wp:postmeta>
+			<wp:meta_key><![CDATA[comment_count]]></wp:meta_key>
+			<wp:meta_value><![CDATA[2]]></wp:meta_value>
+		</wp:postmeta>
+		<wp:comment>
+			<wp:comment_id>204</wp:comment_id>
+			<wp:comment_author><![CDATA[RobertZacharias]]></wp:comment_author>
+			<wp:comment_author_email><![CDATA[robert.z@example.com]]></wp:comment_author_email>
+			<wp:comment_author_url></wp:comment_author_url>
+			<wp:comment_author_IP><![CDATA[192.168.1.5]]></wp:comment_author_IP>
+			<wp:comment_date><![CDATA[2025-08-24 11:05:00]]></wp:comment_date>
+			<wp:comment_date_gmt><![CDATA[2025-08-24 11:05:00]]></wp:comment_date_gmt>
+			<wp:comment_content><![CDATA[Это основной подход к исправлению заученных ошибок. Представьте, что ваша ошибка — это согнутый лист бумаги. Традиционный метод — это пытаться выпрямить его, бесконечно разглаживая. Но он все равно вернется в привычную изогнутую форму. Наш принцип гласит: чтобы выпрямить лист, его нужно сознательно и точно перегнуть в противоположную сторону. На практике это означает, что для исправления ошибки мы выполняем утрированное, "неправильное" с виду контр-движение. Когда вы это делаете, старая нейронная связь в мозгу ослабевает, и вы можете мгновенно создать новую, правильную. Идеальный результат достигается не годами борьбы, а одним точным действием.]]></wp:comment_content>
+			<wp:comment_approved><![CDATA[1]]></wp:comment_approved>
+			<wp:comment_type><![CDATA[comment]]></wp:comment_type>
+			<wp:comment_parent>0</wp:comment_parent>
+			<wp:comment_user_id>10</wp:comment_user_id>
+		</wp:comment>
+		<wp:comment>
+			<wp:comment_id>205</wp:comment_id>
+			<wp:comment_author><![CDATA[BiomechExpert]]></wp:comment_author>
+			<wp:comment_author_email><![CDATA[bioexpert@example.com]]></wp:comment_author_email>
+			<wp:comment_author_url></wp:comment_author_url>
+			<wp:comment_author_IP><![CDATA[192.168.1.6]]></wp:comment_author_IP>
+			<wp:comment_date><![CDATA[2025-08-24 11:10:00]]></wp:comment_date>
+			<wp:comment_date_gmt><![CDATA[2025-08-24 11:10:00]]></wp:comment_date_gmt>
+			<wp:comment_content><![CDATA[С точки зрения нейропластичности, это гениально. Заученная ошибка — это прочная, "накатанная" нейронная связь в мозге. Пытаться ее исправить повторением правильного движения — это как прокладывать новую тропинку рядом со старым шоссе. Мозг все равно будет выбирать привычный путь. "Перегибание листа" — это способ создать мощный, новый стимул, который заставляет мозг разорвать старую связь и построить новую, более эффективную.]]></wp:comment_content>
+			<wp:comment_approved><![CDATA[1]]></wp:comment_approved>
+			<wp:comment_type><![CDATA[comment]]></wp:comment_type>
+			<wp:comment_parent>0</wp:comment_parent>
+			<wp:comment_user_id>11</wp:comment_user_id>
+		</wp:comment>
+	</item>
+
+	<item>
+		<title><![CDATA[Как Nano OffBeat использует гравитацию и фасции? Это не мешает движению?]]></title>
+		<link>http://qa.arteup.local/question/gravity-and-fascia-role/</link>
+		<pubDate>2025-08-25 10:00:00</pubDate>
+		<dc:creator><![CDATA[SubAdmin]]></dc:creator>
+		<guid isPermaLink="false">http://qa.arteup.local/?post_type=question&#038;p=304</guid>
+		<description></description>
+		<content:encoded><![CDATA[<p>В описании техники говорится об использовании гравитации и фасциальной системы. Обычно танцоры борются с гравитацией, а о фасциях вообще мало кто говорит. Как эти элементы работают в Nano OffBeat?</p>]]></content:encoded>
+		<excerpt:encoded><![CDATA[]]></excerpt:encoded>
+		<wp:post_id>304</wp:post_id>
+		<wp:post_date><![CDATA[2025-08-25 10:00:00]]></wp:post_date>
+		<wp:post_date_gmt><![CDATA[2025-08-25 10:00:00]]></wp:post_date_gmt>
+		<wp:comment_status><![CDATA[open]]></wp:comment_status>
+		<wp:ping_status><![CDATA[closed]]></wp:ping_status>
+		<wp:post_name><![CDATA[gravity-and-fascia-role]]></wp:post_name>
+		<wp:status><![CDATA[publish]]></wp:status>
+		<wp:post_parent>0</wp:post_parent>
+		<wp:menu_order>0</wp:menu_order>
+		<wp:post_type><![CDATA[question]]></wp:post_type>
+		<wp:post_password><![CDATA[]]></wp:post_password>
+		<wp:is_sticky>0</wp:is_sticky>
+		<category domain="question-category" nicename="technique-elements"><![CDATA[Элементы Техники]]></category>
+		<category domain="question_tags" nicename="gravity"><![CDATA[гравитация]]></category>
+		<category domain="question_tags" nicename="fascia"><![CDATA[фасция]]></category>
+		<wp:postmeta>
+			<wp:meta_key><![CDATA[comment_count]]></wp:meta_key>
+			<wp:meta_value><![CDATA[2]]></wp:meta_value>
+		</wp:postmeta>
+		<wp:comment>
+			<wp:comment_id>206</wp:comment_id>
+			<wp:comment_author><![CDATA[BiomechExpert]]></wp:comment_author>
+			<wp:comment_author_email><![CDATA[bioexpert@example.com]]></wp:comment_author_email>
+			<wp:comment_author_url></wp:comment_author_url>
+			<wp:comment_author_IP><![CDATA[192.168.1.6]]></wp:comment_author_IP>
+			<wp:comment_date><![CDATA[2025-08-25 10:05:00]]></wp:comment_date>
+			<wp:comment_date_gmt><![CDATA[2025-08-25 10:05:00]]></wp:comment_date_gmt>
+			<wp:comment_content><![CDATA[В этом и есть революционность подхода.
+<ul>
+<li><b>Гравитация как двигатель:</b> Вместо того чтобы бороться с падением, тело использует его как инициатор импульса. Придавливая точку опоры вниз, мы получаем реактивный импульс вверх и в сторону — это закон действия и противодействия.</li>
+<li><b>Фасция как пружина:</b> Фасции — это соединительная ткань, пронизывающая все тело. Мы рассматриваем ее как "мягкий скелет", который накапливает энергию при растяжении и возвращает ее при сокращении, как пружина. Это позволяет "рециклировать" энергию движения.</li>
+</ul>
+Вместе гравитация, фасция, "лифт" (преобразование энергии) и точка опоры создают четырехступенчатый механизм, который превращает тело в эффективный биомеханический инструмент.]]></wp:comment_content>
+			<wp:comment_approved><![CDATA[1]]></wp:comment_approved>
+			<wp:comment_type><![CDATA[comment]]></wp:comment_type>
+			<wp:comment_parent>0</wp:comment_parent>
+			<wp:comment_user_id>11</wp:comment_user_id>
+		</wp:comment>
+		<wp:comment>
+			<wp:comment_id>207</wp:comment_id>
+			<wp:comment_author><![CDATA[ExperiencedDancer]]></wp:comment_author>
+			<wp:comment_author_email><![CDATA[dancer@example.com]]></wp:comment_author_email>
+			<wp:comment_author_url></wp:comment_author_url>
+			<wp:comment_author_IP><![CDATA[192.168.1.7]]></wp:comment_author_IP>
+			<wp:comment_date><![CDATA[2025-08-25 10:15:00]]></wp:comment_date>
+			<wp:comment_date_gmt><![CDATA[2025-08-25 10:15:00]]></wp:comment_date_gmt>
+			<wp:comment_content><![CDATA[На практике это ощущается как легкость. Ты перестаешь "тащить" себя по паркету. Особенно это заметно в быстром танце. Вместо того чтобы напрягать мышцы для каждого шага, ты просто "роняешь" вес в опору и позволяешь телу отскочить, как мячик. Это требует полного переосмысления движения, но результат — невероятная экономия сил и свобода.]]></wp:comment_content>
+			<wp:comment_approved><![CDATA[1]]></wp:comment_approved>
+			<wp:comment_type><![CDATA[comment]]></wp:comment_type>
+			<wp:comment_parent>0</wp:comment_parent>
+			<wp:comment_user_id>12</wp:comment_user_id>
+		</wp:comment>
+	</item>
+	
+	<item>
+		<title><![CDATA[Что такое 8 базовых точек и диагонали в Nano OffBeat?]]></title>
+		<link>http://qa.arteup.local/question/base-points-and-diagonals/</link>
+		<pubDate>2025-08-26 12:00:00</pubDate>
+		<dc:creator><![CDATA[SubAdmin]]></dc:creator>
+		<guid isPermaLink="false">http://qa.arteup.local/?post_type=question&#038;p=305</guid>
+		<description></description>
+		<content:encoded><![CDATA[<p>В методике упоминается система из 8 точек и диагоналей. Что это за система и как она помогает в танце?</p>]]></content:encoded>
+		<excerpt:encoded><![CDATA[]]></excerpt:encoded>
+		<wp:post_id>305</wp:post_id>
+		<wp:post_date><![CDATA[2025-08-26 12:00:00]]></wp:post_date>
+		<wp:post_date_gmt><![CDATA[2025-08-26 12:00:00]]></wp:post_date_gmt>
+		<wp:comment_status><![CDATA[open]]></wp:comment_status>
+		<wp:ping_status><![CDATA[closed]]></wp:ping_status>
+		<wp:post_name><![CDATA[base-points-and-diagonals]]></wp:post_name>
+		<wp:status><![CDATA[publish]]></wp:status>
+		<wp:post_parent>0</wp:post_parent>
+		<wp:menu_order>0</wp:menu_order>
+		<wp:post_type><![CDATA[question]]></wp:post_type>
+		<wp:post_password><![CDATA[]]></wp:post_password>
+		<wp:is_sticky>0</wp:is_sticky>
+		<category domain="question-category" nicename="technique-elements"><![CDATA[Элементы Техники]]></category>
+		<category domain="question_tags" nicename="base-points"><![CDATA[базовые точки]]></category>
+		<wp:postmeta>
+			<wp:meta_key><![CDATA[comment_count]]></wp:meta_key>
+			<wp:meta_value><![CDATA[1]]></wp:meta_value>
+		</wp:postmeta>
+		<wp:comment>
+			<wp:comment_id>208</wp:comment_id>
+			<wp:comment_author><![CDATA[RobertZacharias]]></wp:comment_author>
+			<wp:comment_author_email><![CDATA[robert.z@example.com]]></wp:comment_author_email>
+			<wp:comment_author_url></wp:comment_author_url>
+			<wp:comment_author_IP><![CDATA[192.168.1.5]]></wp:comment_author_IP>
+			<wp:comment_date><![CDATA[2025-08-26 12:05:00]]></wp:comment_date>
+			<wp:comment_date_gmt><![CDATA[2025-08-26 12:05:00]]></wp:comment_date_gmt>
+			<wp:comment_content><![CDATA[8 базовых точек — это внутренняя система координат тела, которая помогает осознавать его положение в пространстве.
+<ul>
+<li><b>0 (Центр опоры):</b> Между стопами, источник баланса.</li>
+<li><b>1 и 2 (Стопы):</b> Контроль вектора опоры и шаги.</li>
+<li><b>3 и 4 (Руки):</b> Балансировка и создание линий.</li>
+<li><b>5 (Таз):</b> Ось вращения нижней части тела.</li>
+<li><b>6 (Поясница):</b> Связь между тазом и грудной клеткой, ключ к противофазе.</li>
+<li><b>7 (Грудной центр):</b> Ведущая точка для расширения корпуса.</li>
+<li><b>8 (Голова):</b> Завершение линии.</li>
+</ul>
+Диагонали связывают эти точки (например, 1-3 нога-рука, 5-7 таз-грудь) и создают натяжение и упругость в теле. Движение никогда не идет по прямой, а всегда по пересечению диагоналей, что и рождает ощущение объема и силы.]]></wp:comment_content>
+			<wp:comment_approved><![CDATA[1]]></wp:comment_approved>
+			<wp:comment_type><![CDATA[comment]]></wp:comment_type>
+			<wp:comment_parent>0</wp:comment_parent>
+			<wp:comment_user_id>10</wp:comment_user_id>
+		</wp:comment>
+	</item>
+	
+	<item>
+		<title><![CDATA[Как принцип "назад-вперед" в Nano OffBeat помогает двигаться эффективно?]]></title>
+		<link>http://qa.arteup.local/question/back-to-front-principle/</link>
+		<pubDate>2025-08-27 15:00:00</pubDate>
+		<dc:creator><![CDATA[SubAdmin]]></dc:creator>
+		<guid isPermaLink="false">http://qa.arteup.local/?post_type=question&#038;p=306</guid>
+		<description></description>
+		<content:encoded><![CDATA[<p>Я прочитал, что для движения вперед нужно смещать вес назад. Это звучит парадоксально. Можете объяснить, как работает этот принцип "назад-вперед"?</p>]]></content:encoded>
+		<excerpt:encoded><![CDATA[]]></excerpt:encoded>
+		<wp:post_id>306</wp:post_id>
+		<wp:post_date><![CDATA[2025-08-27 15:00:00]]></wp:post_date>
+		<wp:post_date_gmt><![CDATA[2025-08-27 15:00:00]]></wp:post_date_gmt>
+		<wp:comment_status><![CDATA[open]]></wp:comment_status>
+		<wp:ping_status><![CDATA[closed]]></wp:ping_status>
+		<wp:post_name><![CDATA[back-to-front-principle]]></wp:post_name>
+		<wp:status><![CDATA[publish]]></wp:status>
+		<wp:post_parent>0</wp:post_parent>
+		<wp:menu_order>0</wp:menu_order>
+		<wp:post_type><![CDATA[question]]></wp:post_type>
+		<wp:post_password><![CDATA[]]></wp:post_password>
+		<wp:is_sticky>0</wp:is_sticky>
+		<category domain="question-category" nicename="technique-elements"><![CDATA[Элементы Техники]]></category>
+		<category domain="question_tags" nicename="impulse"><![CDATA[импульс]]></category>
+		<wp:postmeta>
+			<wp:meta_key><![CDATA[comment_count]]></wp:meta_key>
+			<wp:meta_value><![CDATA[1]]></wp:meta_value>
+		</wp:postmeta>
+		<wp:comment>
+			<wp:comment_id>209</wp:comment_id>
+			<wp:comment_author><![CDATA[BiomechExpert]]></wp:comment_author>
+			<wp:comment_author_email><![CDATA[bioexpert@example.com]]></wp:comment_author_email>
+			<wp:comment_author_url></wp:comment_author_url>
+			<wp:comment_author_IP><![CDATA[192.168.1.6]]></wp:comment_author_IP>
+			<wp:comment_date><![CDATA[2025-08-27 15:05:00]]></wp:comment_date>
+			<wp:comment_date_gmt><![CDATA[2025-08-27 15:05:00]]></wp:comment_date_gmt>
+			<wp:comment_content><![CDATA[Это действительно парадоксально, но в этом и заключается суть перенаправления энергии. Представьте, что опорная нога — это рычаг или даже поршень. Когда вы смещаете вес назад, на этот рычаг, вы максимально загружаете его силой тяжести. Точка опоры (стопа) передает это давление в пол. По третьему закону Ньютона, пол оказывает равное и противоположно направленное действие. Эта "возвратная" энергия и "выстреливает" вашим телом вперед. Таким образом, вы не тащите себя вперед мышцами свободной ноги, а используете отраженную от пола энергию гравитации. Мышцы лишь корректируют траекторию этого "выстрела". Это сложная для понимания, но невероятно эффективная двигательная логика.]]></wp:comment_content>
+			<wp:comment_approved><![CDATA[1]]></wp:comment_approved>
+			<wp:comment_type><![CDATA[comment]]></wp:comment_type>
+			<wp:comment_parent>0</wp:comment_parent>
+			<wp:comment_user_id>11</wp:comment_user_id>
+		</wp:comment>
+	</item>
+
+</channel>
+</rss>

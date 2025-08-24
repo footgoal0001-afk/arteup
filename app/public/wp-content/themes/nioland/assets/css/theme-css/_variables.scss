@@ -1,0 +1,56 @@
+/*===========================================================================
+                                Variables 
+===========================================================================*/
+:root{
+    // Font family
+    --font-family-main: 'Plus Jakarta Sans', sans-serif;
+    --font-family-text: 'Plus Jakarta Sans', sans-serif;
+    // primary colors
+    --color-set-one-1:#2b5cfd;
+    --color-set-one-2:#254ed7;
+    --color-set-one-3:#0a1425;
+    --color-set-one-4:#fa5b68;
+    --color-set-one-5:#FDB52A;
+    //color white
+    --color-white:#ffffff;
+    --background-white: #ffffff;
+    --color-white-rgba: 255,255,255;
+    // light bg colors
+    --color-set-one-bg-1 : #f7f8f9; 
+    --color-set-one-bg-2 : #e6ebff;
+    --color-set-one-bg-3 : #eaefff;
+    // border colors
+    --color-set-one-bor-1:#e5e7eb; 
+    // Content Colors
+    --heading-color-one:#0a1425!important;
+    --content-color-one:#64728f;
+    --content-color-one-rgba:100, 114, 143;
+    // menu color
+    --menu-color: #0a1425;
+    // Box Shadows
+    --box-shadow-1: 0 2px 13px 0px rgba(73, 80, 87, 0.15);
+    // preloader colors
+    --preloader-spinner-color: #2b5cfd;
+    --preloader-spinner-color-1: #6b8dfe;
+    --preloader-spinner-color-2: #aabefe;
+    --preloader-background-color: #d5deff; 
+    --preloader-text-color: #fff;
+    --preloader-text-color-1: #0a1425;
+ 
+    //  background rgb
+    --background-rgb-1:0,0,0;
+    --background-rgb-2:227, 227, 227; 
+    // color rgba
+    --color-rgb-1:100, 114, 143; 
+}
+ 
+ /* Line */
+
+ 
+.h-240 {
+    height: 240px !important;
+}
+
+.shadow-xl {
+    box-shadow: 4px 4px 36px 0px rgba(192,192,192,.1607843137), -4px -4px 36px 0px rgba(192,192,192,.1215686275);
+}

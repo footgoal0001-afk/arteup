@@ -1,0 +1,1310 @@
+/**
+ * @package 	WordPress
+ * @subpackage 	Pet Rescue
+ * @version 	1.3.4
+ * 
+ * Theme Fonts Rules
+ * Created by CMSMasters
+ * 
+ */
+
+
+/***************** Start Theme Font Styles ******************/
+
+	/* Start Content Font */
+	body, 
+	.cmsms_breadcrumbs .cmsms_breadcrumbs_inner, 
+	.cmsms_breadcrumbs .cmsms_breadcrumbs_inner a {
+		font-family:Arial, Helvetica, 'Nimbus Sans L', sans-serif;
+		font-size:13px;
+		line-height:20px;
+		font-weight:normal;
+		font-style:normal;
+	}
+	
+	.cmsms_tabs.lpr .cmsms_tabs_list .cmsms_tabs_list_item > a {
+		font-size:13px;
+	}
+	/* Finish Content Font */
+
+
+	/* Start Link Font */
+	a,
+	.subpage_nav > strong,
+	.subpage_nav > span,
+	.subpage_nav > a {
+		font-family:Arial, Helvetica, 'Nimbus Sans L', sans-serif;
+		font-size:13px;
+		line-height:20px;
+		font-weight:normal;
+		font-style:normal;
+		text-transform:none;
+		text-decoration:none;
+	}
+
+	a:hover {
+		text-decoration:none;
+	}
+	
+	.textwidget ul:not([class]) li:not([class]) a {
+		font-size:14px;
+		font-weight:bold;
+	}
+	/* Finish Link Font */
+
+
+	/* Start Navigation Title Font */
+	#navigation > li > a,
+	#navigation > li.menu-item-mega > div.menu-item-mega-container > ul > li > a,
+	#navigation > li.menu-item-mega > div.menu-item-mega-container > ul > li:hover > a {
+		font-family:'Bitter', Arial, Helvetica, 'Nimbus Sans L', sans-serif;
+		font-size:14px;
+		line-height:30px;
+		font-weight:700;
+		font-style:normal;
+		text-transform:uppercase;
+	}
+	
+	#navigation > li > a > span:before, 
+	#navigation > li.menu-item-mega > div.menu-item-mega-container > ul > li > a > span:before,
+	#navigation > li.menu-item-mega > div.menu-item-mega-container > ul > li:hover > a > span:before {
+		font-size:17px;
+	}
+	
+	#navigation > li.menu-item-icon > a > span > span.nav_subtitle,
+	#navigation > li.menu-item-mega > div.menu-item-mega-container > ul > li.menu-item-icon > a > span > span.nav_subtitle {
+		padding-left:24px;
+	}
+	
+	body.rtl #navigation > li.menu-item-icon > a > span > span.nav_subtitle,
+	body.rtl #navigation > li.menu-item-mega > div.menu-item-mega-container > ul > li.menu-item-icon > a > span > span.nav_subtitle {
+		padding-right:24px;
+		padding-left:0; // static
+	}
+	
+	#navigation > li > a[data-tag]:before,
+	#navigation > li.menu-item-mega > div.menu-item-mega-container > ul > li > a[data-tag]:before {
+		margin-top:6px;
+	}
+	
+	#navigation > li.menu-item-mega > div.menu-item-mega-container > ul > li > a,
+	#navigation > li.menu-item-mega > div.menu-item-mega-container > ul > li:hover > a {
+		font-weight:700; // static
+	}
+	
+	@media only screen and (max-width: 1024px) {
+		html #page #header nav #navigation li a {
+			font-size:13px;
+			font-weight:400; // static
+		}
+		
+		html #page #header nav #navigation > li > a {
+			font-weight:500; // static
+		}
+		
+		html #page #header nav #navigation li li li a {
+			font-size:11px;
+		}
+		
+		html #page #header nav #navigation > li.menu-item-hide-text > a > span,
+		html #page #header nav #navigation > li.menu-item-mega > div.menu-item-mega-container > ul > li.menu-item-hide-text > a > span {
+			font-size:14px;
+			line-height:30px;
+		}
+		
+		html #page #header nav #navigation > li.menu-item-icon > a > span > span.nav_subtitle,
+		html #page #header nav #navigation > li.menu-item-mega > div.menu-item-mega-container > ul > li.menu-item-icon > a > span > span.nav_subtitle {
+			padding-left:24px;
+		}
+	}
+	/* Finish Navigation Title Font */
+
+
+	/* Start Navigation Dropdown Font */
+	#navigation ul li a {
+		font-family:Arial, Helvetica, 'Nimbus Sans L', sans-serif;
+		font-size:13px;
+		line-height:20px;
+		font-weight:normal;
+		font-style:normal;
+		text-transform:none;
+	}
+	
+	#navigation > li > a > span > span.nav_subtitle,
+	#navigation > li.menu-item-mega > div.menu-item-mega-container > ul > li > a > span > span.nav_subtitle {
+		font-family:Arial, Helvetica, 'Nimbus Sans L', sans-serif;
+		font-size:11px;
+		line-height:18px;
+		font-weight:400; // static
+		font-style:normal;
+		text-transform:none;
+	}
+	
+	#navigation li > a[data-tag]:before {
+		font-size:11px;
+		line-height:18px;
+		font-weight:400; // static
+	}
+	
+	#navigation ul li a span:before {
+		font-size:16px;
+	}
+	
+	@media only screen and (max-width: 1024px) {
+		html #page #header nav #navigation > li.menu-item-hide-text > a > span > span.nav_subtitle,
+		html #page #header nav #navigation > li.menu-item-mega > div.menu-item-mega-container > ul > li.menu-item-hide-text > a > span > span.nav_subtitle {
+			font-size:11px;
+			line-height:18px;
+		}
+	}
+	/* Finish Navigation Dropdown Font */
+
+
+	/* Start H1 Font */
+	h1,
+	h1 a,
+	#header .logo .title,
+	.error_subtitle,
+	.cmsms_pricing_table .pricing_title,
+	.cmsms_pricing_table .cmsms_currency,
+	.cmsms_pricing_table .cmsms_price,
+	.cmsms_pricing_table .cmsms_coins {
+		font-family:'Bitter', Arial, Helvetica, 'Nimbus Sans L', sans-serif;
+		font-size:36px;
+		line-height:40px;
+		font-weight:700;
+		font-style:normal;
+		text-transform:none;
+		text-decoration:none;
+	}
+	
+	.headline_outer .headline_inner .headline_icon[class^="cmsms-icon-"]:before,
+	.headline_outer .headline_inner .headline_icon[class*=" cmsms-icon-"]:before, 
+	.headline_outer .headline_inner .headline_icon[class^="cmsms_theme_icon_"]:before,
+	.headline_outer .headline_inner .headline_icon[class*=" cmsms_theme_icon_"]:before {
+		font-size:40px;
+	}
+	
+	.headline_outer .headline_inner.align_center .headline_icon[class^="cmsms-icon-"]:before,
+	.headline_outer .headline_inner.align_center .headline_icon[class*=" cmsms-icon-"]:before, 
+	.headline_outer .headline_inner.align_center .headline_icon[class^="cmsms_theme_icon_"]:before,
+	.headline_outer .headline_inner.align_center .headline_icon[class*=" cmsms_theme_icon_"]:before {
+		font-size:60px;
+	}
+	
+	.cmsms_dropcap {
+		font-family:'Bitter', Arial, Helvetica, 'Nimbus Sans L', sans-serif;
+		font-weight:700;
+		font-style:normal;
+		text-transform:none;
+		text-decoration:none;
+	}
+	
+	.cmsms_icon_list_items.cmsms_icon_list_icon_type_number .cmsms_icon_list_item .cmsms_icon_list_icon:before,
+	.cmsms_icon_box.box_icon_type_number:before,
+	.cmsms_icon_box.cmsms_icon_heading_left.box_icon_type_number .icon_box_heading:before {
+		font-family:'Bitter', Arial, Helvetica, 'Nimbus Sans L', sans-serif;
+		font-weight:700;
+		font-style:normal;
+	}
+	
+	.cmsms_dropcap {
+		font-size:40px; // static
+	}
+	
+	.cmsms_dropcap.type2 {
+		font-size:30px; // static
+	}
+	
+	.headline_outer .headline_inner.align_left .headline_icon {
+		padding-left:55px;
+	}
+	
+	.headline_outer .headline_inner.align_right .headline_icon {
+		padding-right:55px;
+	}
+	
+	.headline_outer .headline_inner.align_center .headline_icon {
+		padding-top:60px;
+	}
+	
+	.cmsms_pricing_table .cmsms_currency,
+	.cmsms_pricing_table .cmsms_price,
+	.cmsms_pricing_table .cmsms_coins {
+		font-size:56px;
+		line-height:60px;
+	}
+	/* Finish H1 Font */
+
+
+	/* Start H2 Font */
+	h2,
+	h2 a,
+	.cmsms_sitemap_wrap .cmsms_sitemap > li > a, 
+	.post.cmsms_default_type.format-aside .cmsms_post_cont .cmsms_post_content, 
+	.post.cmsms_default_type.format-status .cmsms_post_cont .cmsms_post_content, 
+	.opened-article .post.format-aside .cmsms_post_content, 
+	.opened-article .post.format-status .cmsms_post_content {
+		font-family:'Bitter', Arial, Helvetica, 'Nimbus Sans L', sans-serif;
+		font-size:30px;
+		line-height:36px;
+		font-weight:700;
+		font-style:normal;
+		text-transform:none;
+		text-decoration:none;
+	}
+	/* Finish H2 Font */
+
+
+	/* Start H3 Font */
+	h3,
+	h3 a,
+	.cmsms_twitter .cmsms_twitter_item_content,
+	.cmsms_twitter .cmsms_twitter_item_content a, 
+	.header_mid_inner .search_wrap .search_bar_wrap input[type=text],
+	.cmsms_sitemap_wrap .cmsms_sitemap > li > ul > li > a, 
+	.cmsms_sitemap_wrap .cmsms_sitemap_category > li > a, 
+	.post.format-aside .cmsms_post_cont .cmsms_post_content, 
+	.post.format-status .cmsms_post_cont .cmsms_post_content {
+		font-family:'Bitter', Arial, Helvetica, 'Nimbus Sans L', sans-serif;
+		font-size:24px;
+		line-height:30px;
+		font-weight:700;
+		font-style:normal;
+		text-transform:none;
+		text-decoration:none;
+	}
+	
+	.cmsms_posts_slider .project .slider_project_outer .slider_project_inner .cmsms_slider_project_header .cmsms_slider_project_title {
+		font-size:22px;
+	}
+	
+	.header_mid_inner .search_wrap .search_bar_wrap input[type=text] {
+		font-size:18px;
+	}
+	/* Finish H3 Font */
+
+
+	/* Start H4 Font */
+	h4, 
+	h4 a {
+		font-family:'Bitter', Arial, Helvetica, 'Nimbus Sans L', sans-serif;
+		font-size:24px;
+		line-height:30px;
+		font-weight:400;
+		font-style:italic;
+		text-transform:none;
+		text-decoration:none;
+	}
+	
+	.about_author .about_author_inner .author, 
+	.post_comments .commentlist .comment-body .comment-content > h4, 
+	.post_comments .commentlist .comment-body .comment-content > h4 a {
+		font-size:18px;
+	}
+	
+	.related_posts .related_posts_content .related_posts_content_tab .rel_post_content h4, 
+	.related_posts .related_posts_content .related_posts_content_tab .rel_post_content h4 a, 
+	.cmsms_profile.vertical .pl_subtitle {
+		font-size:16px;
+	}
+	/* Finish H4 Font */
+
+
+	/* Start H5 Font */
+	h5,
+	h5 a,
+	.cmsms_twitter .published,
+	.cmsms_pricing_table .cmsms_period, 
+	.comment-respond .comment-reply-title, 
+	.cmsms_posts_slider .post.format-aside .cmsms_slider_post_cont .cmsms_slider_post_content,
+	.cmsms_posts_slider .post.format-status .cmsms_slider_post_cont .cmsms_slider_post_content, 
+	.cmsms_products .product.product-category .woocommerce-loop-category__title {
+		font-family:'Bitter', Arial, Helvetica, 'Nimbus Sans L', sans-serif;
+		font-size:18px;
+		line-height:24px;
+		font-weight:700;
+		font-style:normal;
+		text-transform:none;
+		text-decoration:none;
+	}
+	
+	.post.format-quote .cmsms_quote_content {
+		font-size:18px;
+		line-height:24px;
+	}
+	
+	.cmsms_twitter .published {
+		font-size:17px;
+		line-height:17px;
+	}
+	
+	.cmsms_pricing_table .cmsms_period {
+		font-size:17px;
+		line-height:20px;
+	}
+	/* Finish H5 Font */
+
+
+	/* Start H6 Font */
+	h6,
+	h6 a, 
+	.cmsms_read_more, 
+	.post.format-quote .cmsms_quote_author, 
+	.related_posts > ul li > a, 
+	.cmsms_posts_slider .post .cmsms_slider_post_cont .cmsms_slider_post_quote_author {
+		font-family:'Bitter', Arial, Helvetica, 'Nimbus Sans L', sans-serif;
+		font-size:16px;
+		line-height:20px;
+		font-weight:700;
+		font-style:normal;
+		text-transform:none;
+		text-decoration:none;
+	}
+	
+	.cmsms_stats .cmsms_stat_wrap .cmsms_stat_title,
+	.cmsms_stats.stats_mode_bars .cmsms_stat_wrap .cmsms_stat .cmsms_stat_inner .cmsms_stat_counter_wrap,
+	.cmsms_counters .cmsms_counter_wrap .cmsms_counter .cmsms_counter_inner .cmsms_counter_title {
+		font-family:'Bitter', Arial, Helvetica, 'Nimbus Sans L', sans-serif;
+		font-size:16px;
+		font-weight:700;
+		font-style:normal;
+		text-transform:none;
+		text-decoration:none;
+	}
+	
+	.cmsms_posts_slider .post .cmsms_slider_post_cont .cmsms_slider_post_quote_content {
+		font-size:16px;
+		line-height:20px;
+	}
+	
+	.cmsms_read_more {
+		font-size:15px;
+	}
+	
+	.post.format-quote .cmsms_quote_author, 
+	.cmsms_posts_slider .post .cmsms_slider_post_cont .cmsms_slider_post_quote_author {
+		font-size:14px;
+	}
+	
+	.post.cmsms_default_type.format-quote .cmsms_quote_author {
+		font-size:18px;
+	}
+	
+	.cmsms_search .cmsms_search_post .cmsms_search_post_number {
+		font-family:'Bitter', Arial, Helvetica, 'Nimbus Sans L', sans-serif;
+	}
+	/* Finish H6 Font */
+
+
+	/* Start Button Font */
+	.cmsms_button,
+	.cmsms_toggles .cmsms_toggle_wrap .cmsms_toggle_title > a, 
+	.cmsms_tabs .cmsms_tabs_list .cmsms_tabs_list_item > a,
+	.cmsms_stats.stats_mode_bars.stats_type_vertical .cmsms_stat_wrap .cmsms_stat .cmsms_stat_inner .cmsms_stat_counter_wrap,
+	.cmsms_stats.stats_mode_circles .cmsms_stat_wrap .cmsms_stat .cmsms_stat_inner .cmsms_stat_counter_wrap, 
+	.cmsms_counters .cmsms_counter_wrap .cmsms_counter .cmsms_counter_inner .cmsms_counter_counter_wrap {
+		font-family:'Bitter', Arial, Helvetica, 'Nimbus Sans L', sans-serif;
+		font-size:14px;
+		line-height:36px;
+		font-weight:700;
+		font-style:normal;
+		text-transform:none;
+	}
+	
+	.gform_wrapper .gform_footer input.button, 
+	.gform_wrapper .gform_footer input[type=submit] {
+		font-size:14px !important;
+	}
+	
+	.cmsms_toggles .cmsms_toggle_wrap .cmsms_toggle_title > a, 
+	.cmsms_tabs .cmsms_tabs_list .cmsms_tabs_list_item > a {
+		font-size:15px;
+	}
+	
+	.cmsms_toggles .cmsms_toggle_wrap .cmsms_toggle_title > a,
+	.cmsms_tabs .cmsms_tabs_list .cmsms_tabs_list_item > a {
+		line-height:22px;
+	}
+	
+	.cmsms_stats.stats_mode_bars.stats_type_vertical .cmsms_stat_wrap .cmsms_stat .cmsms_stat_inner .cmsms_stat_counter_wrap, 
+	.cmsms_stats.stats_mode_bars.stats_type_vertical .cmsms_stat_wrap .cmsms_stat .cmsms_stat_inner[class^="cmsms-icon-"]:before, 
+	.cmsms_stats.stats_mode_bars.stats_type_vertical .cmsms_stat_wrap .cmsms_stat .cmsms_stat_inner[class*=" cmsms-icon-"]:before, 
+	.cmsms_stats.stats_mode_bars.stats_type_vertical .cmsms_stat_wrap .cmsms_stat .cmsms_stat_inner[class^="cmsms_theme_icon_"]:before, 
+	.cmsms_stats.stats_mode_bars.stats_type_vertical .cmsms_stat_wrap .cmsms_stat .cmsms_stat_inner[class*=" cmsms_theme_icon_"]:before {
+		font-size:24px; // static
+	}
+	
+	.cmsms_stats.stats_mode_bars.stats_type_vertical .cmsms_stat_wrap .cmsms_stat .cmsms_stat_inner .cmsms_stat_counter_wrap, 
+	.cmsms_stats.stats_mode_bars.stats_type_vertical .cmsms_stat_wrap .cmsms_stat .cmsms_stat_inner[class^="cmsms-icon-"]:before, 
+	.cmsms_stats.stats_mode_bars.stats_type_vertical .cmsms_stat_wrap .cmsms_stat .cmsms_stat_inner[class*=" cmsms-icon-"]:before, 
+	.cmsms_stats.stats_mode_bars.stats_type_vertical .cmsms_stat_wrap .cmsms_stat .cmsms_stat_inner[class^="cmsms_theme_icon_"]:before, 
+	.cmsms_stats.stats_mode_bars.stats_type_vertical .cmsms_stat_wrap .cmsms_stat .cmsms_stat_inner[class*=" cmsms_theme_icon_"]:before {
+		line-height:34px; // static
+	}
+	
+	.cmsms_stats.stats_mode_circles .cmsms_stat_wrap .cmsms_stat .cmsms_stat_inner .cmsms_stat_counter_wrap, 
+	.cmsms_counters .cmsms_counter_wrap .cmsms_counter .cmsms_counter_inner .cmsms_counter_counter_wrap {
+		font-size:26px; // static
+	}
+	
+	.cmsms_stats.stats_mode_circles .cmsms_stat_wrap .cmsms_stat .cmsms_stat_inner .cmsms_stat_counter_wrap, 
+	.cmsms_counters .cmsms_counter_wrap .cmsms_counter .cmsms_counter_inner .cmsms_counter_counter_wrap {
+		line-height:44px; // static
+	}
+	
+	.cmsms_counters .cmsms_counter_wrap .cmsms_counter .cmsms_counter_inner .cmsms_counter_counter_wrap .cmsms_counter_prefix, 
+	.cmsms_counters .cmsms_counter_wrap .cmsms_counter .cmsms_counter_inner .cmsms_counter_counter_wrap .cmsms_counter_suffix {
+		text-transform:none; // static
+	}
+	
+	.cmsms_button.cmsms_but_icon_dark_bg, 
+	.cmsms_button.cmsms_but_icon_light_bg, 
+	.cmsms_button.cmsms_but_icon_divider, 
+	.cmsms_button.cmsms_but_icon_inverse {
+		padding-left:56px;
+	}
+	
+	.cmsms_button.cmsms_but_icon_dark_bg:before, 
+	.cmsms_button.cmsms_but_icon_light_bg:before, 
+	.cmsms_button.cmsms_but_icon_divider:before, 
+	.cmsms_button.cmsms_but_icon_inverse:before, 
+	.cmsms_button.cmsms_but_icon_dark_bg:after, 
+	.cmsms_button.cmsms_but_icon_light_bg:after, 
+	.cmsms_button.cmsms_but_icon_divider:after, 
+	.cmsms_button.cmsms_but_icon_inverse:after {
+		width:36px;
+	}
+	/* Finish Button Font */
+
+
+	/* Start Small Text Font */
+	small,
+	.meta_wrap,
+	.meta_wrap a,
+	.header_top_inner nav > div > ul > li a, 
+	.post .cmsms_post_info .cmsms_post_date, 
+	.tribe_events .cmsms_post_info .cmsms_post_date, 
+	.post .cmsms_post_cont_info > span, 
+	.tribe_events .cmsms_post_cont_info > span, 
+	.post .cmsms_post_cont_info > span a, 
+	.tribe_events .cmsms_post_cont_info > span a, 
+	.cmsms_search_post_cont_info > span, 
+	.cmsms_search_post_cont_info > span a, 
+	.post.format-link .cmsms_post_header .cmsms_post_subtitle, 
+	.post_nav .cmsms_prev_post a, 
+	.post_nav .cmsms_next_post a, 
+	.post_comments .commentlist .comment-body .alignleft .comment-edit-link, 
+	.post_comments .commentlist .comment-body .comment-content .comment-reply-link, 
+	.post_comments .commentlist .comment-body .comment-content .published, 
+	#cancel-comment-reply-link, 
+	.comment-respond .comment-form .comment-notes, 
+	.comment-respond .comment-form .logged-in-as, 
+	.comment-respond .comment-form .logged-in-as a, 
+	.portfolio .project .project_outer .project_inner .cmsms_project_cont_info, 
+	.portfolio .project .project_outer .project_inner .cmsms_project_cont_info a, 
+	.cmsms_profile.horizontal .pl_subtitle, 
+	.cmsms_posts_slider .post .cmsms_slider_post_cont .cmsms_slider_post_date, 
+	.cmsms_posts_slider .post .cmsms_slider_post_cont .cmsms_slider_post_cont_info, 
+	.cmsms_posts_slider .post .cmsms_slider_post_cont .cmsms_slider_post_cont_info *, 
+	.cmsms_posts_slider .post .cmsms_slider_post_cont .cmsms_slider_post_header .cmsms_slider_post_subtitle, 
+	.cmsms_posts_slider .project .slider_project_outer .slider_project_inner .cmsms_slider_project_cont_info, 
+	.cmsms_posts_slider .project .slider_project_outer .slider_project_inner .cmsms_slider_project_cont_info *, 
+	.cmsms_search_post_date {
+		font-family:'Bitter', Arial, Helvetica, 'Nimbus Sans L', sans-serif;
+		font-size:10px;
+		line-height:20px;
+		font-weight:normal;
+		font-style:italic;
+		text-transform:none;
+	}
+	
+	.cmsmsLike, 
+	.cmsms_post_comments, 
+	.cmsms_search_post_comments, 
+	.cmsms_slider_post_comments, 
+	.cmsms_project_comments, 
+	.cmsms_slider_project_comments, 
+	.cmsms_profile_comments, 
+	.portfolio.opened-article .project .project_sidebar .project_details .project_details_item .project_details_item_title, 
+	.portfolio.opened-article .project .project_sidebar .project_features .project_features_item .project_features_item_title, 
+	.profiles.opened-article .profile .profile_sidebar .profile_details .profile_details_item .profile_details_item_title, 
+	.profiles.opened-article .profile .profile_sidebar .profile_features .profile_features_item .profile_features_item_title {
+		font-family:'Bitter', Arial, Helvetica, 'Nimbus Sans L', sans-serif;
+	}
+
+	#navigation > li.menu-item-mega > div.menu-item-mega-container ul ul li.menu-item-mega-description span.menu-item-mega-description-container {
+		font-size:10px;
+		line-height:20px;
+	}
+	
+	.gform_wrapper .description, 
+	.gform_wrapper .gfield_description, 
+	.gform_wrapper .gsection_description, 
+	.gform_wrapper .instruction {
+		font-family:'Bitter', Arial, Helvetica, 'Nimbus Sans L', sans-serif !important;
+		font-size:10px !important;
+		line-height:20px !important;
+	}
+	
+	.meta_wrap > div[class^="cmsms-icon-"]:before,
+	.meta_wrap > p[class^="cmsms-icon-"]:before,
+	.meta_wrap > span[class^="cmsms-icon-"]:before,
+	.meta_wrap > strong[class^="cmsms-icon-"]:before,
+	.meta_wrap > div[class*=" cmsms-icon-"]:before,
+	.meta_wrap > p[class*=" cmsms-icon-"]:before,
+	.meta_wrap > span[class*=" cmsms-icon-"]:before,
+	.meta_wrap > strong[class*=" cmsms-icon-"]:before, 
+	.meta_wrap > div[class^="cmsms_theme_icon_"]:before,
+	.meta_wrap > p[class^="cmsms_theme_icon_"]:before,
+	.meta_wrap > span[class^="cmsms_theme_icon_"]:before,
+	.meta_wrap > strong[class^="cmsms_theme_icon_"]:before,
+	.meta_wrap > div[class*=" cmsms_theme_icon_"]:before,
+	.meta_wrap > p[class*=" cmsms_theme_icon_"]:before,
+	.meta_wrap > span[class*=" cmsms_theme_icon_"]:before,
+	.meta_wrap > strong[class*=" cmsms_theme_icon_"]:before {
+		font-size:18px;
+	}
+	
+	.post .cmsms_post_info .cmsms_post_date, 
+	.tribe_events .cmsms_post_info .cmsms_post_date {
+		font-size:9px;
+	}
+	
+	.post.format-link .cmsms_post_header .cmsms_post_subtitle, 
+	.cmsms_posts_slider .post .cmsms_slider_post_cont .cmsms_slider_post_cont_info, 
+	.cmsms_posts_slider .post .cmsms_slider_post_cont .cmsms_slider_post_cont_info * {
+		font-size:11px;
+	}
+	
+	.post.cmsms_default_type .cmsms_post_cont_info > span, 
+	.tribe_events.cmsms_default_type .cmsms_post_cont_info > span, 
+	.post.cmsms_default_type .cmsms_post_cont_info > span a, 
+	.tribe_events.cmsms_default_type .cmsms_post_cont_info > span a, 
+	.opened-article .post .cmsms_post_cont_info > span, 
+	.opened-article .post .cmsms_post_cont_info > span a, 
+	.cmsms_search_post_cont_info > span, 
+	.cmsms_search_post_cont_info > span a, 
+	.post_nav .cmsms_prev_post a, 
+	.post_nav .cmsms_next_post a, 
+	.cmsms_posts_slider .post .cmsms_slider_post_cont .cmsms_slider_post_header .cmsms_slider_post_subtitle {
+		font-size:12px;
+	}
+	
+	.cmsmsLike, 
+	.cmsms_post_comments, 
+	.cmsms_search_post_comments, 
+	.cmsms_slider_post_comments, 
+	.cmsms_project_comments, 
+	.cmsms_slider_project_comments, 
+	.cmsms_profile_comments, 
+	.post.cmsms_default_type .cmsms_post_info .cmsms_post_date, 
+	.tribe_events.cmsms_default_type .cmsms_post_info .cmsms_post_date, 
+	.opened-article .post .cmsms_post_info .cmsms_post_date, 
+	.cmsms_search_post_date, 
+	.cmsms_profile.horizontal .pl_subtitle, 
+	.cmsms_posts_slider .post .cmsms_slider_post_cont .cmsms_slider_post_date {
+		font-size:13px;
+	}
+	
+	.post.cmsms_default_type.format-link .cmsms_post_header .cmsms_post_subtitle, 
+	.opened-article .post.format-link .cmsms_post_header .cmsms_post_subtitle {
+		font-size:14px;
+	}
+	
+	.cmsmsLike:before, 
+	.cmsms_post_comments:before, 
+	.cmsms_search_post_comments:before, 
+	.cmsms_slider_post_comments:before, 
+	.cmsms_project_comments:before, 
+	.cmsms_slider_project_comments:before, 
+	.cmsms_profile_comments:before {
+		font-size:15px;
+	}
+	
+	@media only screen and (max-width: 1024px) {
+		html #page #header .header_top .header_top_outer .header_top_inner .header_top_right .nav_wrap nav #top_line_nav > li > a {
+			font-size:11px;
+			font-weight:bold; // static
+		}
+	}
+	/* Finish Small Text Font */
+
+
+	/* Start Text Fields Font */
+	input[type=text],
+	input[type=email],
+	input[type=password],
+	input[type=number],
+	input[type=search],
+	input[type=url],
+	input[type=tel],
+	textarea,
+	select,
+	option {
+		font-family:Arial, Helvetica, 'Nimbus Sans L', sans-serif;
+		font-size:13px;
+		line-height:20px;
+		font-weight:normal;
+		font-style:normal;
+	}
+	
+	.gform_wrapper input[type=text], 
+	.gform_wrapper input[type=url], 
+	.gform_wrapper input[type=email], 
+	.gform_wrapper input[type=tel], 
+	.gform_wrapper input[type=number], 
+	.gform_wrapper input[type=password], 
+	.gform_wrapper textarea, 
+	.gform_wrapper select {
+		font-size:13px !important;
+	}
+	/* Finish Text Fields Font */
+
+
+	/* Start Blockquote Font */
+	blockquote, 
+	.post.cmsms_default_type.format-quote .cmsms_quote_content, 
+	.opened-article .post.format-quote .cmsms_quote_content {
+		font-family:'Bitter', Arial, Helvetica, 'Nimbus Sans L', sans-serif;
+		font-size:24px;
+		line-height:30px;
+		font-weight:400;
+		font-style:italic;
+	}
+	
+	q {
+		font-family:'Bitter', Arial, Helvetica, 'Nimbus Sans L', sans-serif;
+		font-weight:400;
+		font-style:italic;
+	}
+	/* Finish Blockquote Font */
+
+/***************** Finish Theme Font Styles ******************/
+
+
+
+/***************** Start WooCommerce Font Styles ******************/
+
+	/* Start Content Font */
+	.checkout #order_review .shop_table th, 
+	.checkout #order_review .shop_table td, 
+	.checkout #order_review .shop_table th *, 
+	.checkout #order_review .shop_table td *, 
+	.shop_table.order_details th, 
+	.shop_table.order_details td, 
+	.shop_table.order_details th *, 
+	.shop_table.order_details td *, 
+	.shop_table.order_details td.product-name, 
+	.shop_table.order_details td.product-name *, 
+	.cmsms_woo_wrap_result select {
+		font-family:Arial, Helvetica, 'Nimbus Sans L', sans-serif;
+		font-size:13px;
+		line-height:20px;
+		font-weight:normal;
+		font-style:normal;
+	}
+	
+	.product_list_widget li del .amount, 
+	.cmsms_products .product .product_outer .product_inner .cmsms_product_footer .added_to_cart {
+		font-size:12px;
+	}
+	/* Finish Content Font */
+	
+	
+	/* Start Link Font */
+	/* Finish Link Font */
+	
+	
+	/* Start H1 Font */
+	/* Finish H1 Font */
+	
+	
+	/* Start H2 Font */
+	.cmsms_single_product .cmsms_product_right_column .product_title {
+		font-family:'Bitter', Arial, Helvetica, 'Nimbus Sans L', sans-serif;
+		font-size:30px;
+		line-height:36px;
+		font-weight:700;
+		font-style:normal;
+		text-transform:none;
+		text-decoration:none;
+	}
+	/* Finish H2 Font */
+	
+	
+	/* Start H3 Font */
+	.cmsms_products .product .product_outer .product_inner .cmsms_product_info .price, 
+	.cmsms_single_product .cmsms_product_right_column .price, 
+	.cmsms_single_product .cmsms_woo_tabs h2, 
+	.cart_totals > h2 {
+		font-family:'Bitter', Arial, Helvetica, 'Nimbus Sans L', sans-serif;
+		font-size:24px;
+		line-height:30px;
+		font-weight:700;
+		font-style:normal;
+		text-transform:none;
+		text-decoration:none;
+	}
+	
+	.cmsms_products .product .product_outer .product_inner .cmsms_product_info .price del, 
+	.cmsms_single_product .cmsms_product_right_column .price del {
+		font-size:14px;
+	}
+	/* Finish H3 Font */
+	
+	
+	/* Start H4 Font */
+	.widget_shopping_cart_content .total strong {
+		font-weight:400;
+	}
+	/* Finish H4 Font */
+	
+	
+	/* Start H5 Font */
+	.shop_table thead th {
+		font-family:'Bitter', Arial, Helvetica, 'Nimbus Sans L', sans-serif;
+		font-size:18px;
+		line-height:24px;
+		font-weight:700;
+		font-style:normal;
+		text-transform:none;
+		text-decoration:none;
+	}
+	
+	.shop_table td.product-price, 
+	.shop_table td.product-subtotal, 
+	.cart_totals table tr.cart-subtotal td, 
+	.cart_totals table tr.order-total td, 
+	.widget_shopping_cart_content .cart_list li .quantity, 
+	.widget_shopping_cart_content .total strong, 
+	.widget_shopping_cart_content .total .amount, 
+	.product_list_widget li .amount, 
+	.cmsms_products .product .product_outer .product_inner .cmsms_product_footer .added_to_cart {
+		font-family:'Bitter', Arial, Helvetica, 'Nimbus Sans L', sans-serif;
+	}
+	/* Finish H5 Font */
+	
+	
+	/* Start H6 Font */
+	/* Finish H6 Font */
+	
+	
+	/* Start Button Font */
+	.cmsms_single_product .cmsms_product_right_column .cart .single_add_to_cart_button, 
+	.widget_shopping_cart_content .button {
+		font-family:'Bitter', Arial, Helvetica, 'Nimbus Sans L', sans-serif;
+		font-size:14px;
+		line-height:36px;
+		font-weight:700;
+		font-style:normal;
+		text-transform:none;
+	}
+	
+	.shop_table td.product-name, 
+	.shop_table td.product-name a, 
+	.widget_shopping_cart_content .cart_list li a, 
+	.cmsms_added_product_info .cmsms_added_product_info_text, 
+	.product_list_widget li > a {
+		font-family:'Bitter', Arial, Helvetica, 'Nimbus Sans L', sans-serif;
+		font-weight:700;
+		font-style:normal;
+		text-transform:none;
+	}
+	/* Finish Button Font */
+	
+	
+	/* Start Small Text Font */
+	.cmsms_products .product .product_outer .product_inner .cmsms_product_cat, 
+	.cmsms_products .product .product_outer .product_inner .cmsms_product_cat a {
+		font-family:'Bitter', Arial, Helvetica, 'Nimbus Sans L', sans-serif;
+		font-size:10px;
+		line-height:20px;
+		font-weight:normal;
+		font-style:italic;
+		text-transform:none;
+	}
+	
+	.onsale, 
+	.out-of-stock {
+		font-family:'Bitter', Arial, Helvetica, 'Nimbus Sans L', sans-serif;
+		font-weight:normal;
+		font-style:italic;
+		text-transform:none;
+	}
+	/* Finish Small Text Font */
+
+/***************** Finish WooCommerce Font Styles ******************/
+
+
+
+/***************** Start Tribe Events Font Styles ******************/
+	.cmsmasters_tribe_events_views_v2 .tribe-common .tribe-events-calendar-list__event-description,
+	.cmsmasters_tribe_events_views_v2 .tribe-common .tribe-events-calendar-list__event-description p,
+	.cmsmasters_tribe_events_views_v2 .tribe-common .tribe-events-calendar-day__event-description,
+	.cmsmasters_tribe_events_views_v2 .tribe-common .tribe-events-calendar-day__event-description p,
+	.cmsmasters_tribe_events_views_v2 .tribe-common .tribe-events-calendar-month__multiday-event-bar-title,
+	.cmsmasters_tribe_events_views_v2 .tribe-common .tribe-events-calendar-month__multiday-event-bar-title p,
+	.tribe-events-calendar-month__calendar-event-tooltip .tribe-events-calendar-month__calendar-event-tooltip-description,
+	.cmsmasters_tribe_events_views_v2 .tribe-common .tribe-events-pro-week-grid__multiday-event-bar-title,
+	.cmsmasters_tribe_events_views_v2 .tribe-events-single .tribe_events,
+	.cmsmasters_tribe_events_views_v2 .tribe-events-single .tribe-events-single-event-description,
+	.cmsmasters_tribe_events_views_v2 .tribe-events-single .tribe-events-single-event-description p {
+		font-family:Arial, Helvetica, 'Nimbus Sans L', sans-serif;
+		font-size:13px;
+		line-height:20px;
+		font-weight:normal;
+		font-style:normal;
+	}
+
+	.cmsmasters_tribe_events_views_v2 .tribe-events-single *,
+	.cmsmasters_tribe_events_views_v2 .tribe-events *,
+	.cmsmasters_tribe_events_views_v2 .tribe-events-pro *,
+	.tribe-events-calendar-month__calendar-event-tooltip * {
+		font-family:Arial, Helvetica, 'Nimbus Sans L', sans-serif !important;
+	}
+
+	.tribe-events-calendar-month__calendar-event-tooltip .tribe-events-calendar-month__calendar-event-tooltip-description {
+		font-size:11px;
+		line-height:18px;
+	}
+
+	.cmsmasters_tribe_events_views_v2 .tribe-events .tribe-events-calendar-month__multiday-event-wrapper,
+	.cmsmasters_tribe_events_views_v2 .tribe-events .tribe-events-pro-week-grid__multiday-event-wrapper {
+		height:20px;
+	}
+
+	.cmsmasters_tribe_events_views_v2 .tribe-events-single .tribe-events-single-event-title {
+		font-family:'Bitter', Arial, Helvetica, 'Nimbus Sans L', sans-serif;
+		font-size:36px;
+		line-height:40px;
+		font-weight:700;
+		font-style:normal;
+		text-transform:none;
+		text-decoration:none;
+	}
+
+	.cmsmasters_tribe_events_views_v2 .tribe-common .tribe-events-calendar-list__event-title,
+	.cmsmasters_tribe_events_views_v2 .tribe-common .tribe-events-calendar-list__event-title a,
+	.cmsmasters_tribe_events_views_v2 .tribe-common .tribe-events-calendar-day__event-title,
+	.cmsmasters_tribe_events_views_v2 .tribe-common .tribe-events-calendar-day__event-title a,
+	.tribe-events-calendar-month__calendar-event-tooltip .tribe-events-calendar-month__calendar-event-tooltip-title,
+	.cmsmasters_tribe_events_views_v2 .tribe-events-single ul.tribe-related-events li .tribe-related-events-title {
+		font-family:'Bitter', Arial, Helvetica, 'Nimbus Sans L', sans-serif;
+		font-size:30px;
+		line-height:36px;
+		font-weight:700;
+		font-style:normal;
+		text-transform:none;
+		text-decoration:none;
+	}
+
+	.tribe-events-calendar-month__calendar-event-tooltip .tribe-events-calendar-month__calendar-event-tooltip-title {
+		font-size:28px;
+		line-height:34px;
+	}
+
+	
+	@media only screen and (max-width: 540px) {
+		.cmsmasters_tribe_events_views_v2 .tribe-common .tribe-events-calendar-list__event-title,
+		.cmsmasters_tribe_events_views_v2 .tribe-common .tribe-events-calendar-list__event-title a,
+		.cmsmasters_tribe_events_views_v2 .tribe-common .tribe-events-calendar-day__event-title,
+		.cmsmasters_tribe_events_views_v2 .tribe-common .tribe-events-calendar-day__event-title a,
+		.tribe-events-calendar-month__calendar-event-tooltip .tribe-events-calendar-month__calendar-event-tooltip-title,
+		.cmsmasters_tribe_events_views_v2 .tribe-events-single ul.tribe-related-events li .tribe-related-events-title {
+			font-family:'Bitter', Arial, Helvetica, 'Nimbus Sans L', sans-serif;
+			font-size:24px;
+			line-height:30px;
+			font-weight:700;
+			font-style:normal;
+			text-transform:none;
+			text-decoration:none;
+		}
+	
+		.tribe-events-calendar-month__calendar-event-tooltip .tribe-events-calendar-month__calendar-event-tooltip-title {
+			font-size:22px;
+			line-height:28px;
+		}
+	}
+
+	.cmsmasters_tribe_events_views_v2 .tribe-common .tribe-events-pro-summary__event-title,
+	.cmsmasters_tribe_events_views_v2 .tribe-common .tribe-events-pro-summary__event-title a,
+	.cmsmasters_tribe_events_views_v2 .tribe-common .tribe-events-pro-photo__event-title,
+	.cmsmasters_tribe_events_views_v2 .tribe-common .tribe-events-pro-photo__event-title a,
+	.cmsmasters_tribe_events_views_v2 .tribe-events-widget.tribe-common.tribe-events.tribe-events-widget-events-week .tribe-events-pro-week-mobile-events__event-title,
+	.cmsmasters_tribe_events_views_v2 .tribe-events-widget.tribe-common.tribe-events.tribe-events-widget-events-week .tribe-events-pro-week-mobile-events__event-title a,
+	.cmsmasters_tribe_events_views_v2 .tribe-events-widget.tribe-common.tribe-events.tribe-events-widget-shortcode-events-week .tribe-events-pro-week-mobile-events__event-title,
+	.cmsmasters_tribe_events_views_v2 .tribe-events-widget.tribe-common.tribe-events.tribe-events-widget-shortcode-events-week .tribe-events-pro-week-mobile-events__event-title a,
+	.cmsmasters_tribe_events_views_v2 .tribe-events-widget.tribe-common.tribe-events.tribe-events-widget-events-month .tribe-events-calendar-month-mobile-events__mobile-event-title,
+	.cmsmasters_tribe_events_views_v2 .tribe-events-widget.tribe-common.tribe-events.tribe-events-widget-events-month .tribe-events-calendar-month-mobile-events__mobile-event-title a,
+	.cmsmasters_tribe_events_views_v2 .tribe-events-widget.tribe-common.tribe-events.tribe-events-widget-events-shortcode-month .tribe-events-calendar-month-mobile-events__mobile-event-title,
+	.cmsmasters_tribe_events_views_v2 .tribe-events-widget.tribe-common.tribe-events.tribe-events-widget-events-shortcode-month .tribe-events-calendar-month-mobile-events__mobile-event-title a,
+	.cmsmasters_tribe_events_views_v2 .tribe-events-widget.tribe-common.tribe-events.tribe-events-view--widget-featured-venue .tribe-events-widget-featured-venue__event-title,
+	.cmsmasters_tribe_events_views_v2 .tribe-events-widget.tribe-common.tribe-events.tribe-events-view--widget-featured-venue .tribe-events-widget-featured-venue__event-title a,
+	.cmsmasters_tribe_events_views_v2 .tribe-events-widget.tribe-common.tribe-events.tribe-events-view--widget-events-list .tribe-events-widget-events-list__event-title,
+	.cmsmasters_tribe_events_views_v2 .tribe-events-widget.tribe-common.tribe-events.tribe-events-view--widget-events-list .tribe-events-widget-events-list__event-title a {
+		font-family:'Bitter', Arial, Helvetica, 'Nimbus Sans L', sans-serif;
+		font-size:24px;
+		line-height:30px;
+		font-weight:700;
+		font-style:normal;
+		text-transform:none;
+		text-decoration:none;
+	}
+
+	.cmsmasters_tribe_events_views_v2 .tribe-common .tribe-events-pro-map__event-title,
+	.cmsmasters_tribe_events_views_v2 .tribe-common .tribe-events-pro-map__event-title a,
+	.cmsmasters_tribe_events_views_v2 .tribe-events-widget.tribe-common.tribe-events.tribe-events-widget-events-week .tribe-events-pro-week-mobile-events__event-title,
+	.cmsmasters_tribe_events_views_v2 .tribe-events-widget.tribe-common.tribe-events.tribe-events-widget-events-week .tribe-events-pro-week-mobile-events__event-title a,
+	.cmsmasters_tribe_events_views_v2 .tribe-events-widget.tribe-common.tribe-events.tribe-events-widget-shortcode-events-week .tribe-events-pro-week-mobile-events__event-title,
+	.cmsmasters_tribe_events_views_v2 .tribe-events-widget.tribe-common.tribe-events.tribe-events-widget-shortcode-events-week .tribe-events-pro-week-mobile-events__event-title a,
+	.cmsmasters_tribe_events_views_v2 .tribe-events-widget.tribe-common.tribe-events.tribe-events-widget-events-month .tribe-events-calendar-month-mobile-events__mobile-event-title,
+	.cmsmasters_tribe_events_views_v2 .tribe-events-widget.tribe-common.tribe-events.tribe-events-widget-events-month .tribe-events-calendar-month-mobile-events__mobile-event-title a,
+	.cmsmasters_tribe_events_views_v2 .tribe-events-widget.tribe-common.tribe-events.tribe-events-widget-events-shortcode-month .tribe-events-calendar-month-mobile-events__mobile-event-title,
+	.cmsmasters_tribe_events_views_v2 .tribe-events-widget.tribe-common.tribe-events.tribe-events-widget-events-shortcode-month .tribe-events-calendar-month-mobile-events__mobile-event-title a,
+	.cmsmasters_tribe_events_views_v2 .tribe-events-widget.tribe-common.tribe-events.tribe-events-view--widget-featured-venue .tribe-events-widget-featured-venue__event-title,
+	.cmsmasters_tribe_events_views_v2 .tribe-events-widget.tribe-common.tribe-events.tribe-events-view--widget-featured-venue .tribe-events-widget-featured-venue__event-title a,
+	.cmsmasters_tribe_events_views_v2 .tribe-events-widget.tribe-common.tribe-events.tribe-events-view--widget-events-list .tribe-events-widget-events-list__event-title,
+	.cmsmasters_tribe_events_views_v2 .tribe-events-widget.tribe-common.tribe-events.tribe-events-view--widget-events-list .tribe-events-widget-events-list__event-title a {
+		font-size:22px;
+		line-height:28px;
+	}
+
+	.cmsmasters_tribe_events_views_v2 .cmsmasters_sidebar .widgettitle,
+	.cmsmasters_tribe_events_views_v2 .tribe-events-widget.tribe-common.tribe-events.tribe-events-view--widget-countdown .tribe-events-widget-countdown__header-title,
+	.cmsmasters_tribe_events_views_v2 .tribe-events-widget.tribe-common.tribe-events.tribe-events-view--widget-featured-venue .tribe-events-widget-featured-venue__header-title,
+	.cmsmasters_tribe_events_views_v2 .tribe-events-widget.tribe-common.tribe-events.tribe-events-view--widget-events-list .tribe-events-widget-events-list__header-title {
+		font-family:'Bitter', Arial, Helvetica, 'Nimbus Sans L', sans-serif;
+		font-size:24px;
+		line-height:30px;
+		font-weight:700;
+		font-style:normal;
+		text-transform:none;
+		text-decoration:none;
+	}
+
+	.cmsmasters_tribe_events_views_v2 .tribe-common .tribe-events-calendar-list__event-datetime-wrapper,
+	.cmsmasters_tribe_events_views_v2 .tribe-common .tribe-events-calendar-list__event-venue,
+	.cmsmasters_tribe_events_views_v2 .tribe-common .tribe-events-calendar-list__event-cost,
+	.cmsmasters_tribe_events_views_v2 .tribe-common .tribe-events-calendar-day__event-datetime-wrapper,
+	.cmsmasters_tribe_events_views_v2 .tribe-common .tribe-events-calendar-day__event-venue,
+	.cmsmasters_tribe_events_views_v2 .tribe-common .tribe-events-calendar-day__event-cost,
+	.cmsmasters_tribe_events_views_v2 .tribe-common .tribe-events-pro-photo__event-datetime,
+	.cmsmasters_tribe_events_views_v2 .tribe-common .tribe-events-pro-photo__event-venue,
+	.cmsmasters_tribe_events_views_v2 .tribe-common .tribe-events-pro-photo__event-cost,
+	.cmsmasters_tribe_events_views_v2 .tribe-common .tribe-events-pro-summary__event-datetime-wrapper,
+	.cmsmasters_tribe_events_views_v2 .tribe-common .tribe-events-pro-summary__event-venue,
+	.cmsmasters_tribe_events_views_v2 .tribe-common .tribe-events-pro-summary__event-cost,
+	.tribe-events-calendar-month__calendar-event-tooltip .tribe-events-calendar-month__calendar-event-tooltip-datetime,
+	.tribe-events-calendar-month__calendar-event-tooltip .tribe-events-calendar-month__calendar-event-tooltip-cost,
+	.cmsmasters_tribe_events_views_v2 .tribe-events-single .tribe-events-schedule,
+	.cmsmasters_tribe_events_views_v2 .tribe-events-single .tribe-events-schedule *,
+	.cmsmasters_tribe_events_views_v2 .tribe-events-widget.tribe-common.tribe-events.tribe-events-widget-events-week .tribe-events-header,
+	.cmsmasters_tribe_events_views_v2 .tribe-events-widget.tribe-common.tribe-events.tribe-events-widget-events-week .tribe-events-pro-week-mobile-events__event-datetime-wrapper,
+	.cmsmasters_tribe_events_views_v2 .tribe-events-widget.tribe-common.tribe-events.tribe-events-widget-events-week .tribe-events-pro-week-mobile-events__event-venue,
+	.cmsmasters_tribe_events_views_v2 .tribe-events-widget.tribe-common.tribe-events.tribe-events-widget-events-week .tribe-events-pro-week-mobile-events__event-cost,
+	.cmsmasters_tribe_events_views_v2 .tribe-events-widget.tribe-common.tribe-events.tribe-events-widget-shortcode-events-week .tribe-events-header,
+	.cmsmasters_tribe_events_views_v2 .tribe-events-widget.tribe-common.tribe-events.tribe-events-widget-shortcode-events-week .tribe-events-pro-week-mobile-events__event-datetime-wrapper,
+	.cmsmasters_tribe_events_views_v2 .tribe-events-widget.tribe-common.tribe-events.tribe-events-widget-shortcode-events-week .tribe-events-pro-week-mobile-events__event-venue,
+	.cmsmasters_tribe_events_views_v2 .tribe-events-widget.tribe-common.tribe-events.tribe-events-widget-shortcode-events-week .tribe-events-pro-week-mobile-events__event-cost,
+	.cmsmasters_tribe_events_views_v2 .tribe-events-widget.tribe-common.tribe-events.tribe-events-widget-events-month .tribe-events-calendar-month-mobile-events__mobile-event-datetime,
+	.cmsmasters_tribe_events_views_v2 .tribe-events-widget.tribe-common.tribe-events.tribe-events-widget-events-shortcode-month .tribe-events-calendar-month-mobile-events__mobile-event-datetime,
+	.cmsmasters_tribe_events_views_v2 .tribe-events-widget.tribe-common.tribe-events.tribe-events-view--widget-countdown .tribe-events-widget-countdown__event-title,
+	.cmsmasters_tribe_events_views_v2 .tribe-events-widget.tribe-common.tribe-events.tribe-events-view--widget-countdown .tribe-events-widget-countdown__event-title a,
+	.cmsmasters_tribe_events_views_v2 .tribe-events-widget.tribe-common.tribe-events.tribe-events-view--widget-featured-venue .tribe-events-widget-featured-venue__venue-name,
+	.cmsmasters_tribe_events_views_v2 .tribe-events-widget.tribe-common.tribe-events.tribe-events-view--widget-featured-venue .tribe-events-widget-featured-venue__venue-name a,
+	.cmsmasters_tribe_events_views_v2 .tribe-events-widget.tribe-common.tribe-events.tribe-events-view--widget-featured-venue .tribe-events-widget-featured-venue__event-datetime-wrapper,
+	.cmsmasters_tribe_events_views_v2 .tribe-events-widget.tribe-common.tribe-events.tribe-events-view--widget-events-list .tribe-events-widget-events-list__event-datetime-wrapper,
+	.cmsmasters_tribe_events_views_v2 .tribe-events-widget.tribe-common.tribe-events.tribe-events-view--widget-events-list .tribe-events-widget-events-list__event-venue a,
+	.cmsmasters_tribe_events_views_v2 .tribe-events-widget.tribe-common.tribe-events.tribe-events-view--widget-events-list .tribe-events-widget-events-list__event-organizer-title-wrapper a {
+		font-family:'Bitter', Arial, Helvetica, 'Nimbus Sans L', sans-serif;
+		font-size:16px;
+		line-height:20px;
+		font-weight:700;
+		font-style:normal;
+		text-transform:none;
+		text-decoration:none;
+	}
+
+	.tribe-events-calendar-month__calendar-event-tooltip .tribe-events-calendar-month__calendar-event-tooltip-datetime,
+	.tribe-events-calendar-month__calendar-event-tooltip .tribe-events-calendar-month__calendar-event-tooltip-cost,
+	.cmsmasters_tribe_events_views_v2 .tribe-common .tribe-events-pro-map__event-datetime-wrapper,
+	.cmsmasters_tribe_events_views_v2 .tribe-common .tribe-events-pro-map__event-venue,
+	.cmsmasters_tribe_events_views_v2 .tribe-common .tribe-events-pro-map__event-cost,
+	.cmsmasters_tribe_events_views_v2 .tribe-events-widget.tribe-common.tribe-events.tribe-events-widget-events-week .tribe-events-pro-week-mobile-events__event-datetime-wrapper,
+	.cmsmasters_tribe_events_views_v2 .tribe-events-widget.tribe-common.tribe-events.tribe-events-widget-events-week .tribe-events-pro-week-mobile-events__event-venue,
+	.cmsmasters_tribe_events_views_v2 .tribe-events-widget.tribe-common.tribe-events.tribe-events-widget-events-week .tribe-events-pro-week-mobile-events__event-cost,
+	.cmsmasters_tribe_events_views_v2 .tribe-events-widget.tribe-common.tribe-events.tribe-events-widget-shortcode-events-week .tribe-events-pro-week-mobile-events__event-datetime-wrapper,
+	.cmsmasters_tribe_events_views_v2 .tribe-events-widget.tribe-common.tribe-events.tribe-events-widget-shortcode-events-week .tribe-events-pro-week-mobile-events__event-venue,
+	.cmsmasters_tribe_events_views_v2 .tribe-events-widget.tribe-common.tribe-events.tribe-events-widget-shortcode-events-week .tribe-events-pro-week-mobile-events__event-cost,
+	.cmsmasters_tribe_events_views_v2 .tribe-events-widget.tribe-common.tribe-events.tribe-events-widget-events-month .tribe-events-calendar-month-mobile-events__mobile-event-datetime,
+	.cmsmasters_tribe_events_views_v2 .tribe-events-widget.tribe-common.tribe-events.tribe-events-widget-events-shortcode-month .tribe-events-calendar-month-mobile-events__mobile-event-datetime,
+	.cmsmasters_tribe_events_views_v2 .tribe-events-widget.tribe-common.tribe-events.tribe-events-view--widget-featured-venue .tribe-events-widget-featured-venue__event-datetime-wrapper,
+	.cmsmasters_tribe_events_views_v2 .tribe-events-widget.tribe-common.tribe-events.tribe-events-view--widget-events-list .tribe-events-widget-events-list__event-datetime-wrapper {
+		font-size:14px;
+		line-height:18px;
+	}
+
+	.cmsmasters_tribe_events_views_v2 .tribe-events .tribe-events-c-nav__next,
+	.cmsmasters_tribe_events_views_v2 .tribe-events .tribe-events-c-nav__prev,
+	.cmsmasters_tribe_events_views_v2 .tribe-events-pro .tribe-events-c-small-cta__link {
+		font-family:'Bitter', Arial, Helvetica, 'Nimbus Sans L', sans-serif;
+		font-size:14px;
+		line-height:36px;
+		font-weight:700;
+		font-style:normal;
+		text-transform:none;
+	}
+
+	.cmsmasters_tribe_events_views_v2 .tribe-events-pro .tribe-events-c-small-cta__link {
+		font-size:12px;
+		line-height:34px;
+	}
+/***************** Finish Tribe Events Font Styles ******************/
+
+/***************** Start Gutenberg Module Custom Font Styles ******************/
+	
+	/* Start H2 Font */
+	.post-type-post .editor-post-title__block .editor-post-title__input {
+		font-family:'Bitter', Arial, Helvetica, 'Nimbus Sans L', sans-serif;
+		font-size:30px;
+		line-height:36px;
+		font-weight:700;
+		font-style:normal;
+		text-transform:none;
+		text-decoration:none;
+	}
+	/* Finish H2 Font */
+
+/***************** Finish Gutenberg Module Custom Font Styles ******************/
+
+
+
+
+
+/***************** Start Gutenberg Module General Font Styles ******************/
+
+	/* Start Content Font */
+	body .editor-styles-wrapper,
+	body .editor-styles-wrapper p,
+	 p.has-drop-cap:not(:focus)::first-letter,
+	 .wp-block-image figcaption,
+	 .wp-block-gallery .blocks-gallery-image figcaption,
+	 .wp-block-gallery .blocks-gallery-item figcaption,
+	 .wp-block-gallery .gallery-item .gallery-caption,
+	 .wp-block-audio figcaption,
+	 .wp-block-video figcaption,
+	 .wp-caption dd,
+	 div.wp-block ul,
+	 div.wp-block ul > li,
+	 div.wp-block ol,
+	 div.wp-block ol > li,
+	 .wp-block-latest-comments.has-avatars .wp-block-latest-comments__comment-meta, 
+	 .wp-block-latest-comments .wp-block-latest-comments__comment-meta,
+	 .wp-block-latest-comments.has-avatars .wp-block-latest-comments__comment-excerpt p, 
+	 .wp-block-latest-comments .wp-block-latest-comments__comment-excerpt p,
+	 .wp-block-freeform,
+	 .wp-block-freeform p,
+	 .wp-block-freeform.mce-content-body {
+		font-family:Arial, Helvetica, 'Nimbus Sans L', sans-serif;
+		font-size:13px;
+		line-height:20px;
+		font-weight:normal;
+		font-style:normal;
+	}
+	
+	 p.has-drop-cap:not(:focus)::first-letter {
+		font-size:3em;
+		line-height:1.2em;
+	}
+	/* Finish Content Font */
+	
+	
+	/* Start Link Font */
+	.editor-styles-wrapper a,
+	.editor-styles-wrapper .wp-block-file .wp-block-file__textlink .editor-rich-text__tinymce {
+		font-family:Arial, Helvetica, 'Nimbus Sans L', sans-serif;
+		font-size:13px;
+		line-height:20px;
+		font-weight:normal;
+		font-style:normal;
+		text-transform:none;
+		text-decoration:none;
+	}
+	/* Finish Link Font */
+	
+	
+	/* Start H1 Font */
+	 .wp-block-heading h1,
+	 .wp-block-heading h1.editor-rich-text__tinymce,
+	body .editor-styles-wrapper h1,
+	.editor-styles-wrapper .wp-block-freeform.block-library-rich-text__tinymce h1,
+	.editor-post-title__block .editor-post-title__input {
+		font-family:'Bitter', Arial, Helvetica, 'Nimbus Sans L', sans-serif;
+		font-size:36px;
+		line-height:40px;
+		font-weight:700;
+		font-style:normal;
+		text-transform:none;
+		text-decoration:none;
+	}
+	/* Finish H1 Font */
+	
+	
+	/* Start H2 Font */
+	 .wp-block-heading h2,
+	 .wp-block-heading h2.editor-rich-text__tinymce,
+	body .editor-styles-wrapper h2,
+	.editor-styles-wrapper .wp-block-freeform.block-library-rich-text__tinymce h2,
+	 h2.editor-rich-text__tinymce,
+	 .wp-block-cover h2, 
+	 .wp-block-cover .wp-block-cover-image-text, 
+	 .wp-block-cover-image h2, 
+	 .wp-block-cover-image .wp-block-cover-image-text {
+		font-family:'Bitter', Arial, Helvetica, 'Nimbus Sans L', sans-serif;
+		font-size:30px;
+		line-height:36px;
+		font-weight:700;
+		font-style:normal;
+		text-transform:none;
+		text-decoration:none;
+	}
+	/* Finish H2 Font */
+	
+	
+	/* Start H3 Font */
+	 .wp-block-heading h3,
+	 .wp-block-heading h3.editor-rich-text__tinymce,
+	body .editor-styles-wrapper h3,
+	.editor-styles-wrapper .wp-block-freeform.block-library-rich-text__tinymce h3 {
+		font-family:'Bitter', Arial, Helvetica, 'Nimbus Sans L', sans-serif;
+		font-size:24px;
+		line-height:30px;
+		font-weight:700;
+		font-style:normal;
+		text-transform:none;
+		text-decoration:none;
+	}
+	/* Finish H3 Font */
+	
+	
+	/* Start H4 Font */
+	 .wp-block-heading h4,
+	 .wp-block-heading h4.editor-rich-text__tinymce,
+	body .editor-styles-wrapper h4,
+	.editor-styles-wrapper .wp-block-freeform.block-library-rich-text__tinymce h4 {
+		font-family:'Bitter', Arial, Helvetica, 'Nimbus Sans L', sans-serif;
+		font-size:24px;
+		line-height:30px;
+		font-weight:400;
+		font-style:italic;
+		text-transform:none;
+		text-decoration:none;
+	}
+	/* Finish H4 Font */
+	
+	
+	/* Start H5 Font */
+	 .wp-block-heading h5,
+	 .wp-block-heading h5.editor-rich-text__tinymce,
+	body .editor-styles-wrapper h5,
+	.editor-styles-wrapper .wp-block-freeform.block-library-rich-text__tinymce h5 {
+		font-family:'Bitter', Arial, Helvetica, 'Nimbus Sans L', sans-serif;
+		font-size:18px;
+		line-height:24px;
+		font-weight:700;
+		font-style:normal;
+		text-transform:none;
+		text-decoration:none;
+	}
+	/* Finish H5 Font */
+	
+	
+	/* Start H6 Font */
+	 .wp-block-heading h6,
+	 .wp-block-heading h6.editor-rich-text__tinymce,
+	body .editor-styles-wrapper h6,
+	.editor-styles-wrapper .wp-block-freeform.block-library-rich-text__tinymce h6 {
+		font-family:'Bitter', Arial, Helvetica, 'Nimbus Sans L', sans-serif;
+		font-size:16px;
+		line-height:20px;
+		font-weight:700;
+		font-style:normal;
+		text-transform:none;
+		text-decoration:none;
+	}
+	/* Finish H6 Font */
+	
+	
+	/* Start Button Font */
+	 .wp-block-button .wp-block-button__link,
+	 .wp-block-file .wp-block-file__button {
+		font-family:'Bitter', Arial, Helvetica, 'Nimbus Sans L', sans-serif;
+		font-size:14px;
+		line-height:36px;
+		font-weight:700;
+		font-style:normal;
+		text-transform:none;
+	}
+	/* Finish Button Font */
+	
+	
+	/* Start Small Text Font */
+	 small,
+	 .wp-block-latest-posts .wp-block-latest-posts__post-date,
+	 .wp-block-latest-comments .wp-block-latest-comments__comment-date {
+		font-family:'Bitter', Arial, Helvetica, 'Nimbus Sans L', sans-serif;
+		font-size:10px;
+		line-height:20px;
+		font-weight:normal;
+		font-style:italic;
+		text-transform:none;
+	}
+	/* Finish Small Text Font */
+	
+	
+	/* Start Text Fields Font */
+	.editor-styles-wrapper select,
+	.editor-styles-wrapper option {
+		font-family:Arial, Helvetica, 'Nimbus Sans L', sans-serif;
+		font-size:13px;
+		line-height:20px;
+		font-weight:normal;
+		font-style:normal;
+	}
+	
+	.editor-styles-wrapper select {
+		line-height:1em;
+	}
+	/* Finish Text Fields Font */
+	
+	
+	/* Start Blockquote Font */
+	 .wp-block-quote,
+	 .wp-block-quote.is-large,
+	 .wp-block-quote.is-style-large,
+	 .wp-block-pullquote,
+	.editor-styles-wrapper .wp-block-freeform blockquote,
+	.editor-styles-wrapper .wp-block-freeform blockquote p {
+		font-family:'Bitter', Arial, Helvetica, 'Nimbus Sans L', sans-serif;
+		font-size:24px;
+		line-height:30px;
+		font-weight:400;
+		font-style:italic;
+	}
+	
+	 .wp-block-quote.is-large,
+	 .wp-block-quote.is-style-large {
+		font-size:28px;
+		line-height:34px;
+	}
+	
+	.editor-styles-wrapper q {
+		font-family:'Bitter', Arial, Helvetica, 'Nimbus Sans L', sans-serif;
+		font-weight:400;
+		font-style:italic;
+	}
+	/* Finish Blockquote Font */
+
+/***************** Finish Gutenberg Module General Font Styles ******************/
+

@@ -1,0 +1,4153 @@
+msgid ""
+msgstr ""
+"Project-Id-Version: CMSMasters Content Composer 1.6.5\n"
+"Report-Msgid-Bugs-To: \n"
+"POT-Creation-Date: 2022-11-16 16:04+0200\n"
+"PO-Revision-Date: 2022-11-16 16:04+0200\n"
+"Last-Translator: cmsmasters <cmsmstrs@gmail.com>\n"
+"Language-Team: cmsmasters <cmsmstrs@gmail.com>\n"
+"Language: en_US\n"
+"MIME-Version: 1.0\n"
+"Content-Type: text/plain; charset=UTF-8\n"
+"Content-Transfer-Encoding: 8bit\n"
+"Plural-Forms: nplurals=2; plural=(n != 1);\n"
+"X-Poedit-KeywordsList: __;_e;esc_html__;esc_html_e;esc_attr__;esc_attr_e\n"
+"X-Poedit-Basepath: .\n"
+"X-Poedit-SourceCharset: UTF-8\n"
+"X-Generator: Poedit 3.0.1\n"
+"X-Poedit-SearchPath-0: .\n"
+
+#: cmsms-content-composer.php:152 cmsms-content-composer.php:233
+#: inc/profile/profiles-post-type.php:104 inc/shortcodes.php:1272
+#: inc/shortcodes.php:1438 inc/shortcodes.php:1688 inc/widgets.php:144
+#: inc/widgets.php:362 inc/widgets.php:444 inc/widgets.php:519
+#: inc/widgets.php:645 inc/widgets.php:802
+msgid "Title"
+msgstr ""
+
+#: cmsms-content-composer.php:153 cmsms-content-composer.php:1193
+msgid "Subtitle"
+msgstr ""
+
+#: cmsms-content-composer.php:154 cmsms-content-composer.php:529
+msgid "Content"
+msgstr ""
+
+#: cmsms-content-composer.php:155
+msgid "Icon"
+msgstr ""
+
+#: cmsms-content-composer.php:156 cmsms-content-composer.php:730
+#: cmsms-content-composer.php:1190 inc/widgets.php:149 inc/widgets.php:159
+#: inc/widgets.php:169 inc/widgets.php:179 inc/widgets.php:189
+#: inc/widgets.php:199
+msgid "Image"
+msgstr ""
+
+#: cmsms-content-composer.php:157
+msgid "Number"
+msgstr ""
+
+#: cmsms-content-composer.php:158
+msgid "Size"
+msgstr ""
+
+#: cmsms-content-composer.php:159
+msgid "Button"
+msgstr ""
+
+#: cmsms-content-composer.php:160 inc/widgets.php:154 inc/widgets.php:164
+#: inc/widgets.php:174 inc/widgets.php:184 inc/widgets.php:194
+#: inc/widgets.php:204
+msgid "Link"
+msgstr ""
+
+#: cmsms-content-composer.php:161 inc/widgets.php:224
+msgid "Divider"
+msgstr ""
+
+#: cmsms-content-composer.php:162
+msgid "Color"
+msgstr ""
+
+#: cmsms-content-composer.php:163
+msgid "Mode"
+msgstr ""
+
+#: cmsms-content-composer.php:164 inc/shortcodes.php:3071
+#: inc/shortcodes.php:5568
+msgid "Name"
+msgstr ""
+
+#: cmsms-content-composer.php:165 cmsms-content-composer.php:700
+msgid "Icon Type"
+msgstr ""
+
+#: cmsms-content-composer.php:166
+msgid "Order By"
+msgstr ""
+
+#: cmsms-content-composer.php:167 inc/profile/profiles-post-type.php:108
+#: inc/project/projects-post-type.php:125
+msgid "Order"
+msgstr ""
+
+#: cmsms-content-composer.php:168
+msgid ""
+"Designates the ascending or descending order of the 'order by' parameter"
+msgstr ""
+
+#: cmsms-content-composer.php:169 cmsms-content-composer.php:228
+#: inc/profile/profiles-post-type.php:106
+#: inc/project/projects-post-type.php:121
+msgid "Categories"
+msgstr ""
+
+#: cmsms-content-composer.php:170
+msgid "Layout"
+msgstr ""
+
+#: cmsms-content-composer.php:171
+msgid "click here"
+msgstr ""
+
+#: cmsms-content-composer.php:172
+msgid "for more information"
+msgstr ""
+
+#: cmsms-content-composer.php:173
+msgid "Columns Count"
+msgstr ""
+
+#: cmsms-content-composer.php:174
+msgid "number"
+msgstr ""
+
+#: cmsms-content-composer.php:175
+msgid "(0 if empty)"
+msgstr ""
+
+#: cmsms-content-composer.php:176
+msgid "If empty, default color scheme will be applied"
+msgstr ""
+
+#: cmsms-content-composer.php:177
+msgid "Note:"
+msgstr ""
+
+#: cmsms-content-composer.php:178
+msgid "Click here to change this text"
+msgstr ""
+
+#: cmsms-content-composer.php:179
+msgid "number, in pixels (default value if empty or 0)"
+msgstr ""
+
+#: cmsms-content-composer.php:180
+msgid "Text Align"
+msgstr ""
+
+#: cmsms-content-composer.php:181
+msgid "Link Target"
+msgstr ""
+
+#: cmsms-content-composer.php:182
+msgid "Open link in a SAME tab/window"
+msgstr ""
+
+#: cmsms-content-composer.php:183
+msgid "Open link in a NEW tab/window"
+msgstr ""
+
+#: cmsms-content-composer.php:184
+msgid "number, in pixels (default value if empty)"
+msgstr ""
+
+#: cmsms-content-composer.php:185 cmsms-content-composer.php:198
+msgid "number, in pixels"
+msgstr ""
+
+#: cmsms-content-composer.php:186 cmsms-content-composer.php:1258
+msgid "Enter your link here"
+msgstr ""
+
+#: cmsms-content-composer.php:187
+msgid "Top Margin"
+msgstr ""
+
+#: cmsms-content-composer.php:188
+msgid "Bottom Margin"
+msgstr ""
+
+#: cmsms-content-composer.php:189
+msgid "Autoplay"
+msgstr ""
+
+#: cmsms-content-composer.php:190 cmsms-content-composer.php:575
+msgid "Animate slider automatically"
+msgstr ""
+
+#: cmsms-content-composer.php:191 cmsms-content-composer.php:1298
+msgid "Repeat"
+msgstr ""
+
+#: cmsms-content-composer.php:192 inc/widgets.php:665 inc/widgets.php:827
+msgid "Preload"
+msgstr ""
+
+#: cmsms-content-composer.php:193 inc/widgets.php:650 inc/widgets.php:655
+#: inc/widgets.php:660
+msgid "Audio"
+msgstr ""
+
+#: cmsms-content-composer.php:194
+msgid "Layout Mode"
+msgstr ""
+
+#: cmsms-content-composer.php:195
+msgid "Metadata"
+msgstr ""
+
+#: cmsms-content-composer.php:196
+msgid "Height"
+msgstr ""
+
+#: cmsms-content-composer.php:197
+msgid "Border"
+msgstr ""
+
+#: cmsms-content-composer.php:199
+msgid "Pause Time"
+msgstr ""
+
+#: cmsms-content-composer.php:200
+msgid "if '0' - autoslide disabled, if empty - '5' (in seconds)"
+msgstr ""
+
+#: cmsms-content-composer.php:201
+msgid "Pause on Hover"
+msgstr ""
+
+#: cmsms-content-composer.php:202
+msgid "You can set any border radius rule here."
+msgstr ""
+
+#: cmsms-content-composer.php:203 cmsms-content-composer.php:536
+msgid "For creating correct rule please use"
+msgstr ""
+
+#: cmsms-content-composer.php:204 cmsms-content-composer.php:428
+msgid "border radius generator"
+msgstr ""
+
+#: cmsms-content-composer.php:205
+msgid "But copy only value of the first rule, for example like"
+msgstr ""
+
+#: cmsms-content-composer.php:206 cmsms-content-composer.php:430
+msgid "on this screenshot"
+msgstr ""
+
+#: cmsms-content-composer.php:212
+msgid "Default"
+msgstr ""
+
+#: cmsms-content-composer.php:213
+msgid "Left"
+msgstr ""
+
+#: cmsms-content-composer.php:214
+msgid "Center"
+msgstr ""
+
+#: cmsms-content-composer.php:215
+msgid "Right"
+msgstr ""
+
+#: cmsms-content-composer.php:216
+msgid "Enable"
+msgstr ""
+
+#: cmsms-content-composer.php:217
+msgid "Block"
+msgstr ""
+
+#: cmsms-content-composer.php:218
+msgid "Inline"
+msgstr ""
+
+#: cmsms-content-composer.php:219
+msgid "Inline-Block"
+msgstr ""
+
+#: cmsms-content-composer.php:220
+msgid "Show"
+msgstr ""
+
+#: cmsms-content-composer.php:221 inc/project/projects-post-type.php:123
+#: inc/shortcodes.php:5570
+msgid "Date"
+msgstr ""
+
+#: cmsms-content-composer.php:222
+msgid "ID"
+msgstr ""
+
+#: cmsms-content-composer.php:223
+msgid "Menu Order"
+msgstr ""
+
+#: cmsms-content-composer.php:224
+msgid "Popular"
+msgstr ""
+
+#: cmsms-content-composer.php:225
+msgid "Random"
+msgstr ""
+
+#: cmsms-content-composer.php:226
+msgid "ASC"
+msgstr ""
+
+#: cmsms-content-composer.php:227
+msgid "DESC"
+msgstr ""
+
+#: cmsms-content-composer.php:229 inc/profile/profiles-post-type.php:107
+#: inc/project/projects-post-type.php:124
+msgid "Comments"
+msgstr ""
+
+#: cmsms-content-composer.php:230 inc/like/likes-post-type.php:16
+msgid "Likes"
+msgstr ""
+
+#: cmsms-content-composer.php:231
+msgid "Author"
+msgstr ""
+
+#: cmsms-content-composer.php:232 inc/project/projects-post-type.php:122
+msgid "Tags"
+msgstr ""
+
+#: cmsms-content-composer.php:234
+msgid "Excerpt"
+msgstr ""
+
+#: cmsms-content-composer.php:235
+msgid "Image Rollover"
+msgstr ""
+
+#: cmsms-content-composer.php:236
+msgid "'Read More' button"
+msgstr ""
+
+#: cmsms-content-composer.php:237
+msgid "Side Icon"
+msgstr ""
+
+#: cmsms-content-composer.php:238
+msgid "Top Icon"
+msgstr ""
+
+#: cmsms-content-composer.php:239
+msgid "Vertical"
+msgstr ""
+
+#: cmsms-content-composer.php:240
+msgid "Horizontal"
+msgstr ""
+
+#: cmsms-content-composer.php:241
+msgid "Left side"
+msgstr ""
+
+#: cmsms-content-composer.php:242
+msgid "Right side"
+msgstr ""
+
+#: cmsms-content-composer.php:243
+msgid "Choose icon for your button"
+msgstr ""
+
+#: cmsms-content-composer.php:244 cmsms-content-composer.php:896
+msgid "Slider"
+msgstr ""
+
+#: cmsms-content-composer.php:245
+msgid "Grid"
+msgstr ""
+
+#: cmsms-content-composer.php:246
+msgid "Short"
+msgstr ""
+
+#: cmsms-content-composer.php:247
+#: framework/cmsms-composer-lightbox-functions.php:509
+msgid "Medium"
+msgstr ""
+
+#: cmsms-content-composer.php:248
+msgid "Long"
+msgstr ""
+
+#: cmsms-content-composer.php:249
+msgid "Solid"
+msgstr ""
+
+#: cmsms-content-composer.php:250
+msgid "Dotted"
+msgstr ""
+
+#: cmsms-content-composer.php:251
+msgid "Dashed"
+msgstr ""
+
+#: cmsms-content-composer.php:252
+msgid "Double"
+msgstr ""
+
+#: cmsms-content-composer.php:253
+msgid "Groove"
+msgstr ""
+
+#: cmsms-content-composer.php:254
+msgid "Ridge"
+msgstr ""
+
+#: cmsms-content-composer.php:255
+msgid "Inset"
+msgstr ""
+
+#: cmsms-content-composer.php:256
+msgid "Outset"
+msgstr ""
+
+#: cmsms-content-composer.php:257
+msgid "Decimal number"
+msgstr ""
+
+#: cmsms-content-composer.php:258
+msgid "Decimal leading zero number"
+msgstr ""
+
+#: cmsms-content-composer.php:259
+msgid "Lower roman number"
+msgstr ""
+
+#: cmsms-content-composer.php:260
+msgid "Upper roman number"
+msgstr ""
+
+#: cmsms-content-composer.php:261
+msgid "Lower greek number"
+msgstr ""
+
+#: cmsms-content-composer.php:262
+msgid "Lower latin number"
+msgstr ""
+
+#: cmsms-content-composer.php:263
+msgid "Upper latin number"
+msgstr ""
+
+#: cmsms-content-composer.php:264
+msgid "Change background on hover"
+msgstr ""
+
+#: cmsms-content-composer.php:265
+msgid "Background slide to left"
+msgstr ""
+
+#: cmsms-content-composer.php:266
+msgid "Background slide to right"
+msgstr ""
+
+#: cmsms-content-composer.php:267
+msgid "Background slide to top"
+msgstr ""
+
+#: cmsms-content-composer.php:268
+msgid "Background slide to bottom"
+msgstr ""
+
+#: cmsms-content-composer.php:269
+msgid "Background expand vertically"
+msgstr ""
+
+#: cmsms-content-composer.php:270
+msgid "Background expand horizontally"
+msgstr ""
+
+#: cmsms-content-composer.php:271
+msgid "Background expand diagonally"
+msgstr ""
+
+#: cmsms-content-composer.php:272
+msgid "Shadow"
+msgstr ""
+
+#: cmsms-content-composer.php:273
+msgid "Icon on dark background"
+msgstr ""
+
+#: cmsms-content-composer.php:274
+msgid "Icon on light background"
+msgstr ""
+
+#: cmsms-content-composer.php:275
+msgid "Icon with divider"
+msgstr ""
+
+#: cmsms-content-composer.php:276
+msgid "Inverse icon color"
+msgstr ""
+
+#: cmsms-content-composer.php:277
+msgid "Icon slide from left"
+msgstr ""
+
+#: cmsms-content-composer.php:278
+msgid "Icon slide from right"
+msgstr ""
+
+#: cmsms-content-composer.php:279
+msgid "Replace with icon from left"
+msgstr ""
+
+#: cmsms-content-composer.php:280
+msgid "Replace with icon from right"
+msgstr ""
+
+#: cmsms-content-composer.php:281
+msgid "Replace with icon from top"
+msgstr ""
+
+#: cmsms-content-composer.php:282
+msgid "Replace with icon from bottom"
+msgstr ""
+
+#: cmsms-content-composer.php:286
+msgid "Animation"
+msgstr ""
+
+#: cmsms-content-composer.php:287
+msgid ""
+"Shortcode animation effect when a user scrolls to its position for the first "
+"time."
+msgstr ""
+
+#: cmsms-content-composer.php:288
+msgid "This option works only in modern browsers"
+msgstr ""
+
+#: cmsms-content-composer.php:289
+msgid "Animation Delay"
+msgstr ""
+
+#: cmsms-content-composer.php:290
+msgid "Delay before shortcode animation starts"
+msgstr ""
+
+#: cmsms-content-composer.php:291
+msgid "number, in milliseconds (1 second = 1000 milliseconds)"
+msgstr ""
+
+#: cmsms-content-composer.php:294
+msgid "Additional Classes"
+msgstr ""
+
+#: cmsms-content-composer.php:295
+msgid ""
+"You can add additional CSS classes (separated by spaces) to the shortcode, "
+"if you wish to style content elements differently"
+msgstr ""
+
+#: cmsms-content-composer.php:298 inc/shortcodes.php:5273
+#: inc/shortcodes.php:5564
+msgid "Filter"
+msgstr ""
+
+#: cmsms-content-composer.php:299
+msgid "Filter Button Text"
+msgstr ""
+
+#: cmsms-content-composer.php:300
+msgid "Enter filter button custom title"
+msgstr ""
+
+#: cmsms-content-composer.php:301
+msgid "if empty, default filter button title will be used"
+msgstr ""
+
+#: cmsms-content-composer.php:302
+msgid "This option works only if filter enabled"
+msgstr ""
+
+#: cmsms-content-composer.php:303
+msgid "Filter 'All Categories' Text"
+msgstr ""
+
+#: cmsms-content-composer.php:304
+msgid "Enter filter 'All Categories' custom text"
+msgstr ""
+
+#: cmsms-content-composer.php:305
+msgid "if empty, default filter 'All Categories' text will be used"
+msgstr ""
+
+#: cmsms-content-composer.php:306
+msgid "Sorting By Name Button Text"
+msgstr ""
+
+#: cmsms-content-composer.php:307
+msgid "Enter sorting by name button custom title"
+msgstr ""
+
+#: cmsms-content-composer.php:308
+msgid "if empty, default sorting by name button title will be used"
+msgstr ""
+
+#: cmsms-content-composer.php:309
+msgid "Sorting By Date Button Text"
+msgstr ""
+
+#: cmsms-content-composer.php:310
+msgid "Enter sorting by date button custom title"
+msgstr ""
+
+#: cmsms-content-composer.php:311
+msgid "if empty, default sorting by date button title will be used"
+msgstr ""
+
+#: cmsms-content-composer.php:312
+msgid "This option works only if sorting enabled"
+msgstr ""
+
+#: cmsms-content-composer.php:313 cmsms-content-composer.php:316
+msgid "Pagination"
+msgstr ""
+
+#: cmsms-content-composer.php:314
+msgid "'Load More' button"
+msgstr ""
+
+#: cmsms-content-composer.php:315
+msgid "Disable additional posts"
+msgstr ""
+
+#: cmsms-content-composer.php:317
+msgid "Choose your method of viewing additional posts"
+msgstr ""
+
+#: cmsms-content-composer.php:318
+msgid "'Load More' Button Text"
+msgstr ""
+
+#: cmsms-content-composer.php:319
+msgid "Enter 'Load More' button custom title"
+msgstr ""
+
+#: cmsms-content-composer.php:320
+msgid "if empty, default 'Load More' button title will be used"
+msgstr ""
+
+#: cmsms-content-composer.php:321 cmsms-content-composer.php:540
+msgid "Background Color"
+msgstr ""
+
+#: cmsms-content-composer.php:329
+msgid "Text Block"
+msgstr ""
+
+#: cmsms-content-composer.php:336
+msgid "Heading"
+msgstr ""
+
+#: cmsms-content-composer.php:337
+msgid "Heading Text"
+msgstr ""
+
+#: cmsms-content-composer.php:338
+msgid "Heading Type"
+msgstr ""
+
+#: cmsms-content-composer.php:339
+msgid "Google Font"
+msgstr ""
+
+#: cmsms-content-composer.php:340
+msgid "Font Size"
+msgstr ""
+
+#: cmsms-content-composer.php:341
+msgid "Line Height"
+msgstr ""
+
+#: cmsms-content-composer.php:342
+msgid "Font Weight"
+msgstr ""
+
+#: cmsms-content-composer.php:343
+msgid "Font Style"
+msgstr ""
+
+#: cmsms-content-composer.php:344
+msgid "Heading Icon"
+msgstr ""
+
+#: cmsms-content-composer.php:345
+msgid "Heading Border Radius"
+msgstr ""
+
+#: cmsms-content-composer.php:346
+msgid "Enter heading background border radius."
+msgstr ""
+
+#: cmsms-content-composer.php:347
+msgid "Works only for headings with background color"
+msgstr ""
+
+#: cmsms-content-composer.php:348
+msgid "Heading Link"
+msgstr ""
+
+#: cmsms-content-composer.php:349
+msgid "Heading Custom Color"
+msgstr ""
+
+#: cmsms-content-composer.php:350
+msgid "If empty, heading will use color of parent section color scheme"
+msgstr ""
+
+#: cmsms-content-composer.php:351
+msgid "Heading Custom Background Color"
+msgstr ""
+
+#: cmsms-content-composer.php:352
+msgid "Heading Divider Custom Color"
+msgstr ""
+
+#: cmsms-content-composer.php:353
+msgid ""
+"If empty, heading divider will use border color of parent section color "
+"scheme"
+msgstr ""
+
+#: cmsms-content-composer.php:360
+msgid "Here you can add, edit, remove or sort audio links"
+msgstr ""
+
+#: cmsms-content-composer.php:361
+msgid ""
+"Please add audio in several formats for your shortcode to work properly in "
+"all browsers"
+msgstr ""
+
+#: cmsms-content-composer.php:362
+msgid "If checked, audio will play as soon as the audio is ready"
+msgstr ""
+
+#: cmsms-content-composer.php:363
+msgid "If checked, audio will be repeated from the beginning after finishing"
+msgstr ""
+
+#: cmsms-content-composer.php:364
+msgid "Specifies if and how the audio should be loaded when the page loads"
+msgstr ""
+
+#: cmsms-content-composer.php:365
+msgid "None - the audio should not be loaded when the page loads"
+msgstr ""
+
+#: cmsms-content-composer.php:366
+msgid "Auto - the audio should be loaded entirely when the page loads"
+msgstr ""
+
+#: cmsms-content-composer.php:367 cmsms-content-composer.php:1003
+msgid "Metadata - only metadata should be loaded when the page loads"
+msgstr ""
+
+#: cmsms-content-composer.php:373
+msgid "Blog"
+msgstr ""
+
+#: cmsms-content-composer.php:374
+msgid "Choose what parameter your posts will be ordered by"
+msgstr ""
+
+#: cmsms-content-composer.php:375
+msgid "Posts Number"
+msgstr ""
+
+#: cmsms-content-composer.php:376
+msgid "Enter the number of posts to be shown per page"
+msgstr ""
+
+#: cmsms-content-composer.php:377 cmsms-content-composer.php:815
+msgid "number, if empty - show all posts"
+msgstr ""
+
+#: cmsms-content-composer.php:378
+msgid "Show posts associated with certain categories"
+msgstr ""
+
+#: cmsms-content-composer.php:379 cmsms-content-composer.php:806
+msgid "If you don't choose any post categories, all your posts will be shown"
+msgstr ""
+
+#: cmsms-content-composer.php:380
+msgid "Standard"
+msgstr ""
+
+#: cmsms-content-composer.php:381
+msgid "Columns"
+msgstr ""
+
+#: cmsms-content-composer.php:382
+msgid "Timeline"
+msgstr ""
+
+#: cmsms-content-composer.php:383
+msgid "Choose columns layout mode for your blog posts"
+msgstr ""
+
+#: cmsms-content-composer.php:384
+msgid "Masonry"
+msgstr ""
+
+#: cmsms-content-composer.php:385 cmsms-content-composer.php:810
+msgid "Choose number of posts per row"
+msgstr ""
+
+#: cmsms-content-composer.php:386
+msgid ""
+"4 columns will be shown for pages with a fullwidth layout only. For pages "
+"with a sidebar enabled, maximum columns amount is 3."
+msgstr ""
+
+#: cmsms-content-composer.php:387 cmsms-content-composer.php:820
+msgid "Choose blog posts metadata you want to be shown"
+msgstr ""
+
+#: cmsms-content-composer.php:388
+msgid "If checked, blog posts category filter will be shown"
+msgstr ""
+
+#: cmsms-content-composer.php:395
+msgid "Show Button"
+msgstr ""
+
+#: cmsms-content-composer.php:396
+msgid "If checked, button will be shown"
+msgstr ""
+
+#: cmsms-content-composer.php:397 cmsms-content-composer.php:666
+msgid "Button Label"
+msgstr ""
+
+#: cmsms-content-composer.php:398 cmsms-content-composer.php:667
+msgid "Enter button label here"
+msgstr ""
+
+#: cmsms-content-composer.php:399 cmsms-content-composer.php:668
+#: cmsms-content-composer.php:1160
+msgid "Button Link"
+msgstr ""
+
+#: cmsms-content-composer.php:400 cmsms-content-composer.php:669
+msgid "Enter button link here"
+msgstr ""
+
+#: cmsms-content-composer.php:401 cmsms-content-composer.php:670
+msgid "Button Target"
+msgstr ""
+
+#: cmsms-content-composer.php:402
+msgid "Enter button target here"
+msgstr ""
+
+#: cmsms-content-composer.php:403 cmsms-content-composer.php:454
+msgid "Button Position"
+msgstr ""
+
+#: cmsms-content-composer.php:404 cmsms-content-composer.php:455
+msgid "Choose horizontal position for your button"
+msgstr ""
+
+#: cmsms-content-composer.php:405
+msgid "Choose Button Style"
+msgstr ""
+
+#: cmsms-content-composer.php:406
+msgid "Button Label Google Font"
+msgstr ""
+
+#: cmsms-content-composer.php:407
+msgid "Choose custom Google font for your button label"
+msgstr ""
+
+#: cmsms-content-composer.php:408
+msgid "if empty, theme default button label font will be used"
+msgstr ""
+
+#: cmsms-content-composer.php:409
+msgid "Button Label Font Size"
+msgstr ""
+
+#: cmsms-content-composer.php:410
+msgid "Choose custom font size for your button label "
+msgstr ""
+
+#: cmsms-content-composer.php:411
+msgid "if empty, theme default button label font size will be used"
+msgstr ""
+
+#: cmsms-content-composer.php:412
+msgid "Button Label Line Height"
+msgstr ""
+
+#: cmsms-content-composer.php:413
+msgid "Choose custom line height for your button label "
+msgstr ""
+
+#: cmsms-content-composer.php:414
+msgid "if empty, theme default button label line height will be used"
+msgstr ""
+
+#: cmsms-content-composer.php:415
+msgid "Button Label Font Weight"
+msgstr ""
+
+#: cmsms-content-composer.php:416
+msgid "Set font weight value for your button label"
+msgstr ""
+
+#: cmsms-content-composer.php:417
+msgid "Button Label Font Style"
+msgstr ""
+
+#: cmsms-content-composer.php:418
+msgid "Set font style value for your button label"
+msgstr ""
+
+#: cmsms-content-composer.php:419
+msgid "Button Left & Right Paddings"
+msgstr ""
+
+#: cmsms-content-composer.php:420
+msgid "Set right/left paddings for your button (to make it wider or narrower)"
+msgstr ""
+
+#: cmsms-content-composer.php:421
+msgid "if empty, theme default button paddings will be used"
+msgstr ""
+
+#: cmsms-content-composer.php:422
+msgid "Button Border Width"
+msgstr ""
+
+#: cmsms-content-composer.php:423
+msgid "Enter button border width"
+msgstr ""
+
+#: cmsms-content-composer.php:424
+msgid "Button Border Style"
+msgstr ""
+
+#: cmsms-content-composer.php:425
+msgid "Button Border Radius"
+msgstr ""
+
+#: cmsms-content-composer.php:425
+msgid "Enter button border radius (default if empty)."
+msgstr ""
+
+#: cmsms-content-composer.php:426
+msgid "You can set any border radius rule here. "
+msgstr ""
+
+#: cmsms-content-composer.php:427
+msgid "For creating correct rule please use "
+msgstr ""
+
+#: cmsms-content-composer.php:429
+msgid "But copy only value of the first rule, for example like "
+msgstr ""
+
+#: cmsms-content-composer.php:431
+msgid "Button Background Color"
+msgstr ""
+
+#: cmsms-content-composer.php:432
+msgid "Choose your custom button background color"
+msgstr ""
+
+#: cmsms-content-composer.php:433
+msgid "Button Text Color"
+msgstr ""
+
+#: cmsms-content-composer.php:434
+msgid "Choose your custom button text color"
+msgstr ""
+
+#: cmsms-content-composer.php:435
+msgid "Button Border Color"
+msgstr ""
+
+#: cmsms-content-composer.php:436
+msgid "Choose your custom button border color"
+msgstr ""
+
+#: cmsms-content-composer.php:437
+msgid "Button Background Color on Mouseover"
+msgstr ""
+
+#: cmsms-content-composer.php:438
+msgid "Choose your custom button background color on mouseover"
+msgstr ""
+
+#: cmsms-content-composer.php:439
+msgid "Button Text Color on Mouseover"
+msgstr ""
+
+#: cmsms-content-composer.php:440
+msgid "Choose your custom button text color on mouseover"
+msgstr ""
+
+#: cmsms-content-composer.php:441
+msgid "Button Border Color on Mouseover"
+msgstr ""
+
+#: cmsms-content-composer.php:442
+msgid "Choose your custom button border color on mouseover"
+msgstr ""
+
+#: cmsms-content-composer.php:443
+msgid "Button Icon"
+msgstr ""
+
+#: cmsms-content-composer.php:444
+msgid "Choose an icon for your button"
+msgstr ""
+
+#: cmsms-content-composer.php:445
+msgid "Enter button title here"
+msgstr ""
+
+#: cmsms-content-composer.php:446
+msgid "Choose custom Google font for your button"
+msgstr ""
+
+#: cmsms-content-composer.php:447
+msgid "if empty, theme default button title font will be used"
+msgstr ""
+
+#: cmsms-content-composer.php:448
+msgid "Choose custom font size for your button title"
+msgstr ""
+
+#: cmsms-content-composer.php:449
+msgid "if empty, theme default button title font size will be used"
+msgstr ""
+
+#: cmsms-content-composer.php:450
+msgid "Choose custom line height for your button title"
+msgstr ""
+
+#: cmsms-content-composer.php:451
+msgid "if empty, theme default button title line height will be used"
+msgstr ""
+
+#: cmsms-content-composer.php:452
+msgid "Set font weight value for your button title"
+msgstr ""
+
+#: cmsms-content-composer.php:453
+msgid "Choose font style for your button title"
+msgstr ""
+
+#: cmsms-content-composer.php:456
+msgid "Custom Button Colors"
+msgstr ""
+
+#: cmsms-content-composer.php:457
+msgid "If not checked, button will use parent section color scheme colors"
+msgstr ""
+
+#: cmsms-content-composer.php:464
+msgid "Clients"
+msgstr ""
+
+#: cmsms-content-composer.php:465
+msgid "Add, edit, remove or sort your clients here to be displayed on page"
+msgstr ""
+
+#: cmsms-content-composer.php:466
+msgid "Choose number of clients per row"
+msgstr ""
+
+#: cmsms-content-composer.php:467
+msgid "Client items height"
+msgstr ""
+
+#: cmsms-content-composer.php:468
+msgid "number, in pixels (default value is 180)"
+msgstr ""
+
+#: cmsms-content-composer.php:470
+msgid "Speed"
+msgstr ""
+
+#: cmsms-content-composer.php:471
+msgid "Slide speed in seconds"
+msgstr ""
+
+#: cmsms-content-composer.php:472
+msgid "If empty - 1 (in seconds)"
+msgstr ""
+
+#: cmsms-content-composer.php:473
+msgid "Slides Control"
+msgstr ""
+
+#: cmsms-content-composer.php:474
+msgid "Arrow Control"
+msgstr ""
+
+#: cmsms-content-composer.php:481
+msgid "Contact Form"
+msgstr ""
+
+#: cmsms-content-composer.php:482
+msgid "CMSMasters Contact Form Builder"
+msgstr ""
+
+#: cmsms-content-composer.php:483
+msgid "Contact Form 7"
+msgstr ""
+
+#: cmsms-content-composer.php:484
+msgid "Contact Form Plugin"
+msgstr ""
+
+#: cmsms-content-composer.php:485
+msgid "Choose one of supported contact form plugins"
+msgstr ""
+
+#: cmsms-content-composer.php:486
+msgid ""
+"Please make sure that the Contact Form plugin you have chosen is currently "
+"installed and activated."
+msgstr ""
+
+#: cmsms-content-composer.php:487
+msgid "Contact Form 7 - Form Name"
+msgstr ""
+
+#: cmsms-content-composer.php:488
+msgid "Choose your form name from Contact Form 7 plugin"
+msgstr ""
+
+#: cmsms-content-composer.php:489
+msgid "CMSMasters Contact Form Builder - Form Name"
+msgstr ""
+
+#: cmsms-content-composer.php:490
+msgid "Choose your form name from CMSMasters Contact Form Builder plugin"
+msgstr ""
+
+#: cmsms-content-composer.php:491
+msgid "CMSMasters Contact Form Builder - Email Address"
+msgstr ""
+
+#: cmsms-content-composer.php:492
+msgid ""
+"Enter email address for your CMSMasters Contact Form Builder plugin form"
+msgstr ""
+
+#: cmsms-content-composer.php:493
+msgid "You can enter multiple email addresses separated by commas"
+msgstr ""
+
+#: cmsms-content-composer.php:499
+msgid "Divider Length"
+msgstr ""
+
+#: cmsms-content-composer.php:500
+msgid "Divider Width"
+msgstr ""
+
+#: cmsms-content-composer.php:501
+msgid "Divider Style"
+msgstr ""
+
+#: cmsms-content-composer.php:502
+msgid "Divider Position"
+msgstr ""
+
+#: cmsms-content-composer.php:503
+msgid "Divider Custom Color"
+msgstr ""
+
+#: cmsms-content-composer.php:504
+msgid "If empty, divider will use border color of parent section color scheme"
+msgstr ""
+
+#: cmsms-content-composer.php:510
+msgid "Embed"
+msgstr ""
+
+#: cmsms-content-composer.php:511
+msgid "Enter your embed link."
+msgstr ""
+
+#: cmsms-content-composer.php:512
+msgid "This field support links from"
+msgstr ""
+
+#: cmsms-content-composer.php:513
+msgid "such services"
+msgstr ""
+
+#: cmsms-content-composer.php:514 cmsms-content-composer.php:992
+#: inc/widgets.php:372
+msgid "Max Width"
+msgstr ""
+
+#: cmsms-content-composer.php:515
+msgid "Defines max width of the embed"
+msgstr ""
+
+#: cmsms-content-composer.php:516
+msgid "('Media file width' if empty)"
+msgstr ""
+
+#: cmsms-content-composer.php:517 cmsms-content-composer.php:994
+#: inc/widgets.php:377
+msgid "Max Height"
+msgstr ""
+
+#: cmsms-content-composer.php:518
+msgid "Defines max height of the embed"
+msgstr ""
+
+#: cmsms-content-composer.php:519
+msgid "('Media file height' if empty)"
+msgstr ""
+
+#: cmsms-content-composer.php:520
+msgid "Wrap Video"
+msgstr ""
+
+#: cmsms-content-composer.php:521
+msgid ""
+"Wrap video into container to ignore default video height/max-height and set "
+"a 16:9 proportion instead."
+msgstr ""
+
+#: cmsms-content-composer.php:522
+msgid "Recommended only for video embeds"
+msgstr ""
+
+#: cmsms-content-composer.php:528
+msgid "Featured Block"
+msgstr ""
+
+#: cmsms-content-composer.php:530
+msgid "Text Block Width"
+msgstr ""
+
+#: cmsms-content-composer.php:531
+msgid "Choose text block width (percentage)"
+msgstr ""
+
+#: cmsms-content-composer.php:532
+msgid "Text Block Position"
+msgstr ""
+
+#: cmsms-content-composer.php:533
+msgid "Text Block Paddings"
+msgstr ""
+
+#: cmsms-content-composer.php:534
+msgid "Enter full paddings CSS rule for text block"
+msgstr ""
+
+#: cmsms-content-composer.php:535
+msgid "if empty theme default paddings will be used"
+msgstr ""
+
+#: cmsms-content-composer.php:537
+msgid "this link"
+msgstr ""
+
+#: cmsms-content-composer.php:538
+msgid "Custom Block Colors"
+msgstr ""
+
+#: cmsms-content-composer.php:539
+msgid ""
+"If not checked, featured block will use parent section color scheme colors"
+msgstr ""
+
+#: cmsms-content-composer.php:541
+msgid "image is added in its actual size regardless of the block dimensions"
+msgstr ""
+
+#: cmsms-content-composer.php:542
+msgid "image is resized to cover the whole block area"
+msgstr ""
+
+#: cmsms-content-composer.php:543
+msgid "image is resized to fit into the block area"
+msgstr ""
+
+#: cmsms-content-composer.php:544
+msgid "Featured Block Top Padding"
+msgstr ""
+
+#: cmsms-content-composer.php:545
+msgid "Featured Block Bottom Padding"
+msgstr ""
+
+#: cmsms-content-composer.php:546
+msgid "Featured Block Border Radius"
+msgstr ""
+
+#: cmsms-content-composer.php:547
+msgid "Enter featured block border radius"
+msgstr ""
+
+#: cmsms-content-composer.php:553
+msgid "Gallery"
+msgstr ""
+
+#: cmsms-content-composer.php:554
+msgid "Images"
+msgstr ""
+
+#: cmsms-content-composer.php:555
+msgid "Choose images to be displayed in the gallery"
+msgstr ""
+
+#: cmsms-content-composer.php:556
+msgid "Gallery Big Preview Image Size"
+msgstr ""
+
+#: cmsms-content-composer.php:557
+msgid "Gallery Preview Image Size"
+msgstr ""
+
+#: cmsms-content-composer.php:558
+msgid "Choose image size for the preview thumbnails"
+msgstr ""
+
+#: cmsms-content-composer.php:559
+msgid ""
+"For Hover Slider it is recommended that you use images with min size of "
+"820&#215;490 or larger, but with the same image ratio"
+msgstr ""
+
+#: cmsms-content-composer.php:560
+msgid "Hover Slider"
+msgstr ""
+
+#: cmsms-content-composer.php:561
+msgid "Image Gallery"
+msgstr ""
+
+#: cmsms-content-composer.php:562
+msgid "Gallery Type"
+msgstr ""
+
+#: cmsms-content-composer.php:563
+msgid "Grid Gallery"
+msgstr ""
+
+#: cmsms-content-composer.php:564
+msgid "Masonry Gallery"
+msgstr ""
+
+#: cmsms-content-composer.php:565
+msgid "Images Number"
+msgstr ""
+
+#: cmsms-content-composer.php:566
+msgid ""
+"Amount of images that will appear each time a 'Load More' button is clicked"
+msgstr ""
+
+#: cmsms-content-composer.php:567
+msgid "number, if empty - show all images at once"
+msgstr ""
+
+#: cmsms-content-composer.php:568
+msgid "Gallery Gap"
+msgstr ""
+
+#: cmsms-content-composer.php:569
+msgid "number, in pixels, no gap if empty"
+msgstr ""
+
+#: cmsms-content-composer.php:570
+msgid "Active Slide"
+msgstr ""
+
+#: cmsms-content-composer.php:571
+msgid "if empty - 1 (number)"
+msgstr ""
+
+#: cmsms-content-composer.php:572
+msgid "Animation Effect"
+msgstr ""
+
+#: cmsms-content-composer.php:573
+msgid "Slide"
+msgstr ""
+
+#: cmsms-content-composer.php:574
+msgid "Fade"
+msgstr ""
+
+#: cmsms-content-composer.php:576
+msgid "Slideshow Speed"
+msgstr ""
+
+#: cmsms-content-composer.php:577
+msgid "Set time during which each slide will be shown"
+msgstr ""
+
+#: cmsms-content-composer.php:578
+msgid "if empty - '7' (in seconds)"
+msgstr ""
+
+#: cmsms-content-composer.php:579
+msgid "Animation Speed"
+msgstr ""
+
+#: cmsms-content-composer.php:580
+msgid "Set animation transitions speed"
+msgstr ""
+
+#: cmsms-content-composer.php:581
+msgid "if empty - '600' (in milliseconds, 1 second = 1000 milliseconds)"
+msgstr ""
+
+#: cmsms-content-composer.php:582
+msgid "Rewind"
+msgstr ""
+
+#: cmsms-content-composer.php:583
+msgid "Slide to first when you click next on last slide"
+msgstr ""
+
+#: cmsms-content-composer.php:584
+msgid "Rewind speed"
+msgstr ""
+
+#: cmsms-content-composer.php:585
+msgid "Speed of sliding to the first slide"
+msgstr ""
+
+#: cmsms-content-composer.php:586
+msgid "if empty - '1000' (in milliseconds, 1 second = 1000 milliseconds)"
+msgstr ""
+
+#: cmsms-content-composer.php:587
+msgid "Navigation Control"
+msgstr ""
+
+#: cmsms-content-composer.php:588
+msgid "Arrow Navigation"
+msgstr ""
+
+#: cmsms-content-composer.php:589
+msgid "Slider arrow navigation"
+msgstr ""
+
+#: cmsms-content-composer.php:590
+msgid "Gallery Columns Amount"
+msgstr ""
+
+#: cmsms-content-composer.php:591
+msgid "4 Columns"
+msgstr ""
+
+#: cmsms-content-composer.php:592
+msgid "3 Columns"
+msgstr ""
+
+#: cmsms-content-composer.php:593
+msgid "2 Columns"
+msgstr ""
+
+#: cmsms-content-composer.php:594
+msgid "1 Column"
+msgstr ""
+
+#: cmsms-content-composer.php:595
+msgid "Images Links Settings"
+msgstr ""
+
+#: cmsms-content-composer.php:596
+msgid "Open images in lightbox"
+msgstr ""
+
+#: cmsms-content-composer.php:597
+msgid "Open images in current browser tab/window"
+msgstr ""
+
+#: cmsms-content-composer.php:598
+msgid "Open images in a new browser tab/window"
+msgstr ""
+
+#: cmsms-content-composer.php:599
+msgid "Disable links on images"
+msgstr ""
+
+#: cmsms-content-composer.php:605
+msgid "Google Map"
+msgstr ""
+
+#: cmsms-content-composer.php:606
+msgid "Markers"
+msgstr ""
+
+#: cmsms-content-composer.php:607
+msgid "Here you can add, edit, remove or sort Google map markers"
+msgstr ""
+
+#: cmsms-content-composer.php:608 cmsms-content-composer.php:1097
+msgid "Address Type"
+msgstr ""
+
+#: cmsms-content-composer.php:609
+msgid "address"
+msgstr ""
+
+#: cmsms-content-composer.php:610
+msgid "coordinates"
+msgstr ""
+
+#: cmsms-content-composer.php:611 framework/inc/editor-additions.php:40
+msgid "Address"
+msgstr ""
+
+#: cmsms-content-composer.php:612
+msgid "Enter address to centre your map at"
+msgstr ""
+
+#: cmsms-content-composer.php:613
+msgid "Latitude"
+msgstr ""
+
+#: cmsms-content-composer.php:614
+msgid "Longitude"
+msgstr ""
+
+#: cmsms-content-composer.php:615
+msgid "Map Type"
+msgstr ""
+
+#: cmsms-content-composer.php:616
+msgid "Roadmap"
+msgstr ""
+
+#: cmsms-content-composer.php:617
+msgid "Terrain"
+msgstr ""
+
+#: cmsms-content-composer.php:618
+msgid "Hybrid"
+msgstr ""
+
+#: cmsms-content-composer.php:619
+msgid "Satellite"
+msgstr ""
+
+#: cmsms-content-composer.php:620
+msgid "Map Zoom"
+msgstr ""
+
+#: cmsms-content-composer.php:621
+msgid "Map Height Type"
+msgstr ""
+
+#: cmsms-content-composer.php:622 cmsms-content-composer.php:1308
+msgid "Auto"
+msgstr ""
+
+#: cmsms-content-composer.php:623 cmsms-content-composer.php:1302
+msgid "Fixed"
+msgstr ""
+
+#: cmsms-content-composer.php:624
+msgid "Set map fixed height"
+msgstr ""
+
+#: cmsms-content-composer.php:625
+msgid "(if empty - 300)"
+msgstr ""
+
+#: cmsms-content-composer.php:626
+msgid "Scrollwheel Zoom"
+msgstr ""
+
+#: cmsms-content-composer.php:627
+msgid "Double Click Zoom"
+msgstr ""
+
+#: cmsms-content-composer.php:628
+msgid "Pan Control"
+msgstr ""
+
+#: cmsms-content-composer.php:629
+msgid "Zoom Control"
+msgstr ""
+
+#: cmsms-content-composer.php:630
+msgid "Map Type Control"
+msgstr ""
+
+#: cmsms-content-composer.php:631
+msgid "Scale Control"
+msgstr ""
+
+#: cmsms-content-composer.php:632
+msgid "Street View Control"
+msgstr ""
+
+#: cmsms-content-composer.php:633
+msgid ""
+"This control is part of the default UI, and should be set to false when "
+"displaying a map type on which the Street View road overlay should not "
+"appear (e.g. a non-Earth map type)"
+msgstr ""
+
+#: cmsms-content-composer.php:634
+msgid "Overview Map Control"
+msgstr ""
+
+#: cmsms-content-composer.php:640
+msgid "Icon Box"
+msgstr ""
+
+#: cmsms-content-composer.php:641
+msgid "Box Title"
+msgstr ""
+
+#: cmsms-content-composer.php:642
+msgid "Enter box title here"
+msgstr ""
+
+#: cmsms-content-composer.php:643
+msgid "Enter box title"
+msgstr ""
+
+#: cmsms-content-composer.php:644
+msgid "Box Type"
+msgstr ""
+
+#: cmsms-content-composer.php:645
+msgid "Centered box with icon above the title"
+msgstr ""
+
+#: cmsms-content-composer.php:646
+msgid "Centered box with icon at the top of"
+msgstr ""
+
+#: cmsms-content-composer.php:647
+msgid "Box with icon before title"
+msgstr ""
+
+#: cmsms-content-composer.php:648
+msgid "Box with icon at the left of"
+msgstr ""
+
+#: cmsms-content-composer.php:649
+msgid "Box with icon at the left top of"
+msgstr ""
+
+#: cmsms-content-composer.php:650
+msgid "Box Icon Image"
+msgstr ""
+
+#: cmsms-content-composer.php:651
+msgid "number, in pixels (if empty - '50')"
+msgstr ""
+
+#: cmsms-content-composer.php:652
+msgid "Box Icon Custom Color"
+msgstr ""
+
+#: cmsms-content-composer.php:653
+msgid "Box Icon Custom Background Color"
+msgstr ""
+
+#: cmsms-content-composer.php:654
+msgid "Box Icon Custom Border Color"
+msgstr ""
+
+#: cmsms-content-composer.php:655
+msgid "Box Custom Color"
+msgstr ""
+
+#: cmsms-content-composer.php:656
+msgid "Box Custom Background Color"
+msgstr ""
+
+#: cmsms-content-composer.php:657
+msgid "Box Custom Border Color"
+msgstr ""
+
+#: cmsms-content-composer.php:658
+msgid "Box Icon Border Width"
+msgstr ""
+
+#: cmsms-content-composer.php:659
+msgid "Box Icon Border Radius"
+msgstr ""
+
+#: cmsms-content-composer.php:660
+msgid "Enter box icon border radius"
+msgstr ""
+
+#: cmsms-content-composer.php:661
+msgid "Box Border Width"
+msgstr ""
+
+#: cmsms-content-composer.php:662
+msgid "Box Border Radius"
+msgstr ""
+
+#: cmsms-content-composer.php:663
+msgid "Enter box border radius"
+msgstr ""
+
+#: cmsms-content-composer.php:664
+msgid "Box Icon"
+msgstr ""
+
+#: cmsms-content-composer.php:665
+msgid "Box Icon Number"
+msgstr ""
+
+#: cmsms-content-composer.php:671
+msgid "Choose button link target type"
+msgstr ""
+
+#: cmsms-content-composer.php:672
+msgid "Choose icon for your shortcode"
+msgstr ""
+
+#: cmsms-content-composer.php:673
+msgid "Choose custom size for your icon"
+msgstr ""
+
+#: cmsms-content-composer.php:674
+msgid "number, in pixels ('40' - if empty)"
+msgstr ""
+
+#: cmsms-content-composer.php:675
+msgid "number, in pixels (if empty - '60')"
+msgstr ""
+
+#: cmsms-content-composer.php:676
+msgid "Display"
+msgstr ""
+
+#: cmsms-content-composer.php:677
+msgid "Choose display type for your icon"
+msgstr ""
+
+#: cmsms-content-composer.php:678 cmsms-content-composer.php:713
+msgid "Icon Position"
+msgstr ""
+
+#: cmsms-content-composer.php:679
+msgid "Choose horizontal position for your icon"
+msgstr ""
+
+#: cmsms-content-composer.php:679
+msgid "Icon Spacer Border Width"
+msgstr ""
+
+#: cmsms-content-composer.php:680
+msgid "Icon Spacer Border Radius"
+msgstr ""
+
+#: cmsms-content-composer.php:681
+msgid "Enter icon spacer border radius"
+msgstr ""
+
+#: cmsms-content-composer.php:682
+msgid "Icon Link"
+msgstr ""
+
+#: cmsms-content-composer.php:683
+msgid "Enter icon link here"
+msgstr ""
+
+#: cmsms-content-composer.php:684
+msgid "Icon Link Target"
+msgstr ""
+
+#: cmsms-content-composer.php:685
+msgid "Choose icon link target type"
+msgstr ""
+
+#: cmsms-content-composer.php:686
+msgid "Icon Color"
+msgstr ""
+
+#: cmsms-content-composer.php:687
+msgid "Icon Spacer Background Color"
+msgstr ""
+
+#: cmsms-content-composer.php:688
+msgid "Icon Spacer Border Color"
+msgstr ""
+
+#: cmsms-content-composer.php:694
+msgid "Icon List"
+msgstr ""
+
+#: cmsms-content-composer.php:695
+msgid "Here you can add, edit, remove or sort your icon list"
+msgstr ""
+
+#: cmsms-content-composer.php:696
+msgid "List Type"
+msgstr ""
+
+#: cmsms-content-composer.php:697
+msgid "Choose icon list type"
+msgstr ""
+
+#: cmsms-content-composer.php:698
+msgid "Icon blocks with content"
+msgstr ""
+
+#: cmsms-content-composer.php:699
+msgid "Just list with icons"
+msgstr ""
+
+#: cmsms-content-composer.php:701
+msgid "Choose icon type"
+msgstr ""
+
+#: cmsms-content-composer.php:702
+msgid "List Items Color Type"
+msgstr ""
+
+#: cmsms-content-composer.php:703
+msgid "Choose list items color type."
+msgstr ""
+
+#: cmsms-content-composer.php:704
+msgid "Apply a custom color as the color of icon border"
+msgstr ""
+
+#: cmsms-content-composer.php:705
+msgid "Apply a custom color as the color of icon background"
+msgstr ""
+
+#: cmsms-content-composer.php:706
+msgid "Apply a custom color as the color of icon"
+msgstr ""
+
+#: cmsms-content-composer.php:707
+msgid "Border Width"
+msgstr ""
+
+#: cmsms-content-composer.php:708
+msgid "Enter icon border width."
+msgstr ""
+
+#: cmsms-content-composer.php:709
+msgid "Border Radius"
+msgstr ""
+
+#: cmsms-content-composer.php:710
+msgid "Enter icon border radius"
+msgstr ""
+
+#: cmsms-content-composer.php:711
+msgid "List Items Unifier Width"
+msgstr ""
+
+#: cmsms-content-composer.php:712
+msgid "Enter list items unifier width."
+msgstr ""
+
+#: cmsms-content-composer.php:714
+msgid "Choose icon position."
+msgstr ""
+
+#: cmsms-content-composer.php:715
+msgid "This option works only for icon blocks."
+msgstr ""
+
+#: cmsms-content-composer.php:716
+msgid "Icon / Number Size"
+msgstr ""
+
+#: cmsms-content-composer.php:717
+msgid "Icon Space"
+msgstr ""
+
+#: cmsms-content-composer.php:718
+msgid "Enter icon space size."
+msgstr ""
+
+#: cmsms-content-composer.php:719
+msgid "number, in pixels (if empty - '100')"
+msgstr ""
+
+#: cmsms-content-composer.php:720
+msgid "List Item Height"
+msgstr ""
+
+#: cmsms-content-composer.php:721
+msgid "Enter list item line height."
+msgstr ""
+
+#: cmsms-content-composer.php:722
+msgid "number, in pixels (if empty - default line height)"
+msgstr ""
+
+#: cmsms-content-composer.php:731
+msgid "Image Alignment"
+msgstr ""
+
+#: cmsms-content-composer.php:732
+msgid "No special alignment"
+msgstr ""
+
+#: cmsms-content-composer.php:733
+msgid "Image Caption Text"
+msgstr ""
+
+#: cmsms-content-composer.php:734
+msgid "No caption if empty"
+msgstr ""
+
+#: cmsms-content-composer.php:735
+msgid "Image Link"
+msgstr ""
+
+#: cmsms-content-composer.php:736
+msgid "No link if empty"
+msgstr ""
+
+#: cmsms-content-composer.php:737
+msgid "Open link in a new tab/window?"
+msgstr ""
+
+#: cmsms-content-composer.php:738
+msgid "Lightbox"
+msgstr ""
+
+#: cmsms-content-composer.php:739
+msgid "Open image link in a lightbox?"
+msgstr ""
+
+#: cmsms-content-composer.php:746
+msgid "Notice"
+msgstr ""
+
+#: cmsms-content-composer.php:747
+msgid "Notice Text"
+msgstr ""
+
+#: cmsms-content-composer.php:748
+msgid "Notice Type"
+msgstr ""
+
+#: cmsms-content-composer.php:749
+msgid "Success"
+msgstr ""
+
+#: cmsms-content-composer.php:750
+msgid "Error"
+msgstr ""
+
+#: cmsms-content-composer.php:751
+msgid "Info"
+msgstr ""
+
+#: cmsms-content-composer.php:752
+msgid "Warning"
+msgstr ""
+
+#: cmsms-content-composer.php:753
+msgid "Download"
+msgstr ""
+
+#: cmsms-content-composer.php:754 cmsms-content-composer.php:1329
+msgid "Custom"
+msgstr ""
+
+#: cmsms-content-composer.php:755
+msgid "Set custom background color"
+msgstr ""
+
+#: cmsms-content-composer.php:756
+msgid "Border Color"
+msgstr ""
+
+#: cmsms-content-composer.php:757
+msgid "Set custom border color"
+msgstr ""
+
+#: cmsms-content-composer.php:758
+msgid "Text Color"
+msgstr ""
+
+#: cmsms-content-composer.php:759
+msgid "Set custom text color"
+msgstr ""
+
+#: cmsms-content-composer.php:760
+msgid "Notice Close Button"
+msgstr ""
+
+#: cmsms-content-composer.php:761
+msgid "Notice Icon"
+msgstr ""
+
+#: cmsms-content-composer.php:768
+msgid "Portfolio"
+msgstr ""
+
+#: cmsms-content-composer.php:769
+msgid "Choose your portfolio projects order by parameter"
+msgstr ""
+
+#: cmsms-content-composer.php:770
+msgid "Projects Number"
+msgstr ""
+
+#: cmsms-content-composer.php:771
+msgid "Enter the number of projects for showing per page"
+msgstr ""
+
+#: cmsms-content-composer.php:772
+msgid "number, if empty - show all projects"
+msgstr ""
+
+#: cmsms-content-composer.php:773 cmsms-content-composer.php:808
+msgid "Show projects associated with certain categories."
+msgstr ""
+
+#: cmsms-content-composer.php:774 cmsms-content-composer.php:809
+msgid ""
+"If you don't choose any project categories, all your projects will be shown"
+msgstr ""
+
+#: cmsms-content-composer.php:775
+msgid "Choose layout type for your portfolio projects"
+msgstr ""
+
+#: cmsms-content-composer.php:776
+msgid "Projects Grid"
+msgstr ""
+
+#: cmsms-content-composer.php:777
+msgid "Masonry Puzzle"
+msgstr ""
+
+#: cmsms-content-composer.php:778
+msgid "Choose grid layout mode for your portfolio projects"
+msgstr ""
+
+#: cmsms-content-composer.php:779
+msgid "Perfect grid"
+msgstr ""
+
+#: cmsms-content-composer.php:780
+msgid "Masonry grid"
+msgstr ""
+
+#: cmsms-content-composer.php:781
+msgid "Choose number of projects per row"
+msgstr ""
+
+#: cmsms-content-composer.php:782
+msgid ""
+"4 and 5 columns will be shown for pages with a fullwidth layout only. For "
+"pages with a sidebar enabled, maximum columns amount is 3."
+msgstr ""
+
+#: cmsms-content-composer.php:783
+msgid ""
+"And 5 columns will be shown only if custom content width is set and when "
+"content area width is 1350px or more."
+msgstr ""
+
+#: cmsms-content-composer.php:784
+msgid "Choose portfolio projects metadata that you want to show"
+msgstr ""
+
+#: cmsms-content-composer.php:785
+msgid "Gap"
+msgstr ""
+
+#: cmsms-content-composer.php:786
+msgid "Choose the gap between portfolio projects"
+msgstr ""
+
+#: cmsms-content-composer.php:787
+msgid "Large gap"
+msgstr ""
+
+#: cmsms-content-composer.php:788
+msgid "1 Pixel gap"
+msgstr ""
+
+#: cmsms-content-composer.php:789
+msgid "No gap"
+msgstr ""
+
+#: cmsms-content-composer.php:790
+msgid "If checked, enable portfolio projects category filter"
+msgstr ""
+
+#: cmsms-content-composer.php:791 cmsms-content-composer.php:958
+msgid "Sorting"
+msgstr ""
+
+#: cmsms-content-composer.php:792
+msgid "If checked, enable portfolio projects date & name sorting"
+msgstr ""
+
+#: cmsms-content-composer.php:799
+msgid "Posts Slider"
+msgstr ""
+
+#: cmsms-content-composer.php:800
+msgid "Order posts by one of the given parameters"
+msgstr ""
+
+#: cmsms-content-composer.php:801
+msgid "Choose Posts Type"
+msgstr ""
+
+#: cmsms-content-composer.php:802
+msgid "Blog posts"
+msgstr ""
+
+#: cmsms-content-composer.php:803
+msgid "Portfolio projects"
+msgstr ""
+
+#: cmsms-content-composer.php:804
+msgid "Posts Categories"
+msgstr ""
+
+#: cmsms-content-composer.php:805
+msgid "Show blog posts associated with certain categories."
+msgstr ""
+
+#: cmsms-content-composer.php:807
+msgid "Projects Categories"
+msgstr ""
+
+#: cmsms-content-composer.php:811
+msgid "Posts Amount"
+msgstr ""
+
+#: cmsms-content-composer.php:812
+msgid "Amount of posts to be shown at once"
+msgstr ""
+
+#: cmsms-content-composer.php:813
+msgid "number, if empty - one post will be shown"
+msgstr ""
+
+#: cmsms-content-composer.php:814
+msgid "Posts Number per Page"
+msgstr ""
+
+#: cmsms-content-composer.php:817
+msgid "Enter your posts slider pause time"
+msgstr ""
+
+#: cmsms-content-composer.php:819
+msgid "Posts Metadata"
+msgstr ""
+
+#: cmsms-content-composer.php:821
+msgid "Projects Metadata"
+msgstr ""
+
+#: cmsms-content-composer.php:822
+msgid "Choose portfolio projects metadata you want to be shown"
+msgstr ""
+
+#: cmsms-content-composer.php:829
+msgid "Pricing Table"
+msgstr ""
+
+#: cmsms-content-composer.php:830
+msgid "Offers"
+msgstr ""
+
+#: cmsms-content-composer.php:831
+msgid "Here you can add, edit, remove or sort pricing table offers"
+msgstr ""
+
+#: cmsms-content-composer.php:832
+msgid "Choose number of pricing table offers per row"
+msgstr ""
+
+#: cmsms-content-composer.php:839 inc/profile/profiles-post-type.php:23
+#: inc/profile/profiles-post-type.php:24 inc/profile/profiles-post-type.php:25
+msgid "Profiles"
+msgstr ""
+
+#: cmsms-content-composer.php:840
+msgid "Choose your profiles order by parameter"
+msgstr ""
+
+#: cmsms-content-composer.php:841
+msgid "Profiles Number per Page"
+msgstr ""
+
+#: cmsms-content-composer.php:842
+msgid "number, if empty - show all profiles"
+msgstr ""
+
+#: cmsms-content-composer.php:843
+msgid "Show profiles associated with certain categories"
+msgstr ""
+
+#: cmsms-content-composer.php:844
+msgid ""
+"If you don't choose any profile categories, all your profiles will be shown"
+msgstr ""
+
+#: cmsms-content-composer.php:845
+msgid "Choose number of profiles per row"
+msgstr ""
+
+#: cmsms-content-composer.php:851
+msgid "Progress Bars"
+msgstr ""
+
+#: cmsms-content-composer.php:852
+msgid "Here you can add, edit, remove or sort progress bars"
+msgstr ""
+
+#: cmsms-content-composer.php:853
+msgid "Choose mode of your progress bars"
+msgstr ""
+
+#: cmsms-content-composer.php:854
+msgid "Bars"
+msgstr ""
+
+#: cmsms-content-composer.php:855
+msgid "Circles"
+msgstr ""
+
+#: cmsms-content-composer.php:856
+msgid "Progress Bars Type"
+msgstr ""
+
+#: cmsms-content-composer.php:857 cmsms-content-composer.php:862
+msgid "Number per Row"
+msgstr ""
+
+#: cmsms-content-composer.php:858
+msgid ""
+"This option not work for progress bars with mode bars and type horizontal"
+msgstr ""
+
+#: cmsms-content-composer.php:859
+msgid "Counters"
+msgstr ""
+
+#: cmsms-content-composer.php:860
+msgid "Here you can add, edit, remove or sort counters"
+msgstr ""
+
+#: cmsms-content-composer.php:861
+msgid "Counters Type"
+msgstr ""
+
+#: cmsms-content-composer.php:863
+msgid "Choose number of counters per row."
+msgstr ""
+
+#: cmsms-content-composer.php:870
+msgid "Quotes"
+msgstr ""
+
+#: cmsms-content-composer.php:871
+msgid "Here you can add, edit, remove or sort quotes"
+msgstr ""
+
+#: cmsms-content-composer.php:872
+msgid "Choose your quotes visibility mode"
+msgstr ""
+
+#: cmsms-content-composer.php:873
+msgid "Grid mode"
+msgstr ""
+
+#: cmsms-content-composer.php:874
+msgid "Slider mode"
+msgstr ""
+
+#: cmsms-content-composer.php:875
+msgid "Choose number of quotes per row"
+msgstr ""
+
+#: cmsms-content-composer.php:877
+msgid "Time before next quote will appear"
+msgstr ""
+
+#: cmsms-content-composer.php:878
+msgid "if '0' - autoslide disabled"
+msgstr ""
+
+#: cmsms-content-composer.php:884
+msgid "Sidebar"
+msgstr ""
+
+#: cmsms-content-composer.php:885
+msgid "Choose one of already existing sidebars here"
+msgstr ""
+
+#: cmsms-content-composer.php:886
+msgid "or, you can create your own sidebar"
+msgstr ""
+
+#: cmsms-content-composer.php:887
+msgid "here"
+msgstr ""
+
+#: cmsms-content-composer.php:888
+msgid "Sidebar Layout"
+msgstr ""
+
+#: cmsms-content-composer.php:889
+msgid "we recommend to use this option for horizontal sidebars"
+msgstr ""
+
+#: cmsms-content-composer.php:897
+msgid "Layer Slider"
+msgstr ""
+
+#: cmsms-content-composer.php:898
+msgid "Revolution Slider"
+msgstr ""
+
+#: cmsms-content-composer.php:899
+msgid "Slider Plugin"
+msgstr ""
+
+#: cmsms-content-composer.php:900
+msgid "Choose one of supported slider plugins"
+msgstr ""
+
+#: cmsms-content-composer.php:901
+msgid ""
+"Please make sure that the Slider plugin you have chosen is currently "
+"installed and activated."
+msgstr ""
+
+#: cmsms-content-composer.php:902
+msgid "Layer Slider Name"
+msgstr ""
+
+#: cmsms-content-composer.php:903
+msgid "Choose your slider name from Layer Slider plugin"
+msgstr ""
+
+#: cmsms-content-composer.php:904
+msgid "Revolution Slider Name"
+msgstr ""
+
+#: cmsms-content-composer.php:905
+msgid "Choose your slider name from Revolution Slider plugin"
+msgstr ""
+
+#: cmsms-content-composer.php:912
+msgid "Social Sharing"
+msgstr ""
+
+#: cmsms-content-composer.php:913
+msgid "Facebook Like Button"
+msgstr ""
+
+#: cmsms-content-composer.php:914
+msgid "Twitter Tweet Button"
+msgstr ""
+
+#: cmsms-content-composer.php:915
+msgid "Pinterest Pin It Button"
+msgstr ""
+
+#: cmsms-content-composer.php:916
+msgid "Buttons Type"
+msgstr ""
+
+#: cmsms-content-composer.php:923
+msgid "Table"
+msgstr ""
+
+#: cmsms-content-composer.php:924
+msgid "Table Content"
+msgstr ""
+
+#: cmsms-content-composer.php:925
+msgid "Build your table and fill it with data"
+msgstr ""
+
+#: cmsms-content-composer.php:926
+msgid "Table Caption"
+msgstr ""
+
+#: cmsms-content-composer.php:927
+msgid ""
+"Add a short caption for your table so that visitors know what this data is "
+"about"
+msgstr ""
+
+#: cmsms-content-composer.php:934
+msgid "Tabs / Tour"
+msgstr ""
+
+#: cmsms-content-composer.php:935
+msgid "Here you can add, edit, remove or sort tabs"
+msgstr ""
+
+#: cmsms-content-composer.php:936
+msgid "How should the tabs be displayed, top or side?"
+msgstr ""
+
+#: cmsms-content-composer.php:937
+msgid "Tabs mode"
+msgstr ""
+
+#: cmsms-content-composer.php:938
+msgid "Tour mode"
+msgstr ""
+
+#: cmsms-content-composer.php:939
+msgid "Position"
+msgstr ""
+
+#: cmsms-content-composer.php:940
+msgid "Choose tour tabs position"
+msgstr ""
+
+#: cmsms-content-composer.php:941
+msgid "Active Tab"
+msgstr ""
+
+#: cmsms-content-composer.php:942
+msgid "Enter the number of the tab that should be open initially."
+msgstr ""
+
+#: cmsms-content-composer.php:943
+msgid "If empty first tab should be open on page load"
+msgstr ""
+
+#: cmsms-content-composer.php:950
+msgid "Toggles / Accordion"
+msgstr ""
+
+#: cmsms-content-composer.php:951
+msgid "Here you can add, edit, remove or sort toggles"
+msgstr ""
+
+#: cmsms-content-composer.php:952
+msgid ""
+"Should only one toggle be active at a time or can multiple toggles be open "
+"at the same time?"
+msgstr ""
+
+#: cmsms-content-composer.php:953
+msgid "Toggles mode"
+msgstr ""
+
+#: cmsms-content-composer.php:954
+msgid "Accordion mode"
+msgstr ""
+
+#: cmsms-content-composer.php:955
+msgid "Active Toggle"
+msgstr ""
+
+#: cmsms-content-composer.php:956
+msgid "Enter the number of the toggle that should be open initially."
+msgstr ""
+
+#: cmsms-content-composer.php:957
+msgid "If empty all toggles should be close on page load"
+msgstr ""
+
+#: cmsms-content-composer.php:959
+msgid "If checked, toggles sorting will be shown"
+msgstr ""
+
+#: cmsms-content-composer.php:966
+msgid "Twitter Stripe"
+msgstr ""
+
+#: cmsms-content-composer.php:967
+msgid "Twitter Username"
+msgstr ""
+
+#: cmsms-content-composer.php:968
+msgid "Enter your Twitter username"
+msgstr ""
+
+#: cmsms-content-composer.php:969
+msgid "Tweets Number"
+msgstr ""
+
+#: cmsms-content-composer.php:970
+msgid "Enter the number of latest tweets you'd like to display"
+msgstr ""
+
+#: cmsms-content-composer.php:971
+msgid "(5 - if empty)"
+msgstr ""
+
+#: cmsms-content-composer.php:972
+msgid "Date visibility"
+msgstr ""
+
+#: cmsms-content-composer.php:973
+msgid "Show or hide tweet date"
+msgstr ""
+
+#: cmsms-content-composer.php:974
+msgid "Slider Controls"
+msgstr ""
+
+#: cmsms-content-composer.php:975
+msgid "If checked, enable tweets slider controls"
+msgstr ""
+
+#: cmsms-content-composer.php:977
+msgid "Animate next tweet automatically"
+msgstr ""
+
+#: cmsms-content-composer.php:979
+msgid "Time before next slide will appear"
+msgstr ""
+
+#: cmsms-content-composer.php:980
+msgid "If empty - 3"
+msgstr ""
+
+#: cmsms-content-composer.php:987 cmsms-content-composer.php:1233
+#: inc/widgets.php:807 inc/widgets.php:812 inc/widgets.php:817
+msgid "Video"
+msgstr ""
+
+#: cmsms-content-composer.php:988
+msgid "Here you can add, edit, remove or sort video links"
+msgstr ""
+
+#: cmsms-content-composer.php:989
+msgid ""
+"Please add video in several formats for your shortcode to work properly in "
+"all browsers"
+msgstr ""
+
+#: cmsms-content-composer.php:990
+msgid "Poster"
+msgstr ""
+
+#: cmsms-content-composer.php:991
+msgid "Defines image to show as placeholder before the media plays"
+msgstr ""
+
+#: cmsms-content-composer.php:993
+msgid "Defines max width of the media"
+msgstr ""
+
+#: cmsms-content-composer.php:995
+msgid "Defines max height of the media"
+msgstr ""
+
+#: cmsms-content-composer.php:996
+msgid "If checked, video will play as soon as the video is ready"
+msgstr ""
+
+#: cmsms-content-composer.php:997
+msgid "Muted"
+msgstr ""
+
+#: cmsms-content-composer.php:998
+msgid "If checked, video will play without the sound"
+msgstr ""
+
+#: cmsms-content-composer.php:999
+msgid "If checked, video will be repeated from the beginning after finishing"
+msgstr ""
+
+#: cmsms-content-composer.php:1000
+msgid "Specifies if and how the video should be loaded when the page loads"
+msgstr ""
+
+#: cmsms-content-composer.php:1001
+msgid "None - the video should not be loaded when the page loads"
+msgstr ""
+
+#: cmsms-content-composer.php:1002
+msgid "Auto - the video should be loaded entirely when the page loads"
+msgstr ""
+
+#: cmsms-content-composer.php:1009
+msgid "Custom HTML"
+msgstr ""
+
+#: cmsms-content-composer.php:1010
+msgid "HTML Code"
+msgstr ""
+
+#: cmsms-content-composer.php:1011
+msgid "Enter here your custom HTML code"
+msgstr ""
+
+#: cmsms-content-composer.php:1018
+msgid "Custom CSS"
+msgstr ""
+
+#: cmsms-content-composer.php:1019
+msgid "CSS Code"
+msgstr ""
+
+#: cmsms-content-composer.php:1020
+msgid "Enter here your custom CSS code"
+msgstr ""
+
+#: cmsms-content-composer.php:1027
+msgid "Custom JS"
+msgstr ""
+
+#: cmsms-content-composer.php:1028
+msgid "JavaScript Code"
+msgstr ""
+
+#: cmsms-content-composer.php:1029
+msgid "Enter here your custom JavaScript code"
+msgstr ""
+
+#: cmsms-content-composer.php:1035 cmsms-content-composer.php:1050
+msgid "Products"
+msgstr ""
+
+#: cmsms-content-composer.php:1036
+msgid "WooCommerce Shortcode"
+msgstr ""
+
+#: cmsms-content-composer.php:1037
+msgid "Choose a WooCommerce shortcode to use"
+msgstr ""
+
+#: cmsms-content-composer.php:1038
+msgid "Recent Products"
+msgstr ""
+
+#: cmsms-content-composer.php:1039
+msgid "Featured Products"
+msgstr ""
+
+#: cmsms-content-composer.php:1040
+msgid "Product Categories"
+msgstr ""
+
+#: cmsms-content-composer.php:1041
+msgid "Sale Products"
+msgstr ""
+
+#: cmsms-content-composer.php:1042
+msgid "Best Selling Products"
+msgstr ""
+
+#: cmsms-content-composer.php:1043
+msgid "Top Rated Products"
+msgstr ""
+
+#: cmsms-content-composer.php:1044
+msgid "Choose your products 'order by' parameter"
+msgstr ""
+
+#: cmsms-content-composer.php:1045
+msgid "Sorting will not be applied for"
+msgstr ""
+
+#: cmsms-content-composer.php:1046
+msgid "Number of Products"
+msgstr ""
+
+#: cmsms-content-composer.php:1047
+msgid "Enter the number of products for showing per page"
+msgstr ""
+
+#: cmsms-content-composer.php:1048
+msgid "Choose number of products per row"
+msgstr ""
+
+#: cmsms-content-composer.php:1049
+msgid "Selected Products"
+msgstr ""
+
+#: cmsms-content-composer.php:1051
+msgid "Choose products to be shown"
+msgstr ""
+
+#: cmsms-content-composer.php:1052
+msgid "All products will be shown if empty"
+msgstr ""
+
+#: cmsms-content-composer.php:1058
+msgid "PayPal Donations"
+msgstr ""
+
+#: cmsms-content-composer.php:1059
+msgid "Donation Amount"
+msgstr ""
+
+#: cmsms-content-composer.php:1060
+msgid "Enter donation amount"
+msgstr ""
+
+#: cmsms-content-composer.php:1061
+msgid "If empty, no fixed donation amount will be set"
+msgstr ""
+
+#: cmsms-content-composer.php:1062
+msgid "Donation Purpose"
+msgstr ""
+
+#: cmsms-content-composer.php:1063
+msgid "Enter donation purpose"
+msgstr ""
+
+#: cmsms-content-composer.php:1064
+msgid "If empty, a Donator will be able to enter any purpose"
+msgstr ""
+
+#: cmsms-content-composer.php:1065
+msgid "Donation Reference"
+msgstr ""
+
+#: cmsms-content-composer.php:1066
+msgid "Enter reference for the donation"
+msgstr ""
+
+#: cmsms-content-composer.php:1067
+msgid "If empty, no reference will be shown"
+msgstr ""
+
+#: cmsms-content-composer.php:1068 cmsms-content-composer.php:1158
+msgid "Button Text"
+msgstr ""
+
+#: cmsms-content-composer.php:1069
+msgid "Enter button text"
+msgstr ""
+
+#: cmsms-content-composer.php:1070
+msgid "If empty, no text will be shown"
+msgstr ""
+
+#: cmsms-content-composer.php:1079
+msgid "Audio Link"
+msgstr ""
+
+#: cmsms-content-composer.php:1080
+msgid "Enter audio file link here"
+msgstr ""
+
+#: cmsms-content-composer.php:1086
+msgid "Client"
+msgstr ""
+
+#: cmsms-content-composer.php:1087
+msgid "Enter this client name"
+msgstr ""
+
+#: cmsms-content-composer.php:1088
+msgid "Logo"
+msgstr ""
+
+#: cmsms-content-composer.php:1089
+msgid "Choose this client logo"
+msgstr ""
+
+#: cmsms-content-composer.php:1090
+msgid "Enter this client website link"
+msgstr ""
+
+#: cmsms-content-composer.php:1096
+msgid "Google Map Marker"
+msgstr ""
+
+#: cmsms-content-composer.php:1098
+msgid "Choose Google map marker address type"
+msgstr ""
+
+#: cmsms-content-composer.php:1099
+msgid "Enter address to centre this map marker at"
+msgstr ""
+
+#: cmsms-content-composer.php:1100
+msgid "Enter latitude to center your map marker"
+msgstr ""
+
+#: cmsms-content-composer.php:1101
+msgid "Enter longitude to center your map marker"
+msgstr ""
+
+#: cmsms-content-composer.php:1102
+msgid "Popup HTML"
+msgstr ""
+
+#: cmsms-content-composer.php:1103
+msgid "Enter the content for this marker information popup"
+msgstr ""
+
+#: cmsms-content-composer.php:1104
+msgid "Popup Visibility"
+msgstr ""
+
+#: cmsms-content-composer.php:1105
+msgid "If checked, this marker information popup will be shown"
+msgstr ""
+
+#: cmsms-content-composer.php:1112
+msgid "List Item"
+msgstr ""
+
+#: cmsms-content-composer.php:1113
+msgid "Choose icon for this list item"
+msgstr ""
+
+#: cmsms-content-composer.php:1114
+msgid "Choose image for this list item"
+msgstr ""
+
+#: cmsms-content-composer.php:1115
+msgid "Enter this list item title"
+msgstr ""
+
+#: cmsms-content-composer.php:1116
+msgid "Enter this list item content."
+msgstr ""
+
+#: cmsms-content-composer.php:1117
+msgid "This option works only for icon blocks"
+msgstr ""
+
+#: cmsms-content-composer.php:1118
+msgid "Custom List Item Color"
+msgstr ""
+
+#: cmsms-content-composer.php:1119
+msgid ""
+"If not checked, icon list item will use parent section color scheme colors"
+msgstr ""
+
+#: cmsms-content-composer.php:1120
+msgid "Choose list item icon background color."
+msgstr ""
+
+#: cmsms-content-composer.php:1126
+msgid "Counter"
+msgstr ""
+
+#: cmsms-content-composer.php:1127 cmsms-content-composer.php:1177
+msgid "Description"
+msgstr ""
+
+#: cmsms-content-composer.php:1128
+msgid "Counter Value"
+msgstr ""
+
+#: cmsms-content-composer.php:1129
+msgid "Counter Value Prefix"
+msgstr ""
+
+#: cmsms-content-composer.php:1130
+msgid "Counter Value Suffix"
+msgstr ""
+
+#: cmsms-content-composer.php:1131
+msgid "Choose icon for your counter"
+msgstr ""
+
+#: cmsms-content-composer.php:1132
+msgid "Custom Counter Color"
+msgstr ""
+
+#: cmsms-content-composer.php:1133
+msgid "Enter counter icon border radius"
+msgstr ""
+
+#: cmsms-content-composer.php:1134
+msgid "Counter Icon Custom Color"
+msgstr ""
+
+#: cmsms-content-composer.php:1135
+msgid "Counter Icon Custom Background Color"
+msgstr ""
+
+#: cmsms-content-composer.php:1136
+msgid "Counter Icon Custom Border Color"
+msgstr ""
+
+#: cmsms-content-composer.php:1143
+msgid "Pricing Table Offer"
+msgstr ""
+
+#: cmsms-content-composer.php:1144
+msgid "Enter this pricing table offer title"
+msgstr ""
+
+#: cmsms-content-composer.php:1145
+msgid "Price"
+msgstr ""
+
+#: cmsms-content-composer.php:1146
+msgid "Enter this pricing table offer price"
+msgstr ""
+
+#: cmsms-content-composer.php:1147
+msgid "Coins"
+msgstr ""
+
+#: cmsms-content-composer.php:1148
+msgid "Enter this pricing table offer price coins"
+msgstr ""
+
+#: cmsms-content-composer.php:1149
+msgid "Currency"
+msgstr ""
+
+#: cmsms-content-composer.php:1150
+msgid "Enter this pricing table offer currency"
+msgstr ""
+
+#: cmsms-content-composer.php:1151
+msgid "Period"
+msgstr ""
+
+#: cmsms-content-composer.php:1152
+msgid "Enter this pricing table offer period"
+msgstr ""
+
+#: cmsms-content-composer.php:1153
+msgid "Custom Offer Color"
+msgstr ""
+
+#: cmsms-content-composer.php:1154
+msgid ""
+"If not checked, pricing table offer will use parent section color scheme "
+"colors"
+msgstr ""
+
+#: cmsms-content-composer.php:1155
+msgid "Choose color for this pricing table offer"
+msgstr ""
+
+#: cmsms-content-composer.php:1156
+msgid "Features"
+msgstr ""
+
+#: cmsms-content-composer.php:1157
+msgid "Add pricing table offer features"
+msgstr ""
+
+#: cmsms-content-composer.php:1159
+msgid "Enter this pricing table offer button text"
+msgstr ""
+
+#: cmsms-content-composer.php:1161
+msgid "Enter this pricing table offer button link"
+msgstr ""
+
+#: cmsms-content-composer.php:1162
+msgid "Best Offer"
+msgstr ""
+
+#: cmsms-content-composer.php:1163
+msgid "If checked, this pricing table offer will be highlighted"
+msgstr ""
+
+#: cmsms-content-composer.php:1164
+msgid "Custom Best Offer Background Color"
+msgstr ""
+
+#: cmsms-content-composer.php:1165
+msgid ""
+"If not checked, pricing table best offer will use parent section color "
+"scheme colors"
+msgstr ""
+
+#: cmsms-content-composer.php:1166
+msgid "Best Offer Background Color"
+msgstr ""
+
+#: cmsms-content-composer.php:1167
+msgid "Choose background color for this pricing table best offer"
+msgstr ""
+
+#: cmsms-content-composer.php:1168
+msgid "Best Offer Text Color"
+msgstr ""
+
+#: cmsms-content-composer.php:1169
+msgid "Choose text color for this pricing table best offer"
+msgstr ""
+
+#: cmsms-content-composer.php:1175
+msgid "Progress Bar"
+msgstr ""
+
+#: cmsms-content-composer.php:1176
+msgid "Enter this progress bar title"
+msgstr ""
+
+#: cmsms-content-composer.php:1178
+msgid "Enter this progress bar description text"
+msgstr ""
+
+#: cmsms-content-composer.php:1179
+msgid "Progress"
+msgstr ""
+
+#: cmsms-content-composer.php:1180
+msgid "Choose this bar progress (percentage)"
+msgstr ""
+
+#: cmsms-content-composer.php:1181
+msgid "Choose icon for your progress bar"
+msgstr ""
+
+#: cmsms-content-composer.php:1182
+msgid "Bar Color"
+msgstr ""
+
+#: cmsms-content-composer.php:1183
+msgid ""
+"If not selected, progress bar will use parent section color scheme color"
+msgstr ""
+
+#: cmsms-content-composer.php:1189 cmsms-content-composer.php:1195
+msgid "Quote"
+msgstr ""
+
+#: cmsms-content-composer.php:1191
+msgid "Choose this quote author image"
+msgstr ""
+
+#: cmsms-content-composer.php:1192
+msgid "Enter this team quote author name"
+msgstr ""
+
+#: cmsms-content-composer.php:1194
+msgid "Enter this quote subtitle"
+msgstr ""
+
+#: cmsms-content-composer.php:1196
+msgid "Enter this quote text"
+msgstr ""
+
+#: cmsms-content-composer.php:1197
+msgid "Website Link"
+msgstr ""
+
+#: cmsms-content-composer.php:1198
+msgid "Enter the link of quote author website"
+msgstr ""
+
+#: cmsms-content-composer.php:1199
+msgid "Website Name"
+msgstr ""
+
+#: cmsms-content-composer.php:1200
+msgid "Enter quote author website name"
+msgstr ""
+
+#: cmsms-content-composer.php:1207
+msgid "Tab"
+msgstr ""
+
+#: cmsms-content-composer.php:1208
+msgid "Enter this tab title"
+msgstr ""
+
+#: cmsms-content-composer.php:1209
+msgid "Enter this tab content"
+msgstr ""
+
+#: cmsms-content-composer.php:1210
+msgid "Custom Tab Selector Color"
+msgstr ""
+
+#: cmsms-content-composer.php:1211
+msgid ""
+"If not checked, tab selector will use parent section color scheme colors"
+msgstr ""
+
+#: cmsms-content-composer.php:1212
+msgid "Tab Color"
+msgstr ""
+
+#: cmsms-content-composer.php:1213
+msgid "Choose tab selector background color on mouseover"
+msgstr ""
+
+#: cmsms-content-composer.php:1214
+msgid "Choose icon for this tab"
+msgstr ""
+
+#: cmsms-content-composer.php:1221
+msgid "Toggle"
+msgstr ""
+
+#: cmsms-content-composer.php:1222
+msgid "Enter this toggle title"
+msgstr ""
+
+#: cmsms-content-composer.php:1223
+msgid "Enter this toggle content"
+msgstr ""
+
+#: cmsms-content-composer.php:1224
+msgid "Toggle Tags"
+msgstr ""
+
+#: cmsms-content-composer.php:1225
+msgid "Enter additional toggle tags separated with commas."
+msgstr ""
+
+#: cmsms-content-composer.php:1226
+msgid "Only for toggles with enabled sorting."
+msgstr ""
+
+#: cmsms-content-composer.php:1234
+msgid "Video Link"
+msgstr ""
+
+#: cmsms-content-composer.php:1235
+msgid "Choose your video file here"
+msgstr ""
+
+#: cmsms-content-composer.php:1244
+msgid "Dropcap"
+msgstr ""
+
+#: cmsms-content-composer.php:1245
+msgid "Enter the character/symbol for this dropcap"
+msgstr ""
+
+#: cmsms-content-composer.php:1246
+msgid "Type"
+msgstr ""
+
+#: cmsms-content-composer.php:1247
+msgid "Choose dropcap type"
+msgstr ""
+
+#: cmsms-content-composer.php:1248
+msgid "Type 1"
+msgstr ""
+
+#: cmsms-content-composer.php:1249
+msgid "Type 2"
+msgstr ""
+
+#: cmsms-content-composer.php:1256
+msgid "Feature"
+msgstr ""
+
+#: cmsms-content-composer.php:1257
+msgid "Enter the title for this link"
+msgstr ""
+
+#: cmsms-content-composer.php:1259
+msgid "Choose icon for this link"
+msgstr ""
+
+#: cmsms-content-composer.php:1266
+msgid "Column"
+msgstr ""
+
+#: cmsms-content-composer.php:1267
+msgid ""
+"Column animation effect when a user scrolls to its position for the first "
+"time."
+msgstr ""
+
+#: cmsms-content-composer.php:1268
+msgid "Delay before column animation starts"
+msgstr ""
+
+#: cmsms-content-composer.php:1269
+msgid ""
+"You can add additional CSS classes (separated by spaces) to the column, if "
+"you wish to style content elements differently"
+msgstr ""
+
+#: cmsms-content-composer.php:1276
+msgid "Section"
+msgstr ""
+
+#: cmsms-content-composer.php:1277
+msgid "New Section"
+msgstr ""
+
+#: cmsms-content-composer.php:1278
+msgid "Color Scheme"
+msgstr ""
+
+#: cmsms-content-composer.php:1279
+msgid "Choose a color scheme to be used for section"
+msgstr ""
+
+#: cmsms-content-composer.php:1280
+msgid "Custom Background Color"
+msgstr ""
+
+#: cmsms-content-composer.php:1281
+msgid ""
+"If not checked, section background color will match background color for "
+"this section color scheme"
+msgstr ""
+
+#: cmsms-content-composer.php:1282
+msgid "Choose background color for this section"
+msgstr ""
+
+#: cmsms-content-composer.php:1283
+msgid "Background Image"
+msgstr ""
+
+#: cmsms-content-composer.php:1284
+msgid "Choose background image for this section"
+msgstr ""
+
+#: cmsms-content-composer.php:1285
+msgid "Background Position"
+msgstr ""
+
+#: cmsms-content-composer.php:1286
+msgid "Select background position for this section"
+msgstr ""
+
+#: cmsms-content-composer.php:1287
+msgid "Vertical: top"
+msgstr ""
+
+#: cmsms-content-composer.php:1288
+msgid "Vertical: center"
+msgstr ""
+
+#: cmsms-content-composer.php:1289
+msgid "Vertical: bottom"
+msgstr ""
+
+#: cmsms-content-composer.php:1290
+msgid "Horizontal: left"
+msgstr ""
+
+#: cmsms-content-composer.php:1291
+msgid "Horizontal: center"
+msgstr ""
+
+#: cmsms-content-composer.php:1292
+msgid "Horizontal: right"
+msgstr ""
+
+#: cmsms-content-composer.php:1293
+msgid "Background Repeat"
+msgstr ""
+
+#: cmsms-content-composer.php:1294
+msgid "Choose background repeat for this section"
+msgstr ""
+
+#: cmsms-content-composer.php:1295
+msgid "No Repeat"
+msgstr ""
+
+#: cmsms-content-composer.php:1296
+msgid "Repeat Horizontally"
+msgstr ""
+
+#: cmsms-content-composer.php:1297
+msgid "Repeat Vertically"
+msgstr ""
+
+#: cmsms-content-composer.php:1299
+msgid "Background Attachment"
+msgstr ""
+
+#: cmsms-content-composer.php:1300
+msgid "Choose background attachment for this section"
+msgstr ""
+
+#: cmsms-content-composer.php:1301
+msgid "Scroll"
+msgstr ""
+
+#: cmsms-content-composer.php:1303
+msgid "Background Size"
+msgstr ""
+
+#: cmsms-content-composer.php:1304
+msgid "Choose background size for this section"
+msgstr ""
+
+#: cmsms-content-composer.php:1305
+msgid "image is added in its actual size regardless of the section dimensions"
+msgstr ""
+
+#: cmsms-content-composer.php:1306
+msgid "image is resized to cover the whole section area"
+msgstr ""
+
+#: cmsms-content-composer.php:1307
+msgid "image is resized to fit into the section area"
+msgstr ""
+
+#: cmsms-content-composer.php:1309
+msgid "Cover"
+msgstr ""
+
+#: cmsms-content-composer.php:1310
+msgid "Contain"
+msgstr ""
+
+#: cmsms-content-composer.php:1311
+msgid "Background Parallax"
+msgstr ""
+
+#: cmsms-content-composer.php:1312
+msgid "If checked, background image parallax effect will be enabled"
+msgstr ""
+
+#: cmsms-content-composer.php:1313
+msgid "Background Parallax Ratio"
+msgstr ""
+
+#: cmsms-content-composer.php:1314
+msgid "Background image reposition step on scroll"
+msgstr ""
+
+#: cmsms-content-composer.php:1315
+msgid "Color Overlay Visibility"
+msgstr ""
+
+#: cmsms-content-composer.php:1316
+msgid ""
+"If checked, section color overlay will be shown over the section background"
+msgstr ""
+
+#: cmsms-content-composer.php:1317
+msgid "Color Overlay"
+msgstr ""
+
+#: cmsms-content-composer.php:1318
+msgid "Choose color overlay for this section"
+msgstr ""
+
+#: cmsms-content-composer.php:1319
+msgid "Overlay Opacity"
+msgstr ""
+
+#: cmsms-content-composer.php:1320
+msgid "Choose color overlay opacity for this section"
+msgstr ""
+
+#: cmsms-content-composer.php:1321
+msgid "percentage"
+msgstr ""
+
+#: cmsms-content-composer.php:1322
+msgid "Top Padding"
+msgstr ""
+
+#: cmsms-content-composer.php:1323
+msgid "Enter section top padding"
+msgstr ""
+
+#: cmsms-content-composer.php:1324
+msgid "Bottom Padding"
+msgstr ""
+
+#: cmsms-content-composer.php:1325
+msgid "Enter section bottom padding"
+msgstr ""
+
+#: cmsms-content-composer.php:1326
+msgid "Content Width"
+msgstr ""
+
+#: cmsms-content-composer.php:1327
+msgid "Choose content width type for this section"
+msgstr ""
+
+#: cmsms-content-composer.php:1328
+msgid "Boxed"
+msgstr ""
+
+#: cmsms-content-composer.php:1330
+msgid "Left Custom Padding"
+msgstr ""
+
+#: cmsms-content-composer.php:1331
+msgid "Enter section left padding"
+msgstr ""
+
+#: cmsms-content-composer.php:1332
+msgid "number, percentage (default value if empty)"
+msgstr ""
+
+#: cmsms-content-composer.php:1333
+msgid "Right Custom Padding"
+msgstr ""
+
+#: cmsms-content-composer.php:1334
+msgid "Enter section right padding"
+msgstr ""
+
+#: cmsms-content-composer.php:1335
+msgid "Merge with the Next Section"
+msgstr ""
+
+#: cmsms-content-composer.php:1336
+msgid ""
+"If enabled, values for all the settings that are located below, will be "
+"imported from the following section. In this case there is NO NEED to apply "
+"settings for this section, they will not take effect."
+msgstr ""
+
+#: cmsms-content-composer.php:1337
+msgid ""
+"Please make sure to enable this ONLY if both are true: <br />1. Another "
+"section is present below current section. <br />2. This option is disabled "
+"for the section below."
+msgstr ""
+
+#: cmsms-content-composer.php:1338
+msgid "Section ID"
+msgstr ""
+
+#: cmsms-content-composer.php:1339
+msgid ""
+"Apply a custom 'id' attribute to the section, so that you could apply a "
+"unique style via CSS. This option is also helpful if you want to use anchor "
+"links (build one-page navigation) to scroll to this section when a link is "
+"clicked."
+msgstr ""
+
+#: cmsms-content-composer.php:1340
+msgid ""
+"Use this option with caution and make sure: <br />1. That you use only "
+"allowed characters (a-z). No special characters can be used. <br />2. Please "
+"don't use the following id values: page, main, header, middle, bottom, "
+"footer."
+msgstr ""
+
+#: cmsms-content-composer.php:1341
+msgid ""
+"You can add additional CSS classes (separated by spaces) to the section, if "
+"you wish to style content elements differently"
+msgstr ""
+
+#: cmsms-content-composer.php:1357
+msgid "Remove Section"
+msgstr ""
+
+#: cmsms-content-composer.php:1358
+msgid "Clone Section"
+msgstr ""
+
+#: cmsms-content-composer.php:1359
+msgid "Edit Section"
+msgstr ""
+
+#: cmsms-content-composer.php:1360
+msgid "Edit Column"
+msgstr ""
+
+#: cmsms-content-composer.php:1361
+msgid "Add Shortcode"
+msgstr ""
+
+#: cmsms-content-composer.php:1362
+msgid "Remove Shortcode"
+msgstr ""
+
+#: cmsms-content-composer.php:1363
+msgid "Clone Shortcode"
+msgstr ""
+
+#: cmsms-content-composer.php:1364
+msgid "Edit Shortcode"
+msgstr ""
+
+#: cmsms-content-composer.php:1365
+msgid ""
+"Do you really want delete all content?\n"
+"All data will be lost!"
+msgstr ""
+
+#: cmsms-content-composer.php:1366
+msgid ""
+"Do you really want delete this element?\n"
+"All data from this element will be lost!"
+msgstr ""
+
+#: cmsms-content-composer.php:1367
+msgid ""
+"Do you really want delete this template?\n"
+"All data from this template will be lost!"
+msgstr ""
+
+#: cmsms-content-composer.php:1368
+msgid ""
+"Error! Enter valid template name. Minimum 3 character.\n"
+"Allowed characters: letters, numbers, whitespace"
+msgstr ""
+
+#: cmsms-content-composer.php:1369
+msgid "Enter the name for new template"
+msgstr ""
+
+#: cmsms-content-composer.php:1370
+msgid ""
+"Error on page!\n"
+"Please reload page and try again"
+msgstr ""
+
+#: cmsms-content-composer.php:1377
+msgid "Cancel"
+msgstr ""
+
+#: cmsms-content-composer.php:1378 cmsms-content-composer.php:1523
+msgid "Update"
+msgstr ""
+
+#: cmsms-content-composer.php:1379
+msgid "Remove"
+msgstr ""
+
+#: cmsms-content-composer.php:1380
+msgid "Deselect"
+msgstr ""
+
+#: cmsms-content-composer.php:1381
+msgid "Local Fonts"
+msgstr ""
+
+#: cmsms-content-composer.php:1382
+msgid "Google Web Fonts"
+msgstr ""
+
+#: cmsms-content-composer.php:1383
+msgid "Add Media"
+msgstr ""
+
+#: cmsms-content-composer.php:1384
+msgid "Shortcode Settings"
+msgstr ""
+
+#: cmsms-content-composer.php:1385
+msgid "Choose Shortcode"
+msgstr ""
+
+#: cmsms-content-composer.php:1386
+msgid "Choose Image"
+msgstr ""
+
+#: cmsms-content-composer.php:1387
+msgid "Choose Video"
+msgstr ""
+
+#: cmsms-content-composer.php:1388
+msgid "Choose Audio"
+msgstr ""
+
+#: cmsms-content-composer.php:1389
+msgid "Insert Image"
+msgstr ""
+
+#: cmsms-content-composer.php:1390
+msgid "Insert Video"
+msgstr ""
+
+#: cmsms-content-composer.php:1391
+msgid "Insert Audio"
+msgstr ""
+
+#: cmsms-content-composer.php:1392
+msgid "Create Gallery"
+msgstr ""
+
+#: cmsms-content-composer.php:1393
+msgid "Edit Gallery"
+msgstr ""
+
+#: cmsms-content-composer.php:1394
+msgid "Create/Edit Gallery"
+msgstr ""
+
+#: cmsms-content-composer.php:1395
+msgid "Insert Gallery"
+msgstr ""
+
+#: cmsms-content-composer.php:1396
+msgid "Choose icon"
+msgstr ""
+
+#: cmsms-content-composer.php:1397
+msgid "Add Table Column"
+msgstr ""
+
+#: cmsms-content-composer.php:1398
+msgid "Add Table Row"
+msgstr ""
+
+#: cmsms-content-composer.php:1399
+msgid "Text Align Left"
+msgstr ""
+
+#: cmsms-content-composer.php:1400
+msgid "Text Align Right"
+msgstr ""
+
+#: cmsms-content-composer.php:1401
+msgid "Text Align Center"
+msgstr ""
+
+#: cmsms-content-composer.php:1402
+msgid "Default Row"
+msgstr ""
+
+#: cmsms-content-composer.php:1403
+msgid "Header Row"
+msgstr ""
+
+#: cmsms-content-composer.php:1404
+msgid "Footer Row"
+msgstr ""
+
+#: cmsms-content-composer.php:1405
+msgid "Delete Row"
+msgstr ""
+
+#: cmsms-content-composer.php:1406
+msgid "Delete Column"
+msgstr ""
+
+#: cmsms-content-composer.php:1407
+msgid "opacity"
+msgstr ""
+
+#: cmsms-content-composer.php:1408
+msgid ""
+"Error on page!\n"
+"Reload page and try again."
+msgstr ""
+
+#: cmsms-content-composer.php:1478
+msgid "Default Editor"
+msgstr ""
+
+#: cmsms-content-composer.php:1478 gutenberg/gutenberg.php:90
+#: gutenberg/gutenberg.php:100
+msgid "Content Composer"
+msgstr ""
+
+#: cmsms-content-composer.php:1488 gutenberg/gutenberg.php:88
+msgid "&#8592; Back to Block Editor"
+msgstr ""
+
+#: cmsms-content-composer.php:1520
+msgid "Expand Content Composer"
+msgstr ""
+
+#: cmsms-content-composer.php:1521
+msgid "Clear Composer Content"
+msgstr ""
+
+#: cmsms-content-composer.php:1522
+msgid "Preview Changes"
+msgstr ""
+
+#: cmsms-content-composer.php:1526
+msgid "Add elements to the top"
+msgstr ""
+
+#: cmsms-content-composer.php:1530
+msgid "Don't confirm element deleting!"
+msgstr ""
+
+#: cmsms-content-composer.php:1533
+msgid "Templates"
+msgstr ""
+
+#: cmsms-content-composer.php:1536
+msgid "Save All as Template"
+msgstr ""
+
+#: cmsms-content-composer.php:1537
+msgid "Choose Template:"
+msgstr ""
+
+#: cmsms-content-composer.php:1544
+#: framework/inc/cmsms-composer-templates-operator.php:49
+msgid "Load Selected Template"
+msgstr ""
+
+#: cmsms-content-composer.php:1545
+#: framework/inc/cmsms-composer-templates-operator.php:50
+msgid "Delete Selected Template"
+msgstr ""
+
+#: cmsms-content-composer.php:1553
+msgid "Add New Template"
+msgstr ""
+
+#: cmsms-content-composer.php:1561
+msgid "All content was saved as template successfully."
+msgstr ""
+
+#: cmsms-content-composer.php:1564
+msgid "Selected sections was saved as template successfully."
+msgstr ""
+
+#: cmsms-content-composer.php:1567
+msgid "Template was loaded to composer successfully."
+msgstr ""
+
+#: cmsms-content-composer.php:1570
+msgid "Template was deleted successfully."
+msgstr ""
+
+#: cmsms-content-composer.php:1586
+msgid "Visual Content Composer"
+msgstr ""
+
+#: framework/cmsms-composer-lightbox-functions.php:204
+msgid "Unnamed"
+msgstr ""
+
+#: framework/cmsms-composer-lightbox-functions.php:507
+#: inc/project/projects-post-type.php:120
+msgid "Thumbnail"
+msgstr ""
+
+#: framework/cmsms-composer-lightbox-functions.php:511
+msgid "Large"
+msgstr ""
+
+#: framework/cmsms-composer-lightbox-functions.php:520
+msgid "Full Size"
+msgstr ""
+
+#: framework/cmsms-composer-lightbox-functions.php:520
+msgid "Original image size"
+msgstr ""
+
+#: framework/cmsms-composer-templates-post-type.php:16
+msgid "Content Templates"
+msgstr ""
+
+#: framework/cmsms-composer-templates-post-type.php:17
+msgid "Content Template"
+msgstr ""
+
+#: framework/cmsms-editor-plugin-register.php:24
+msgid "CMSMasters Shortcodes"
+msgstr ""
+
+#: framework/inc/cmsms-composer-templates-operator.php:27
+msgid "You must be logged in to access this script."
+msgstr ""
+
+#: framework/inc/editor-additions.php:32
+msgid "Paragraph"
+msgstr ""
+
+#: framework/inc/editor-additions.php:33
+msgid "Div"
+msgstr ""
+
+#: framework/inc/editor-additions.php:34
+msgid "Header 1"
+msgstr ""
+
+#: framework/inc/editor-additions.php:35
+msgid "Header 2"
+msgstr ""
+
+#: framework/inc/editor-additions.php:36
+msgid "Header 3"
+msgstr ""
+
+#: framework/inc/editor-additions.php:37
+msgid "Header 4"
+msgstr ""
+
+#: framework/inc/editor-additions.php:38
+msgid "Header 5"
+msgstr ""
+
+#: framework/inc/editor-additions.php:39
+msgid "Header 6"
+msgstr ""
+
+#: framework/inc/editor-additions.php:41
+msgid "Pre"
+msgstr ""
+
+#: framework/inc/editor-additions.php:42
+msgid "Superscript"
+msgstr ""
+
+#: framework/inc/editor-additions.php:43
+msgid "Subscript"
+msgstr ""
+
+#: framework/inc/editor-additions.php:44
+msgid "Code"
+msgstr ""
+
+#: gutenberg/gutenberg.php:73
+msgid "Temporary title"
+msgstr ""
+
+#: gutenberg/gutenberg.php:104
+msgid "Loading..."
+msgstr ""
+
+#: inc/like/likes-post-type.php:17
+msgid "Like"
+msgstr ""
+
+#: inc/profile/profiles-post-type.php:26
+msgid "All Profiles"
+msgstr ""
+
+#: inc/profile/profiles-post-type.php:27 inc/project/projects-post-type.php:27
+msgid "Add New"
+msgstr ""
+
+#: inc/profile/profiles-post-type.php:28
+msgid "Add New Profile"
+msgstr ""
+
+#: inc/profile/profiles-post-type.php:29
+msgid "Edit Profile"
+msgstr ""
+
+#: inc/profile/profiles-post-type.php:30
+msgid "New Profile"
+msgstr ""
+
+#: inc/profile/profiles-post-type.php:31
+msgid "View Profile"
+msgstr ""
+
+#: inc/profile/profiles-post-type.php:32
+msgid "Search Profiles"
+msgstr ""
+
+#: inc/profile/profiles-post-type.php:33
+msgid "No Profiles found"
+msgstr ""
+
+#: inc/profile/profiles-post-type.php:34
+msgid "No Profiles found in Trash"
+msgstr ""
+
+#: inc/profile/profiles-post-type.php:78
+msgid "Profile Categories"
+msgstr ""
+
+#: inc/profile/profiles-post-type.php:79
+msgid "Profile Category"
+msgstr ""
+
+#: inc/profile/profiles-post-type.php:105
+msgid "Avatar"
+msgstr ""
+
+#: inc/profile/profiles-post-type.php:137
+msgid "No Avatar"
+msgstr ""
+
+#: inc/profile/profiles-post-type.php:156
+#: inc/project/projects-post-type.php:173
+msgid "Uncategorized"
+msgstr ""
+
+#: inc/project/projects-post-type.php:23 inc/project/projects-post-type.php:25
+msgid "Projects"
+msgstr ""
+
+#: inc/project/projects-post-type.php:24
+msgid "Project"
+msgstr ""
+
+#: inc/project/projects-post-type.php:26
+msgid "All Projects"
+msgstr ""
+
+#: inc/project/projects-post-type.php:28
+msgid "Add New Project"
+msgstr ""
+
+#: inc/project/projects-post-type.php:29
+msgid "Edit Project"
+msgstr ""
+
+#: inc/project/projects-post-type.php:30
+msgid "New Project"
+msgstr ""
+
+#: inc/project/projects-post-type.php:31
+msgid "View Project"
+msgstr ""
+
+#: inc/project/projects-post-type.php:32
+msgid "Search Projects"
+msgstr ""
+
+#: inc/project/projects-post-type.php:33
+msgid "No projects found"
+msgstr ""
+
+#: inc/project/projects-post-type.php:34
+msgid "No projects found in Trash"
+msgstr ""
+
+#: inc/project/projects-post-type.php:79
+msgid "Project Categories"
+msgstr ""
+
+#: inc/project/projects-post-type.php:80
+msgid "Project Category"
+msgstr ""
+
+#: inc/project/projects-post-type.php:94
+msgid "Project Tags"
+msgstr ""
+
+#: inc/project/projects-post-type.php:95
+msgid "Project Tag"
+msgstr ""
+
+#: inc/project/projects-post-type.php:154
+msgid "No Thumbnail"
+msgstr ""
+
+#: inc/project/projects-post-type.php:192
+msgid "No Tags"
+msgstr ""
+
+#: inc/shortcodes.php:1244
+msgid "All"
+msgstr ""
+
+#: inc/shortcodes.php:3749
+msgid "Load More"
+msgstr ""
+
+#: inc/shortcodes.php:4035
+msgid "Enter quote text here"
+msgstr ""
+
+#: inc/shortcodes.php:4720
+#, php-format
+msgid "Check out '%s' on %s website"
+msgstr ""
+
+#: inc/shortcodes.php:4720
+msgid "Twitter"
+msgstr ""
+
+#: inc/shortcodes.php:4726
+msgid "Pinterest"
+msgstr ""
+
+#: inc/shortcodes.php:4732 inc/widgets.php:401 inc/widgets.php:407
+msgid "Facebook"
+msgstr ""
+
+#: inc/shortcodes.php:4986
+msgid "ago"
+msgstr ""
+
+#: inc/shortcodes.php:4996
+msgid "Please add your Twitter API keys"
+msgstr ""
+
+#: inc/shortcodes.php:4996
+msgid "read more how"
+msgstr ""
+
+#: inc/shortcodes.php:5270
+msgid "Load More Posts"
+msgstr ""
+
+#: inc/shortcodes.php:5276 inc/shortcodes.php:5566
+msgid "All Categories"
+msgstr ""
+
+#: inc/shortcodes.php:5562
+msgid "Load More Projects"
+msgstr ""
+
+#: inc/widgets.php:20
+msgid "Your advertisement"
+msgstr ""
+
+#: inc/widgets.php:27 inc/widgets.php:33
+msgid "Advertisement"
+msgstr ""
+
+#: inc/widgets.php:221
+msgid "Divider for widgets rows"
+msgstr ""
+
+#: inc/widgets.php:266
+msgid "Show Divider Line"
+msgstr ""
+
+#: inc/widgets.php:269
+msgid "Divider Type"
+msgstr ""
+
+#: inc/widgets.php:271
+msgid "Solid Line"
+msgstr ""
+
+#: inc/widgets.php:272
+msgid "Dashed Line"
+msgstr ""
+
+#: inc/widgets.php:273
+msgid "Dotted Line"
+msgstr ""
+
+#: inc/widgets.php:274
+msgid "Transparent Line"
+msgstr ""
+
+#: inc/widgets.php:290
+msgid "Video from youtube, vimeo or dailymotion"
+msgstr ""
+
+#: inc/widgets.php:293 inc/widgets.php:302
+msgid "Embedded Widget"
+msgstr ""
+
+#: inc/widgets.php:367
+msgid "Embed URL"
+msgstr ""
+
+#: inc/widgets.php:383
+msgid ""
+"If checked, ignore default video height/max-height and set a 16:9 proportion "
+"instead"
+msgstr ""
+
+#: inc/widgets.php:398
+msgid "Your Facebook like box"
+msgstr ""
+
+#: inc/widgets.php:449
+msgid "Facebook Page URL"
+msgstr ""
+
+#: inc/widgets.php:466
+msgid "Your Flickr account latest images"
+msgstr ""
+
+#: inc/widgets.php:469 inc/widgets.php:475
+msgid "Flickr"
+msgstr ""
+
+#: inc/widgets.php:498
+msgid "More flickr images"
+msgstr ""
+
+#: inc/widgets.php:527
+msgid "Flickr ID"
+msgstr ""
+
+#: inc/widgets.php:532
+msgid "Enter the number of latest flickr images you'd like to display"
+msgstr ""
+
+#: inc/widgets.php:534
+msgid "default is"
+msgstr ""
+
+#: inc/widgets.php:550
+msgid "Your HTML5 Audio"
+msgstr ""
+
+#: inc/widgets.php:557 inc/widgets.php:563
+msgid "HTML5 Audio"
+msgstr ""
+
+#: inc/widgets.php:650 inc/widgets.php:655 inc/widgets.php:660
+msgid "File Format URL"
+msgstr ""
+
+#: inc/widgets.php:667 inc/widgets.php:829
+msgid "Not Preload"
+msgstr ""
+
+#: inc/widgets.php:668 inc/widgets.php:830
+msgid "Preload Auto"
+msgstr ""
+
+#: inc/widgets.php:669 inc/widgets.php:831
+msgid "Preload as Metadata"
+msgstr ""
+
+#: inc/widgets.php:675 inc/widgets.php:837
+msgid "Enable Autoplay"
+msgstr ""
+
+#: inc/widgets.php:679 inc/widgets.php:841
+msgid "Enable Repeat"
+msgstr ""
+
+#: inc/widgets.php:694
+msgid "Your HTML5 Video"
+msgstr ""
+
+#: inc/widgets.php:701 inc/widgets.php:707
+msgid "HTML5 Video"
+msgstr ""
+
+#: inc/widgets.php:712 inc/widgets.php:793
+msgid "Your browser does not support the video tag."
+msgstr ""
+
+#: inc/widgets.php:807 inc/widgets.php:812 inc/widgets.php:817
+msgid "File Format Source"
+msgstr ""
+
+#: inc/widgets.php:822
+msgid "Poster URL"
+msgstr ""

@@ -1,0 +1,34 @@
+{
+  "$schema": "https://schemas.wp.org/trunk/block.json",
+  "apiVersion": 3,
+  "name": "sabaiapps/drts-view",
+  "version": "0.1.0",
+  "title": "Directories: View",
+  "category": "drts",
+  "icon": "smiley",
+  "description": "Renders a view for content items in your directory.",
+  "example": {},
+  "supports": {
+    "html": false
+  },
+  "textdomain": "directories",
+  "editorScript": "file:./index.js",
+  "editorStyle": "file:./index.css",
+  "attributes": {
+    "block": {
+      "type": "string"
+    },
+    "view": {
+      "type": "string"
+    },
+    "cacheLifetime": {
+      "type": "integer"
+    },
+    "queryFields": {
+      "type": "string"
+    },
+    "queryLimit": {
+      "type": "integer"
+    }
+  }
+}

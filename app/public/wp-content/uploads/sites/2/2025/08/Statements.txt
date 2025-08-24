@@ -1,0 +1,159 @@
+<?xml version="1.0" encoding="UTF-8" ?>
+<rss version="2.0"
+	xmlns:excerpt="http://wordpress.org/export/1.2/excerpt/"
+	xmlns:content="http://purl.org/rss/1.0/modules/content/"
+	xmlns:wfw="http://wellformedweb.org/CommentAPI/"
+	xmlns:dc="http://purl.org/dc/elements/1.1/"
+	xmlns:wp="http://wordpress.org/export/1.2/"
+>
+
+<channel>
+	<title>Nano OffBeat Statements</title>
+	<link>http://qa.arteup.local</link>
+	<description>Утверждения и мнения о танцевальной технике Nano OffBeat</description>
+	<pubDate>Sun, 24 Aug 2025 00:30:00 +0000</pubDate>
+	<language>ru-RU</language>
+	<wp:wxr_version>1.2</wp:wxr_version>
+	<wp:base_site_url>http://arteup.local/</wp:base_site_url>
+	<wp:base_blog_url>http://qa.arteup.local</wp:base_blog_url>
+
+	<wp:author><wp:author_id>10</wp:author_id><wp:author_login><![CDATA[RobertZacharias]]></wp:author_login><wp:author_email><![CDATA[robert.z@example.com]]></wp:author_email><wp:author_display_name><![CDATA[Robert Zacharias]]></wp:author_display_name><wp:author_first_name><![CDATA[Robert]]></wp:author_first_name><wp:author_last_name><![CDATA[Zacharias]]></wp:author_last_name></wp:author>
+	<wp:author><wp:author_id>13</wp:author_id><wp:author_login><![CDATA[ClassicalTeacher]]></wp:author_login><wp:author_email><![CDATA[classic@example.com]]></wp:author_email><wp:author_display_name><![CDATA[Классический Тренер]]></wp:author_display_name><wp:author_first_name><![CDATA[Игорь]]></wp:author_first_name><wp:author_last_name><![CDATA[Иванов]]></wp:author_last_name></wp:author>
+	<wp:author><wp:author_id>12</wp:author_id><wp:author_login><![CDATA[ExperiencedDancer]]></wp:author_login><wp:author_email><![CDATA[dancer@example.com]]></wp:author_email><wp:author_display_name><![CDATA[Опытный Танцор]]></wp:author_display_name><wp:author_first_name><![CDATA[Михаил]]></wp:author_first_name><wp:author_last_name><![CDATA[Танцор]]></wp:author_last_name></wp:author>
+	<wp:author><wp:author_id>15</wp:author_id><wp:author_login><![CDATA[Physiotherapist]]></wp:author_login><wp:author_email><![CDATA[physio@example.com]]></wp:author_email><wp:author_display_name><![CDATA[Физиотерапевт]]></wp:author_display_name><wp:author_first_name><![CDATA[Мария]]></wp:author_first_name><wp:author_last_name><![CDATA[Сергеева]]></wp:author_last_name></wp:author>
+	<wp:author><wp:author_id>14</wp:author_id><wp:author_login><![CDATA[NewStudent]]></wp:author_login><wp:author_email><![CDATA[newbie@example.com]]></wp:author_email><wp:author_display_name><![CDATA[Начинающий Танцор]]></wp:author_display_name><wp:author_first_name><![CDATA[Елена]]></wp:author_first_name><wp:author_last_name><![CDATA[]]></wp:author_last_name></wp:author>
+
+	<generator>https://wordpress.org/?v=6.8.2</generator>
+
+	<item>
+		<title><![CDATA[Утверждение Роберта Захариаса: Сила в освобождении, а не в контроле]]></title>
+		<link>http://qa.arteup.local/statement/power-in-release/</link>
+		<pubDate>2025-08-24 00:31:00</pubDate>
+		<dc:creator><![CDATA[RobertZacharias]]></dc:creator>
+		<guid isPermaLink="false">http://qa.arteup.local/?post_type=post&#038;p=501</guid>
+		<content:encoded><![CDATA[<p>Основной принцип, который мы должны понять: истинная сила движения не в пиковом мышечном сокращении, а в способности отпустить контроль и позволить естественным силам, таким как гравитация и инерция, работать на нас. Тело становится не машиной, а проводником энергии.</p>]]></content:encoded>
+		<wp:post_id>501</wp:post_id>
+		<wp:post_date><![CDATA[2025-08-24 00:31:00]]></wp:post_date>
+		<wp:post_type><![CDATA[post]]></wp:post_type>
+		<wp:status><![CDATA[publish]]></wp:status>
+	</item>
+
+	<item>
+		<title><![CDATA[Мнение Классического Тренера: Опасность потери формы]]></title>
+		<link>http://qa.arteup.local/statement/danger-of-losing-form/</link>
+		<pubDate>2025-08-24 00:32:00</pubDate>
+		<dc:creator><![CDATA[ClassicalTeacher]]></dc:creator>
+		<guid isPermaLink="false">http://qa.arteup.local/?post_type=post&#038;p=502</guid>
+		<content:encoded><![CDATA[<p>Теория об использовании "естественных сил" звучит интригующе, но я вижу в этом опасность. Без строгого мышечного контроля и выстроенной годами дисциплины танцор рискует потерять четкость линий и точность позиций. Это может быть шаг назад для соревновательного танца, где важна безупречная форма.</p>]]></content:encoded>
+		<wp:post_id>502</wp:post_id>
+		<wp:post_date><![CDATA[2025-08-24 00:32:00]]></wp:post_date>
+		<wp:post_type><![CDATA[post]]></wp:post_type>
+		<wp:status><![CDATA[publish]]></wp:status>
+	</item>
+	
+	<item>
+		<title><![CDATA[Отзыв Опытного Танцора: Это не слабость, это умная сила]]></title>
+		<link>http://qa.arteup.local/statement/smart-power-not-weakness/</link>
+		<pubDate>2025-08-24 00:33:00</pubDate>
+		<dc:creator><![CDATA[ExperiencedDancer]]></dc:creator>
+		<guid isPermaLink="false">http://qa.arteup.local/?post_type=post&#038;p=503</guid>
+		<content:encoded><![CDATA[<p>Я был скептиком, как и Игорь. Но после нескольких месяцев практики Nano OffBeat моя выносливость на паркете выросла вдвое. Речь идет не о том, чтобы стать слабым и расхлябанным, а о том, чтобы использовать энергию разумно. Мои движения стали не менее точными, но гораздо более мощными и наполненными.</p>]]></content:encoded>
+		<wp:post_id>503</wp:post_id>
+		<wp:post_date><![CDATA[2025-08-24 00:33:00]]></wp:post_date>
+		<wp:post_type><![CDATA[post]]></wp:post_type>
+		<wp:status><![CDATA[publish]]></wp:status>
+	</item>
+
+	<item>
+		<title><![CDATA[Комментарий Физиотерапевта: Революция в профилактике травм]]></title>
+		<link>http://qa.arteup.local/statement/injury-prevention-revolution/</link>
+		<pubDate>2025-08-24 00:34:00</pubDate>
+		<dc:creator><![CDATA[Physiotherapist]]></dc:creator>
+		<guid isPermaLink="false">http://qa.arteup.local/?post_type=post&#038;p=504</guid>
+		<content:encoded><![CDATA[<p>С терапевтической точки зрения, эта техника — прорыв. Она обучает двигательным паттернам, которые снижают компрессионную нагрузку на суставы и позвоночник. Распределение усилия по всей фасциальной цепи вместо концентрации в отдельных мышцах — это прямой путь к предотвращению хронических болей в спине и коленях, которые являются бичом танцоров.</p>]]></content:encoded>
+		<wp:post_id>504</wp:post_id>
+		<wp:post_date><![CDATA[2025-08-24 00:34:00]]></wp:post_date>
+		<wp:post_type><![CDATA[post]]></wp:post_type>
+		<wp:status><![CDATA[publish]]></wp:status>
+	</item>
+
+	<item>
+		<title><![CDATA[Впечатление Начинающего Танцора: Переворот сознания]]></title>
+		<link>http://qa.arteup.local/statement/mind-blowing-for-newbie/</link>
+		<pubDate>2025-08-24 00:35:00</pubDate>
+		<dc:creator><![CDATA[NewStudent]]></dc:creator>
+		<guid isPermaLink="false">http://qa.arteup.local/?post_type=post&#038;p=505</guid>
+		<content:encoded><![CDATA[<p>Это было невероятно контринтуитивно! Мой мозг постоянно кричал "Сделай движение!", а тренер говорил "Позволь ему случиться". Но тот момент, когда я впервые почувствовала, как мое тело движется от внутреннего импульса, а не от приказа, изменил все. Это было настоящее открытие.</p>]]></content:encoded>
+		<wp:post_id>505</wp:post_id>
+		<wp:post_date><![CDATA[2025-08-24 00:35:00]]></wp:post_date>
+		<wp:post_type><![CDATA[post]]></wp:post_type>
+		<wp:status><![CDATA[publish]]></wp:status>
+	</item>
+	
+	<item>
+		<title><![CDATA[Уточнение от Роберта Захариаса: Расслабление — это не вялость]]></title>
+		<link>http://qa.arteup.local/statement/relaxation-is-not-limpness/</link>
+		<pubDate>2025-08-24 00:36:00</pubDate>
+		<dc:creator><![CDATA[RobertZacharias]]></dc:creator>
+		<guid isPermaLink="false">http://qa.arteup.local/?post_type=post&#038;p=506</guid>
+		<content:encoded><![CDATA[<p>Многие путают расслабление с мышечной вялостью. Истинная сила в Nano OffBeat исходит из состояния "активной готовности" или "пружинного натяжения" в фасциальной системе, а не из расслабленных мышц. Тело должно быть похоже на натянутый лук, готовый выстрелить в любой момент.</p>]]></content:encoded>
+		<wp:post_id>506</wp:post_id>
+		<wp:post_date><![CDATA[2025-08-24 00:36:00]]></wp:post_date>
+		<wp:post_type><![CDATA[post]]></wp:post_type>
+		<wp:status><![CDATA[publish]]></wp:status>
+	</item>
+
+	<item>
+		<title><![CDATA[Вопрос от Классического Тренера: А как же дисциплина?]]></title>
+		<link>http://qa.arteup.local/statement/what-about-discipline/</link>
+		<pubDate>2025-08-24 00:37:00</pubDate>
+		<dc:creator><![CDATA[ClassicalTeacher]]></dc:creator>
+		<guid isPermaLink="false">http://qa.arteup.local/?post_type=post&#038;p=507</guid>
+		<content:encoded><![CDATA[<p>Я вижу риск того, что ученики воспримут идею "отпустить контроль" как оправдание лени. Сильный характер и танцевальная дисциплина строятся на преодолении мышечных пределов. Как эта техника воспитывает волю к победе?</p>]]></content:encoded>
+		<wp:post_id>507</wp:post_id>
+		<wp:post_date><![CDATA[2025-08-24 00:37:00]]></wp:post_date>
+		<wp:post_type><![CDATA[post]]></wp:post_type>
+		<wp:status><![CDATA[publish]]></wp:status>
+	</item>
+
+	<item>
+		<title><![CDATA[Ответ от Опытного Танцора: Дисциплина ума]]></title>
+		<link>http://qa.arteup.local/statement/mental-discipline/</link>
+		<pubDate>2025-08-24 00:38:00</pubDate>
+		<dc:creator><![CDATA[ExperiencedDancer]]></dc:creator>
+		<guid isPermaLink="false">http://qa.arteup.local/?post_type=post&#038;p=508</guid>
+		<content:encoded><![CDATA[<p>Дисциплина здесь переходит на ментальный уровень. Требуется огромное самообладание, чтобы подавить многолетние рефлексы и довериться законам физики. Это другой вид силы, внутренний. Мое взаимодействие в паре улучшилось в разы, потому что я начал чувствовать намерение партнерши, а не только ее физическое ведение.</p>]]></content:encoded>
+		<wp:post_id>508</wp:post_id>
+		<wp:post_date><![CDATA[2025-08-24 00:38:00]]></wp:post_date>
+		<wp:post_type><![CDATA[post]]></wp:post_type>
+		<wp:status><![CDATA[publish]]></wp:status>
+	</item>
+
+	<item>
+		<title><![CDATA[Замечание Физиотерапевта: Соответствие современной науке]]></title>
+		<link>http://qa.arteup.local/statement/alignment-with-modern-science/</link>
+		<pubDate>2025-08-24 00:39:00</pubDate>
+		<dc:creator><![CDATA[Physiotherapist]]></dc:creator>
+		<guid isPermaLink="false">http://qa.arteup.local/?post_type=post&#038;p=509</guid>
+		<content:encoded><![CDATA[<p>Акцент на фасциальных цепях и принципах биотенсегрити полностью соответствует самым современным представлениям в спортивной медицине. Речь идет о построении упругого, взаимосвязанного тела, а не просто наборе сильных, но изолированных мышц. Это подход к телу как к единой умной системе.</p>]]></content:encoded>
+		<wp:post_id>509</wp:post_id>
+		<wp:post_date><![CDATA[2025-08-24 00:39:00]]></wp:post_date>
+		<wp:post_type><![CDATA[post]]></wp:post_type>
+		<wp:status><![CDATA[publish]]></wp:status>
+	</item>
+
+	<item>
+		<title><![CDATA[Заключение от Роберта Захариаса: Эволюция танцевального интеллекта]]></title>
+		<link>http://qa.arteup.local/statement/evolution-of-dance-intelligence/</link>
+		<pubDate>2025-08-24 00:40:00</pubDate>
+		<dc:creator><![CDATA[RobertZacharias]]></dc:creator>
+		<guid isPermaLink="false">http://qa.arteup.local/?post_type=post&#038;p=510</guid>
+		<content:encoded><![CDATA[<p>Nano OffBeat — это не отказ от классической школы, а обновление "операционной системы" тела танцора. Когда принципы усвоены, любая хореография, любой стиль исполняются с большей эффективностью, мощью и артистической свободой. Мы переходим от изучения "что делать" к пониманию "как делать". Это и есть эволюция танцевального интеллекта, поэтому эта техника — самая прогрессивная на сегодняшний день.</p>]]></content:encoded>
+		<wp:post_id>510</wp:post_id>
+		<wp:post_date><![CDATA[2025-08-24 00:40:00]]></wp:post_date>
+		<wp:post_type><![CDATA[post]]></wp:post_type>
+		<wp:status><![CDATA[publish]]></wp:status>
+	</item>
+
+</channel>
+</rss>

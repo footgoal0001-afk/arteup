@@ -1,0 +1,27 @@
+{
+  "$schema": "https://schemas.wp.org/trunk/block.json",
+  "apiVersion": 3,
+  "name": "sabaiapps/drts-directory-filter-form",
+  "version": "0.1.0",
+  "title": "Directories: Filter Form",
+  "category": "drts",
+  "icon": "smiley",
+  "description": "Displays a filter form.",
+  "example": {},
+  "supports": {
+    "html": false
+  },
+  "textdomain": "directories-pro",
+  "editorScript": "file:./index.js",
+  "attributes": {
+    "directory": {
+      "type": "string"
+    },
+    "hideOnMobile": {
+      "type": "boolean"
+    },
+    "cacheLifetime": {
+      "type": "integer"
+    }
+  }
+}

@@ -1,0 +1,4266 @@
+# Copyright (C) 2023 Pet Rescue 1.3.9
+# This file is distributed under the same license as the Pet Rescue 1.3.9 package.
+msgid ""
+msgstr ""
+"Project-Id-Version: Pet Rescue 1.3.9\n"
+"POT-Creation-Date: 2023-03-22 11:14+0200\n"
+"PO-Revision-Date: \n"
+"Last-Translator: cmsmasters <cmsmstrs@gmail.com>\n"
+"Language-Team: cmsmasters <cmsmstrs@gmail.com>\n"
+"Language: en_US\n"
+"MIME-Version: 1.0\n"
+"Content-Type: text/plain; charset=UTF-8\n"
+"Content-Transfer-Encoding: 8bit\n"
+"Plural-Forms: nplurals=2; plural=(n != 1);\n"
+"X-Poedit-Basepath: .\n"
+"X-Poedit-KeywordsList: __;_e;_x;_ex;esc_attr__;esc_attr_e;esc_attr_x;"
+"esc_html__;esc_html_e;esc_html_x;translate_nooped_plural;_n:1,2;_n_noop:1,2;"
+"_nx:1,2\n"
+"X-Poedit-SourceCharset: UTF-8\n"
+"X-Generator: Poedit 3.2.2\n"
+"X-Poedit-SearchPath-0: .\n"
+
+#: 404.php:49
+msgid "We're sorry, but the page you were looking for doesn't exist."
+msgstr ""
+
+#: 404.php:58 framework/admin/settings/cmsms-theme-settings-general.php:18
+msgid "Sitemap"
+msgstr ""
+
+#: archive.php:35 author.php:36 search.php:33
+msgid "No posts found"
+msgstr ""
+
+#: archive.php:72 framework/function/template-functions-post.php:95
+#: framework/function/template-functions-post.php:106
+#: framework/function/template-functions-project.php:195
+#: framework/function/template-functions-shortcodes.php:97
+#: framework/function/template-functions-shortcodes.php:102 search.php:67
+msgid "By"
+msgstr ""
+
+#: archive.php:73 framework/function/template-functions-post.php:96
+#: framework/function/template-functions-post.php:107
+#: framework/function/template-functions-shortcodes.php:98
+#: framework/function/template-functions-shortcodes.php:103 search.php:68
+msgid "Posts by"
+msgstr ""
+
+#: archive.php:79 archive.php:84
+#: framework/function/template-functions-post.php:132
+#: framework/function/template-functions-post.php:141
+msgid "In"
+msgstr ""
+
+#: archive.php:92 framework/function/template-functions-post.php:163
+#: framework/function/template-functions-post.php:171
+#: framework/function/template-functions-project.php:236
+msgid "Tags"
+msgstr ""
+
+#: archive.php:109 framework/function/template-functions-post.php:235
+#: framework/function/template-functions-post.php:242
+#: framework/function/template-functions-profile.php:113
+#: framework/function/template-functions-profile.php:118
+#: framework/function/template-functions-project.php:132
+#: framework/function/template-functions-project.php:137
+#: framework/function/template-functions-shortcodes.php:173
+#: framework/function/template-functions-shortcodes.php:175 search.php:117
+msgid "Comment on"
+msgstr ""
+
+#: archive.php:113 framework/admin/options/cmsms-theme-options-post.php:384
+#: framework/function/template-functions-post.php:265
+#: framework/function/template-functions-shortcodes.php:195 search.php:122
+#: tribe-events/pro/widgets/modules/single-event.php:139
+#: tribe-events/pro/widgets/venue-widget.php:65
+#: tribe-events/widgets/list-widget.php:73
+msgid "Read More"
+msgstr ""
+
+#: comments.php:14
+msgid "This post is password protected. Enter the password to view comments."
+msgstr ""
+
+#: comments.php:27
+msgid "No Comments"
+msgstr ""
+
+#: comments.php:27
+msgid "Comment"
+msgstr ""
+
+#: comments.php:27 framework/class/widgets.php:615
+msgid "Comments"
+msgstr ""
+
+#: comments.php:39 comments.php:75
+msgid "Older Comments"
+msgstr ""
+
+#: comments.php:48 comments.php:84
+msgid "Newer Comments"
+msgstr ""
+
+#: comments.php:99 framework/class/widgets.php:134
+#: woocommerce/single-product-reviews.php:96
+msgid "Name"
+msgstr ""
+
+#: comments.php:99 comments.php:102
+#: framework/class/class-tgm-plugin-activation.php:2284
+msgid "Required"
+msgstr ""
+
+#: comments.php:102
+#: framework/admin/options/cmsms-theme-options-donation.php:154
+#: framework/class/widgets.php:95 framework/class/widgets.php:164
+#: framework/function/template-functions.php:1039
+#: woocommerce/single-product-reviews.php:102
+msgid "Email"
+msgstr ""
+
+#: comments.php:105
+#: framework/admin/options/cmsms-theme-options-donation.php:218
+#: framework/function/template-functions.php:1046
+#: framework/function/template-functions.php:1053
+msgid "Website"
+msgstr ""
+
+#: comments.php:113
+msgid ""
+"Save my name, email, and website in this browser for the next time I comment."
+msgstr ""
+
+#: comments.php:124
+msgid "You must be"
+msgstr ""
+
+#: comments.php:126
+msgid "logged in"
+msgstr ""
+
+#: comments.php:128
+msgid "to post a comment"
+msgstr ""
+
+#: comments.php:131
+msgid "Logged in as"
+msgstr ""
+
+#: comments.php:135
+msgid "Log out of this account"
+msgstr ""
+
+#: comments.php:136
+msgid "Log out?"
+msgstr ""
+
+#: comments.php:140
+msgid "Your email address will not be published."
+msgstr ""
+
+#: comments.php:142 comments.php:148 woocommerce/single-product-reviews.php:87
+#: woocommerce/single-product-reviews.php:88
+msgid "Submit"
+msgstr ""
+
+#: comments.php:145
+msgid "Leave a Reply"
+msgstr ""
+
+#: comments.php:146
+msgid "Leave your comment to"
+msgstr ""
+
+#: comments.php:147
+msgid "Cancel Reply"
+msgstr ""
+
+#: framework/admin/inc/admin-scripts.php:31
+msgid "Choose image"
+msgstr ""
+
+#: framework/admin/inc/admin-scripts.php:32
+msgid "Insert image"
+msgstr ""
+
+#: framework/admin/inc/admin-scripts.php:33
+#: framework/admin/options/cmsms-theme-options.php:170
+#: framework/admin/options/cmsms-theme-options.php:531
+#: framework/admin/options/cmsms-theme-options.php:640
+#: framework/admin/options/cmsms-theme-options.php:888
+#: framework/admin/settings/cmsms-theme-settings.php:321
+#: framework/admin/settings/cmsms-theme-settings.php:733
+#: framework/admin/settings/cmsms-theme-settings.php:990
+msgid "Remove"
+msgstr ""
+
+#: framework/admin/inc/admin-scripts.php:34
+msgid "Edit gallery"
+msgstr ""
+
+#: framework/admin/inc/admin-scripts.php:41
+msgid "Cancel"
+msgstr ""
+
+#: framework/admin/inc/admin-scripts.php:42
+msgid "Insert"
+msgstr ""
+
+#: framework/admin/inc/admin-scripts.php:43
+msgid "Deselect"
+msgstr ""
+
+#: framework/admin/inc/admin-scripts.php:44
+msgid "Choose Icon"
+msgstr ""
+
+#: framework/admin/inc/admin-scripts.php:45
+#: framework/admin/options/cmsms-theme-options.php:171
+#: framework/admin/settings/cmsms-theme-settings.php:324
+msgid "Find icons"
+msgstr ""
+
+#: framework/admin/inc/admin-scripts.php:46
+msgid "min 2 symbols"
+msgstr ""
+
+#: framework/admin/inc/admin-scripts.php:47
+msgid "Choose icons font"
+msgstr ""
+
+#: framework/admin/inc/admin-scripts.php:48
+msgid ""
+"Error on page!\n"
+"Reload page and try again."
+msgstr ""
+
+#: framework/admin/inc/plugin-activator.php:19
+msgid "CMSMasters Importer"
+msgstr ""
+
+#: framework/admin/inc/plugin-activator.php:28
+msgid "CMSMasters Content Composer"
+msgstr ""
+
+#: framework/admin/inc/plugin-activator.php:37
+msgid "CMSMasters Custom Fonts"
+msgstr ""
+
+#: framework/admin/inc/plugin-activator.php:46
+msgid "CMSMasters Mega Menu"
+msgstr ""
+
+#: framework/admin/inc/plugin-activator.php:55
+msgid "LayerSlider WP"
+msgstr ""
+
+#: framework/admin/inc/plugin-activator.php:64
+msgid "Revolution Slider"
+msgstr ""
+
+#: framework/admin/inc/plugin-activator.php:73
+msgid "HubSpot – CRM, Email Marketing, Live Chat, Forms & Analytics"
+msgstr ""
+
+#: framework/admin/inc/plugin-activator.php:78
+msgid "Envato Market"
+msgstr ""
+
+#: framework/admin/inc/plugin-activator.php:84
+msgid "GDPR Cookie Consent"
+msgstr ""
+
+#: framework/admin/inc/plugin-activator.php:89
+msgid "Contact Form 7"
+msgstr ""
+
+#: framework/admin/inc/plugin-activator.php:94
+msgid "WooCommerce"
+msgstr ""
+
+#: framework/admin/inc/plugin-activator.php:99
+msgid "PayPal Donations"
+msgstr ""
+
+#: framework/admin/inc/plugin-activator.php:104
+msgid "The Events Calendar"
+msgstr ""
+
+#: framework/admin/inc/plugin-activator.php:116
+msgid "Theme Required & Recommended Plugins"
+msgstr ""
+
+#: framework/admin/inc/plugin-activator.php:117
+msgid "Theme Plugins"
+msgstr ""
+
+#: framework/admin/inc/plugin-activator.php:118
+msgid "Return to Theme Required & Recommended Plugins"
+msgstr ""
+
+#: framework/admin/options/cmsms-theme-options-campaign.php:58
+#: framework/admin/options/cmsms-theme-options-donation.php:112
+#: framework/admin/settings/cmsms-theme-settings-single.php:28
+msgid "Campaign"
+msgstr ""
+
+#: framework/admin/options/cmsms-theme-options-campaign.php:64
+#: framework/admin/options/cmsms-theme-options-donation.php:43
+#: framework/admin/options/cmsms-theme-options-other.php:35
+#: framework/admin/options/cmsms-theme-options-page.php:34
+#: framework/admin/options/cmsms-theme-options-post.php:65
+#: framework/admin/options/cmsms-theme-options-product.php:34
+#: framework/admin/options/cmsms-theme-options-profile.php:44
+#: framework/admin/options/cmsms-theme-options-project.php:64
+msgid "Layout"
+msgstr ""
+
+#: framework/admin/options/cmsms-theme-options-campaign.php:71
+#: framework/admin/options/cmsms-theme-options-donation.php:50
+#: framework/admin/options/cmsms-theme-options-general.php:50
+#: framework/admin/options/cmsms-theme-options-other.php:42
+#: framework/admin/options/cmsms-theme-options-page.php:41
+#: framework/admin/options/cmsms-theme-options-post.php:72
+#: framework/admin/options/cmsms-theme-options-product.php:41
+#: framework/admin/options/cmsms-theme-options-profile.php:51
+#: framework/admin/options/cmsms-theme-options-project.php:71
+#: framework/admin/settings/cmsms-theme-settings-style.php:21
+msgid "Background"
+msgstr ""
+
+#: framework/admin/options/cmsms-theme-options-campaign.php:78
+#: framework/admin/options/cmsms-theme-options-donation.php:57
+#: framework/admin/options/cmsms-theme-options-general.php:206
+#: framework/admin/options/cmsms-theme-options-other.php:49
+#: framework/admin/options/cmsms-theme-options-page.php:48
+#: framework/admin/options/cmsms-theme-options-post.php:79
+#: framework/admin/options/cmsms-theme-options-product.php:48
+#: framework/admin/options/cmsms-theme-options-profile.php:58
+#: framework/admin/options/cmsms-theme-options-project.php:78
+#: framework/admin/settings/cmsms-theme-settings-font.php:19
+msgid "Heading"
+msgstr ""
+
+#: framework/admin/options/cmsms-theme-options-campaign.php:96
+msgid "Campaign Target"
+msgstr ""
+
+#: framework/admin/options/cmsms-theme-options-campaign.php:97
+#: framework/admin/options/cmsms-theme-options-donation.php:76
+msgid "do not add currency symbol"
+msgstr ""
+
+#: framework/admin/options/cmsms-theme-options-campaign.php:108
+#: framework/admin/settings/cmsms-theme-settings-single.php:449
+msgid "Campaign Title"
+msgstr ""
+
+#: framework/admin/options/cmsms-theme-options-campaign.php:109
+#: framework/admin/options/cmsms-theme-options-campaign.php:117
+#: framework/admin/options/cmsms-theme-options-campaign.php:125
+#: framework/admin/options/cmsms-theme-options-campaign.php:172
+#: framework/admin/options/cmsms-theme-options-donation.php:244
+#: framework/admin/options/cmsms-theme-options-donation.php:314
+#: framework/admin/options/cmsms-theme-options-general.php:67
+#: framework/admin/options/cmsms-theme-options-general.php:283
+#: framework/admin/options/cmsms-theme-options-general.php:387
+#: framework/admin/options/cmsms-theme-options-other.php:109
+#: framework/admin/options/cmsms-theme-options-page.php:116
+#: framework/admin/options/cmsms-theme-options-post.php:334
+#: framework/admin/options/cmsms-theme-options-post.php:342
+#: framework/admin/options/cmsms-theme-options-post.php:350
+#: framework/admin/options/cmsms-theme-options-post.php:438
+#: framework/admin/options/cmsms-theme-options-product.php:108
+#: framework/admin/options/cmsms-theme-options-profile.php:77
+#: framework/admin/options/cmsms-theme-options-profile.php:165
+#: framework/admin/options/cmsms-theme-options-profile.php:190
+#: framework/admin/options/cmsms-theme-options-project.php:183
+#: framework/admin/options/cmsms-theme-options-project.php:357
+#: framework/admin/options/cmsms-theme-options-project.php:365
+#: framework/admin/options/cmsms-theme-options-project.php:412
+msgid "Show"
+msgstr ""
+
+#: framework/admin/options/cmsms-theme-options-campaign.php:116
+#: framework/admin/options/cmsms-theme-options-post.php:341
+#: framework/admin/options/cmsms-theme-options-profile.php:164
+#: framework/admin/options/cmsms-theme-options-project.php:356
+#: framework/admin/settings/cmsms-theme-settings-single.php:178
+#: framework/admin/settings/cmsms-theme-settings-single.php:311
+#: framework/admin/settings/cmsms-theme-settings-single.php:427
+#: framework/admin/settings/cmsms-theme-settings-single.php:503
+msgid "Sharing Box"
+msgstr ""
+
+#: framework/admin/options/cmsms-theme-options-campaign.php:124
+#: framework/admin/options/cmsms-theme-options-post.php:349
+#: framework/admin/options/cmsms-theme-options-project.php:364
+#: framework/admin/settings/cmsms-theme-settings-single.php:187
+#: framework/admin/settings/cmsms-theme-settings-single.php:329
+#: framework/admin/settings/cmsms-theme-settings-single.php:521
+msgid "About Author Box"
+msgstr ""
+
+#: framework/admin/options/cmsms-theme-options-campaign.php:132
+#: framework/admin/settings/cmsms-theme-settings-single.php:530
+msgid "More Campaigns Box"
+msgstr ""
+
+#: framework/admin/options/cmsms-theme-options-campaign.php:140
+#: framework/admin/options/cmsms-theme-options-post.php:365
+#: framework/admin/options/cmsms-theme-options-project.php:380
+#: framework/admin/settings/cmsms-theme-settings-single.php:205
+#: framework/admin/settings/cmsms-theme-settings-single.php:347
+#: framework/admin/settings/cmsms-theme-settings-single.php:539
+msgid "Show Related Tab"
+msgstr ""
+
+#: framework/admin/options/cmsms-theme-options-campaign.php:144
+#: framework/admin/options/cmsms-theme-options-post.php:369
+#: framework/admin/options/cmsms-theme-options-project.php:384
+#: framework/admin/settings/cmsms-theme-settings-single.php:206
+#: framework/admin/settings/cmsms-theme-settings-single.php:348
+#: framework/admin/settings/cmsms-theme-settings-single.php:540
+msgid "Show Popular Tab"
+msgstr ""
+
+#: framework/admin/options/cmsms-theme-options-campaign.php:148
+#: framework/admin/options/cmsms-theme-options-post.php:373
+#: framework/admin/options/cmsms-theme-options-project.php:388
+#: framework/admin/settings/cmsms-theme-settings-single.php:207
+#: framework/admin/settings/cmsms-theme-settings-single.php:349
+#: framework/admin/settings/cmsms-theme-settings-single.php:541
+msgid "Show Recent Tab"
+msgstr ""
+
+#: framework/admin/options/cmsms-theme-options-campaign.php:163
+#: framework/admin/options/cmsms-theme-options-donation.php:235
+#: framework/admin/options/cmsms-theme-options-other.php:67
+#: framework/admin/options/cmsms-theme-options-page.php:66
+#: framework/admin/options/cmsms-theme-options-post.php:396
+#: framework/admin/options/cmsms-theme-options-product.php:66
+#: framework/admin/options/cmsms-theme-options-profile.php:181
+#: framework/admin/options/cmsms-theme-options-project.php:403
+msgid "Page Color Scheme"
+msgstr ""
+
+#: framework/admin/options/cmsms-theme-options-campaign.php:171
+#: framework/admin/options/cmsms-theme-options-donation.php:243
+#: framework/admin/options/cmsms-theme-options-other.php:108
+#: framework/admin/options/cmsms-theme-options-page.php:115
+#: framework/admin/options/cmsms-theme-options-post.php:437
+#: framework/admin/options/cmsms-theme-options-product.php:107
+#: framework/admin/options/cmsms-theme-options-profile.php:189
+#: framework/admin/options/cmsms-theme-options-project.php:411
+#: framework/function/theme-functions.php:612
+msgid "Bottom Sidebar"
+msgstr ""
+
+#: framework/admin/options/cmsms-theme-options-campaign.php:179
+#: framework/admin/options/cmsms-theme-options-donation.php:251
+#: framework/admin/options/cmsms-theme-options-other.php:116
+#: framework/admin/options/cmsms-theme-options-page.php:123
+#: framework/admin/options/cmsms-theme-options-post.php:445
+#: framework/admin/options/cmsms-theme-options-product.php:115
+#: framework/admin/options/cmsms-theme-options-profile.php:197
+#: framework/admin/options/cmsms-theme-options-project.php:419
+msgid "Choose Bottom Sidebar"
+msgstr ""
+
+#: framework/admin/options/cmsms-theme-options-campaign.php:187
+#: framework/admin/options/cmsms-theme-options-donation.php:259
+#: framework/admin/options/cmsms-theme-options-other.php:124
+#: framework/admin/options/cmsms-theme-options-page.php:131
+#: framework/admin/options/cmsms-theme-options-post.php:453
+#: framework/admin/options/cmsms-theme-options-product.php:123
+#: framework/admin/options/cmsms-theme-options-profile.php:205
+#: framework/admin/options/cmsms-theme-options-project.php:427
+msgid "Choose Bottom Sidebar Layout"
+msgstr ""
+
+#: framework/admin/options/cmsms-theme-options-donation.php:31
+msgid "Donation"
+msgstr ""
+
+#: framework/admin/options/cmsms-theme-options-donation.php:37
+msgid "Donator"
+msgstr ""
+
+#: framework/admin/options/cmsms-theme-options-donation.php:75
+msgid "Amount"
+msgstr ""
+
+#: framework/admin/options/cmsms-theme-options-donation.php:86
+msgid "Recurrence"
+msgstr ""
+
+#: framework/admin/options/cmsms-theme-options-donation.php:87
+msgid "Choose whether and how often you want to repeat this donation"
+msgstr ""
+
+#: framework/admin/options/cmsms-theme-options-donation.php:94
+msgid "Not recurring"
+msgstr ""
+
+#: framework/admin/options/cmsms-theme-options-donation.php:98
+msgid "Weekly"
+msgstr ""
+
+#: framework/admin/options/cmsms-theme-options-donation.php:102
+msgid "Monthly"
+msgstr ""
+
+#: framework/admin/options/cmsms-theme-options-donation.php:106
+msgid "Yearly"
+msgstr ""
+
+#: framework/admin/options/cmsms-theme-options-donation.php:121
+msgid "Hide Donator Information?"
+msgstr ""
+
+#: framework/admin/options/cmsms-theme-options-donation.php:122
+msgid "Yes"
+msgstr ""
+
+#: framework/admin/options/cmsms-theme-options-donation.php:138
+msgid "First Name"
+msgstr ""
+
+#: framework/admin/options/cmsms-theme-options-donation.php:146
+msgid "Last Name"
+msgstr ""
+
+#: framework/admin/options/cmsms-theme-options-donation.php:162
+msgid "Company"
+msgstr ""
+
+#: framework/admin/options/cmsms-theme-options-donation.php:170
+#: framework/class/widgets.php:139
+msgid "Address"
+msgstr ""
+
+#: framework/admin/options/cmsms-theme-options-donation.php:178
+#: framework/class/widgets.php:144
+msgid "City"
+msgstr ""
+
+#: framework/admin/options/cmsms-theme-options-donation.php:186
+msgid "State / Province"
+msgstr ""
+
+#: framework/admin/options/cmsms-theme-options-donation.php:194
+msgid "Postal / Zip Code"
+msgstr ""
+
+#: framework/admin/options/cmsms-theme-options-donation.php:202
+msgid "Country"
+msgstr ""
+
+#: framework/admin/options/cmsms-theme-options-donation.php:210
+msgid "Phone Number"
+msgstr ""
+
+#: framework/admin/options/cmsms-theme-options-donation.php:313
+msgid "About Donator Box"
+msgstr ""
+
+#: framework/admin/options/cmsms-theme-options-donation.php:347
+msgid "No special campaign"
+msgstr ""
+
+#: framework/admin/options/cmsms-theme-options-general.php:51
+msgid "Use Default"
+msgstr ""
+
+#: framework/admin/options/cmsms-theme-options-general.php:58
+#: framework/admin/settings/cmsms-theme-settings-color.php:99
+#: framework/admin/settings/cmsms-theme-settings-color.php:236
+#: framework/admin/settings/cmsms-theme-settings-general.php:260
+#: framework/admin/settings/cmsms-theme-settings-style.php:198
+msgid "Background Color"
+msgstr ""
+
+#: framework/admin/options/cmsms-theme-options-general.php:66
+#: framework/admin/settings/cmsms-theme-settings-style.php:207
+msgid "Background Image Visibility"
+msgstr ""
+
+#: framework/admin/options/cmsms-theme-options-general.php:74
+#: framework/admin/settings/cmsms-theme-settings-general.php:269
+#: framework/admin/settings/cmsms-theme-settings-style.php:216
+msgid "Background Image"
+msgstr ""
+
+#: framework/admin/options/cmsms-theme-options-general.php:85
+#: framework/admin/settings/cmsms-theme-settings-style.php:227
+msgid "Background Repeat"
+msgstr ""
+
+#: framework/admin/options/cmsms-theme-options-general.php:93
+#: framework/admin/options/cmsms-theme-options-general.php:309
+#: framework/admin/settings/cmsms-theme-settings-style.php:232
+#: framework/admin/settings/cmsms-theme-settings-style.php:500
+msgid "No Repeat"
+msgstr ""
+
+#: framework/admin/options/cmsms-theme-options-general.php:97
+#: framework/admin/options/cmsms-theme-options-general.php:313
+#: framework/admin/settings/cmsms-theme-settings-style.php:233
+#: framework/admin/settings/cmsms-theme-settings-style.php:501
+msgid "Repeat Horizontally"
+msgstr ""
+
+#: framework/admin/options/cmsms-theme-options-general.php:101
+#: framework/admin/options/cmsms-theme-options-general.php:317
+#: framework/admin/settings/cmsms-theme-settings-style.php:234
+#: framework/admin/settings/cmsms-theme-settings-style.php:502
+msgid "Repeat Vertically"
+msgstr ""
+
+#: framework/admin/options/cmsms-theme-options-general.php:105
+#: framework/admin/options/cmsms-theme-options-general.php:321
+#: framework/admin/settings/cmsms-theme-settings-style.php:235
+#: framework/admin/settings/cmsms-theme-settings-style.php:503
+msgid "Repeat"
+msgstr ""
+
+#: framework/admin/options/cmsms-theme-options-general.php:111
+#: framework/admin/settings/cmsms-theme-settings-style.php:242
+msgid "Background Position"
+msgstr ""
+
+#: framework/admin/options/cmsms-theme-options-general.php:119
+#: framework/admin/settings/cmsms-theme-settings-style.php:247
+msgid "Top Left"
+msgstr ""
+
+#: framework/admin/options/cmsms-theme-options-general.php:123
+#: framework/admin/settings/cmsms-theme-settings-style.php:248
+msgid "Top Center"
+msgstr ""
+
+#: framework/admin/options/cmsms-theme-options-general.php:127
+#: framework/admin/settings/cmsms-theme-settings-style.php:249
+msgid "Top Right"
+msgstr ""
+
+#: framework/admin/options/cmsms-theme-options-general.php:131
+#: framework/admin/settings/cmsms-theme-settings-style.php:250
+msgid "Center Left"
+msgstr ""
+
+#: framework/admin/options/cmsms-theme-options-general.php:135
+#: framework/admin/settings/cmsms-theme-settings-style.php:251
+msgid "Center Center"
+msgstr ""
+
+#: framework/admin/options/cmsms-theme-options-general.php:139
+#: framework/admin/settings/cmsms-theme-settings-style.php:252
+msgid "Center Right"
+msgstr ""
+
+#: framework/admin/options/cmsms-theme-options-general.php:143
+#: framework/admin/settings/cmsms-theme-settings-style.php:253
+msgid "Bottom Left"
+msgstr ""
+
+#: framework/admin/options/cmsms-theme-options-general.php:147
+#: framework/admin/settings/cmsms-theme-settings-style.php:254
+msgid "Bottom Center"
+msgstr ""
+
+#: framework/admin/options/cmsms-theme-options-general.php:151
+#: framework/admin/settings/cmsms-theme-settings-style.php:255
+msgid "Bottom Right"
+msgstr ""
+
+#: framework/admin/options/cmsms-theme-options-general.php:157
+#: framework/admin/settings/cmsms-theme-settings-style.php:262
+msgid "Background Attachment"
+msgstr ""
+
+#: framework/admin/options/cmsms-theme-options-general.php:165
+#: framework/admin/options/cmsms-theme-options-general.php:335
+#: framework/admin/settings/cmsms-theme-settings-style.php:267
+#: framework/admin/settings/cmsms-theme-settings-style.php:515
+msgid "Scroll"
+msgstr ""
+
+#: framework/admin/options/cmsms-theme-options-general.php:169
+#: framework/admin/options/cmsms-theme-options-general.php:339
+#: framework/admin/settings/cmsms-theme-settings-style.php:268
+#: framework/admin/settings/cmsms-theme-settings-style.php:516
+msgid "Fixed"
+msgstr ""
+
+#: framework/admin/options/cmsms-theme-options-general.php:175
+#: framework/admin/settings/cmsms-theme-settings-style.php:275
+msgid "Background Size"
+msgstr ""
+
+#: framework/admin/options/cmsms-theme-options-general.php:183
+#: framework/admin/options/cmsms-theme-options-general.php:353
+#: framework/admin/settings/cmsms-theme-settings-style.php:280
+#: framework/admin/settings/cmsms-theme-settings-style.php:528
+msgid "Auto"
+msgstr ""
+
+#: framework/admin/options/cmsms-theme-options-general.php:187
+#: framework/admin/options/cmsms-theme-options-general.php:357
+#: framework/admin/settings/cmsms-theme-settings-style.php:281
+#: framework/admin/settings/cmsms-theme-settings-style.php:529
+msgid "Cover"
+msgstr ""
+
+#: framework/admin/options/cmsms-theme-options-general.php:191
+#: framework/admin/options/cmsms-theme-options-general.php:361
+#: framework/admin/settings/cmsms-theme-settings-style.php:282
+#: framework/admin/settings/cmsms-theme-settings-style.php:530
+msgid "Contain"
+msgstr ""
+
+#: framework/admin/options/cmsms-theme-options-general.php:214
+#: framework/admin/settings/cmsms-theme-settings-style.php:637
+#: functions.php:298
+msgid "Default"
+msgstr ""
+
+#: framework/admin/options/cmsms-theme-options-general.php:218
+msgid "Custom"
+msgstr ""
+
+#: framework/admin/options/cmsms-theme-options-general.php:222
+msgid "Disabled"
+msgstr ""
+
+#: framework/admin/options/cmsms-theme-options-general.php:228
+msgid "Heading Title"
+msgstr ""
+
+#: framework/admin/options/cmsms-theme-options-general.php:236
+msgid "Heading Subtitle"
+msgstr ""
+
+#: framework/admin/options/cmsms-theme-options-general.php:244
+msgid "Heading Icon"
+msgstr ""
+
+#: framework/admin/options/cmsms-theme-options-general.php:245
+msgid "Choose your custom icon for this heading"
+msgstr ""
+
+#: framework/admin/options/cmsms-theme-options-general.php:252
+msgid "Heading Alignment"
+msgstr ""
+
+#: framework/admin/options/cmsms-theme-options-general.php:260
+#: framework/admin/options/cmsms-theme-options-general.php:402
+#: framework/admin/settings/cmsms-theme-settings-style.php:456
+#: framework/admin/settings/cmsms-theme-settings-style.php:570
+msgid "Left"
+msgstr ""
+
+#: framework/admin/options/cmsms-theme-options-general.php:264
+#: framework/admin/options/cmsms-theme-options-general.php:406
+#: framework/admin/settings/cmsms-theme-settings-style.php:457
+#: framework/admin/settings/cmsms-theme-settings-style.php:571
+msgid "Right"
+msgstr ""
+
+#: framework/admin/options/cmsms-theme-options-general.php:268
+#: framework/admin/options/cmsms-theme-options-general.php:410
+#: framework/admin/settings/cmsms-theme-settings-general.php:424
+#: framework/admin/settings/cmsms-theme-settings-style.php:458
+#: framework/admin/settings/cmsms-theme-settings-style.php:572
+msgid "Center"
+msgstr ""
+
+#: framework/admin/options/cmsms-theme-options-general.php:274
+msgid "Heading Color Scheme"
+msgstr ""
+
+#: framework/admin/options/cmsms-theme-options-general.php:282
+msgid "Heading Background Image Visibility"
+msgstr ""
+
+#: framework/admin/options/cmsms-theme-options-general.php:290
+msgid "Heading Background Image"
+msgstr ""
+
+#: framework/admin/options/cmsms-theme-options-general.php:301
+msgid "Heading Background Repeat"
+msgstr ""
+
+#: framework/admin/options/cmsms-theme-options-general.php:327
+msgid "Heading Background Attachment"
+msgstr ""
+
+#: framework/admin/options/cmsms-theme-options-general.php:345
+msgid "Heading Background Size"
+msgstr ""
+
+#: framework/admin/options/cmsms-theme-options-general.php:367
+msgid "Heading Background Color Overlay"
+msgstr ""
+
+#: framework/admin/options/cmsms-theme-options-general.php:368
+msgid "color opacity (percentage)"
+msgstr ""
+
+#: framework/admin/options/cmsms-theme-options-general.php:375
+msgid "Heading Height"
+msgstr ""
+
+#: framework/admin/options/cmsms-theme-options-general.php:376
+#: framework/admin/settings/cmsms-theme-settings-style.php:323
+#: framework/admin/settings/cmsms-theme-settings-style.php:372
+#: framework/admin/settings/cmsms-theme-settings-style.php:382
+#: framework/admin/settings/cmsms-theme-settings-style.php:547
+#: framework/admin/settings/cmsms-theme-settings-style.php:670
+msgid "pixels"
+msgstr ""
+
+#: framework/admin/options/cmsms-theme-options-general.php:386
+msgid "Breadcrumbs"
+msgstr ""
+
+#: framework/admin/options/cmsms-theme-options-general.php:394
+msgid "Breadcrumbs Alignment"
+msgstr ""
+
+#: framework/admin/options/cmsms-theme-options-other.php:75
+#: framework/admin/options/cmsms-theme-options-page.php:74
+#: framework/admin/options/cmsms-theme-options-post.php:404
+#: framework/admin/options/cmsms-theme-options-product.php:74
+msgid "Page Layout"
+msgstr ""
+
+#: framework/admin/options/cmsms-theme-options-other.php:84
+#: framework/admin/options/cmsms-theme-options-page.php:83
+#: framework/admin/options/cmsms-theme-options-post.php:413
+#: framework/admin/options/cmsms-theme-options-product.php:83
+#: framework/admin/settings/cmsms-theme-settings-single.php:97
+#: framework/admin/settings/cmsms-theme-settings-style.php:442
+msgid "Right Sidebar"
+msgstr ""
+
+#: framework/admin/options/cmsms-theme-options-other.php:89
+#: framework/admin/options/cmsms-theme-options-page.php:88
+#: framework/admin/options/cmsms-theme-options-post.php:418
+#: framework/admin/options/cmsms-theme-options-product.php:88
+#: framework/admin/settings/cmsms-theme-settings-single.php:98
+#: framework/admin/settings/cmsms-theme-settings-style.php:443
+msgid "Left Sidebar"
+msgstr ""
+
+#: framework/admin/options/cmsms-theme-options-other.php:94
+#: framework/admin/options/cmsms-theme-options-page.php:93
+#: framework/admin/options/cmsms-theme-options-post.php:423
+#: framework/admin/options/cmsms-theme-options-product.php:93
+#: framework/admin/settings/cmsms-theme-settings-single.php:99
+#: framework/admin/settings/cmsms-theme-settings-style.php:444
+msgid "Full Width"
+msgstr ""
+
+#: framework/admin/options/cmsms-theme-options-other.php:100
+#: framework/admin/options/cmsms-theme-options-page.php:107
+#: framework/admin/options/cmsms-theme-options-post.php:429
+#: framework/admin/options/cmsms-theme-options-product.php:99
+msgid "Choose Right\\Left Sidebar"
+msgstr ""
+
+#: framework/admin/options/cmsms-theme-options-page.php:99
+msgid "Slider Under Header"
+msgstr ""
+
+#: framework/admin/options/cmsms-theme-options-page.php:100
+msgid "Enable (you must add slider at the top of your page content)"
+msgstr ""
+
+#: framework/admin/options/cmsms-theme-options-post.php:59
+#: framework/admin/settings/cmsms-theme-settings-single.php:17
+msgid "Post"
+msgstr ""
+
+#: framework/admin/options/cmsms-theme-options-post.php:92
+msgid "Aside Text"
+msgstr ""
+
+#: framework/admin/options/cmsms-theme-options-post.php:110
+msgid "Status Text"
+msgstr ""
+
+#: framework/admin/options/cmsms-theme-options-post.php:128
+msgid "Chat Text"
+msgstr ""
+
+#: framework/admin/options/cmsms-theme-options-post.php:146
+msgid "Quote Text"
+msgstr ""
+
+#: framework/admin/options/cmsms-theme-options-post.php:154
+msgid "Quote Author"
+msgstr ""
+
+#: framework/admin/options/cmsms-theme-options-post.php:172
+msgid "Link Text"
+msgstr ""
+
+#: framework/admin/options/cmsms-theme-options-post.php:180
+msgid "Link Address"
+msgstr ""
+
+#: framework/admin/options/cmsms-theme-options-post.php:198
+msgid "Don't Show Featured Image in Open Post"
+msgstr ""
+
+#: framework/admin/options/cmsms-theme-options-post.php:199
+msgid "Don't Show"
+msgstr ""
+
+#: framework/admin/options/cmsms-theme-options-post.php:216
+msgid "Post Image"
+msgstr ""
+
+#: framework/admin/options/cmsms-theme-options-post.php:237
+msgid "Post Gallery"
+msgstr ""
+
+#: framework/admin/options/cmsms-theme-options-post.php:257
+#: framework/admin/options/cmsms-theme-options-project.php:133
+msgid "Video Type"
+msgstr ""
+
+#: framework/admin/options/cmsms-theme-options-post.php:265
+#: framework/admin/options/cmsms-theme-options-project.php:141
+msgid "Embedded (YouTube, Vimeo)"
+msgstr ""
+
+#: framework/admin/options/cmsms-theme-options-post.php:269
+#: framework/admin/options/cmsms-theme-options-project.php:145
+msgid "Self-Hosted"
+msgstr ""
+
+#: framework/admin/options/cmsms-theme-options-post.php:275
+#: framework/admin/options/cmsms-theme-options-project.php:151
+msgid "Embedded Video Link"
+msgstr ""
+
+#: framework/admin/options/cmsms-theme-options-post.php:283
+#: framework/admin/options/cmsms-theme-options-project.php:159
+msgid "Self-Hosted Video Links"
+msgstr ""
+
+#: framework/admin/options/cmsms-theme-options-post.php:301
+msgid "Audio Links"
+msgstr ""
+
+#: framework/admin/options/cmsms-theme-options-post.php:333
+#: framework/admin/settings/cmsms-theme-settings-single.php:106
+msgid "Post Title"
+msgstr ""
+
+#: framework/admin/options/cmsms-theme-options-post.php:357
+#: framework/admin/options/cmsms-theme-options-project.php:372
+#: framework/admin/settings/cmsms-theme-settings-single.php:196
+msgid "More Posts Box"
+msgstr ""
+
+#: framework/admin/options/cmsms-theme-options-post.php:379
+msgid "'Read More' Buttons Text"
+msgstr ""
+
+#: framework/admin/options/cmsms-theme-options-post.php:380
+msgid ""
+"Enter the 'Read More' button text that should be used in you blog shortcode"
+msgstr ""
+
+#: framework/admin/options/cmsms-theme-options-post.php:405
+msgid ""
+"Choosing layout with a sidebar please make sure to add widgets in the "
+"Appearance - Widgets tab. The empty sidebar won't be displayed."
+msgstr ""
+
+#: framework/admin/options/cmsms-theme-options-profile.php:24
+msgid "Profile details"
+msgstr ""
+
+#: framework/admin/options/cmsms-theme-options-profile.php:38
+#: framework/admin/settings/cmsms-theme-settings-single.php:24
+msgid "Profile"
+msgstr ""
+
+#: framework/admin/options/cmsms-theme-options-profile.php:76
+#: framework/admin/settings/cmsms-theme-settings-single.php:381
+msgid "Profile Title"
+msgstr ""
+
+#: framework/admin/options/cmsms-theme-options-profile.php:84
+msgid "Subtitle"
+msgstr ""
+
+#: framework/admin/options/cmsms-theme-options-profile.php:92
+#: framework/admin/settings/cmsms-theme-settings-single.php:390
+msgid "Profile Details Title"
+msgstr ""
+
+#: framework/admin/options/cmsms-theme-options-profile.php:100
+#: framework/admin/settings/cmsms-theme-settings-style.php:27
+#: framework/admin/settings/cmsms-theme-settings-style.php:70
+#: framework/admin/settings/cmsms-theme-settings-style.php:652
+#: framework/admin/settings/cmsms-theme-settings-style.php:750
+msgid "Social Icons"
+msgstr ""
+
+#: framework/admin/options/cmsms-theme-options-profile.php:101
+msgid "Add social icons for this profile"
+msgstr ""
+
+#: framework/admin/options/cmsms-theme-options-profile.php:108
+msgid "Profile Info"
+msgstr ""
+
+#: framework/admin/options/cmsms-theme-options-profile.php:116
+msgid "Profile Features 1 Title"
+msgstr ""
+
+#: framework/admin/options/cmsms-theme-options-profile.php:124
+msgid "Profile Features 1"
+msgstr ""
+
+#: framework/admin/options/cmsms-theme-options-profile.php:132
+msgid "Profile Features 2 Title"
+msgstr ""
+
+#: framework/admin/options/cmsms-theme-options-profile.php:140
+msgid "Profile Features 2"
+msgstr ""
+
+#: framework/admin/options/cmsms-theme-options-profile.php:148
+msgid "Profile Features 3 Title"
+msgstr ""
+
+#: framework/admin/options/cmsms-theme-options-profile.php:156
+msgid "Profile Features 3"
+msgstr ""
+
+#: framework/admin/options/cmsms-theme-options-project.php:24
+msgid "Project details"
+msgstr ""
+
+#: framework/admin/options/cmsms-theme-options-project.php:58
+#: framework/admin/settings/cmsms-theme-settings-single.php:20
+#: functions.php:250
+msgid "Project"
+msgstr ""
+
+#: framework/admin/options/cmsms-theme-options-project.php:91
+msgid "Project Images"
+msgstr ""
+
+#: framework/admin/options/cmsms-theme-options-project.php:101
+msgid "Number of Columns"
+msgstr ""
+
+#: framework/admin/options/cmsms-theme-options-project.php:109
+msgid "Three"
+msgstr ""
+
+#: framework/admin/options/cmsms-theme-options-project.php:113
+msgid "Two"
+msgstr ""
+
+#: framework/admin/options/cmsms-theme-options-project.php:117
+msgid "One"
+msgstr ""
+
+#: framework/admin/options/cmsms-theme-options-project.php:182
+#: framework/admin/settings/cmsms-theme-settings-single.php:229
+msgid "Project Title"
+msgstr ""
+
+#: framework/admin/options/cmsms-theme-options-project.php:190
+msgid "Project Size"
+msgstr ""
+
+#: framework/admin/options/cmsms-theme-options-project.php:191
+msgid "Recomended Featured Image dimensions"
+msgstr ""
+
+#: framework/admin/options/cmsms-theme-options-project.php:260
+#: framework/admin/settings/cmsms-theme-settings-single.php:238
+msgid "Project Details Title"
+msgstr ""
+
+#: framework/admin/options/cmsms-theme-options-project.php:268
+msgid "Project Info"
+msgstr ""
+
+#: framework/admin/options/cmsms-theme-options-project.php:276
+msgid "Project Link Text"
+msgstr ""
+
+#: framework/admin/options/cmsms-theme-options-project.php:281
+msgid "View Project"
+msgstr ""
+
+#: framework/admin/options/cmsms-theme-options-project.php:284
+msgid "Project Link URL"
+msgstr ""
+
+#: framework/admin/options/cmsms-theme-options-project.php:293
+msgid "Redirect to project link URL instead of opening project page"
+msgstr ""
+
+#: framework/admin/options/cmsms-theme-options-project.php:300
+msgid "Project Link Target"
+msgstr ""
+
+#: framework/admin/options/cmsms-theme-options-project.php:301
+msgid "Open link in a new tab"
+msgstr ""
+
+#: framework/admin/options/cmsms-theme-options-project.php:308
+msgid "Project Features 1 Title"
+msgstr ""
+
+#: framework/admin/options/cmsms-theme-options-project.php:316
+msgid "Project Features 1"
+msgstr ""
+
+#: framework/admin/options/cmsms-theme-options-project.php:324
+msgid "Project Features 2 Title"
+msgstr ""
+
+#: framework/admin/options/cmsms-theme-options-project.php:332
+msgid "Project Features 2"
+msgstr ""
+
+#: framework/admin/options/cmsms-theme-options-project.php:340
+msgid "Project Features 3 Title"
+msgstr ""
+
+#: framework/admin/options/cmsms-theme-options-project.php:348
+msgid "Project Features 3"
+msgstr ""
+
+#: framework/admin/options/cmsms-theme-options.php:166
+#: framework/admin/options/cmsms-theme-options.php:879
+msgid "Create Gallery"
+msgstr ""
+
+#: framework/admin/options/cmsms-theme-options.php:167
+msgid "Please select the format."
+msgstr ""
+
+#: framework/admin/options/cmsms-theme-options.php:168
+msgid "Link with this format already exists."
+msgstr ""
+
+#: framework/admin/options/cmsms-theme-options.php:169
+msgid "Do you really want to remove this item?"
+msgstr ""
+
+#: framework/admin/options/cmsms-theme-options.php:172
+#: framework/admin/settings/cmsms-theme-settings.php:325
+msgid "Do you really want to remove this social icon?"
+msgstr ""
+
+#: framework/admin/options/cmsms-theme-options.php:406
+msgid "Default Sidebar"
+msgstr ""
+
+#: framework/admin/options/cmsms-theme-options.php:441
+msgid "Select Slider"
+msgstr ""
+
+#: framework/admin/options/cmsms-theme-options.php:458
+msgid "Select Blog Category"
+msgstr ""
+
+#: framework/admin/options/cmsms-theme-options.php:476
+msgid "Select Project Category"
+msgstr ""
+
+#: framework/admin/options/cmsms-theme-options.php:495
+msgid "Select Profile Category"
+msgstr ""
+
+#: framework/admin/options/cmsms-theme-options.php:528
+#: framework/admin/settings/cmsms-theme-settings.php:730
+msgid "Choose Image"
+msgstr ""
+
+#: framework/admin/options/cmsms-theme-options.php:528
+#: framework/admin/settings/cmsms-theme-settings.php:730
+msgid "Insert Image"
+msgstr ""
+
+#: framework/admin/options/cmsms-theme-options.php:586
+#: framework/admin/options/cmsms-theme-options.php:600
+#: framework/admin/settings/cmsms-theme-settings.php:951
+msgid "Choose icon"
+msgstr ""
+
+#: framework/admin/options/cmsms-theme-options.php:587
+msgid "Remove icon"
+msgstr ""
+
+#: framework/admin/options/cmsms-theme-options.php:601
+#: framework/admin/settings/cmsms-theme-settings.php:952
+msgid "Cancel changes"
+msgstr ""
+
+#: framework/admin/options/cmsms-theme-options.php:608
+msgid "Icon link"
+msgstr ""
+
+#: framework/admin/options/cmsms-theme-options.php:612
+msgid "Icon title"
+msgstr ""
+
+#: framework/admin/options/cmsms-theme-options.php:616
+#: framework/admin/settings/cmsms-theme-settings.php:966
+msgid "Open link in a new tab/window?"
+msgstr ""
+
+#: framework/admin/options/cmsms-theme-options.php:620
+#: framework/admin/settings/cmsms-theme-settings.php:970
+msgid "Add Icon"
+msgstr ""
+
+#: framework/admin/options/cmsms-theme-options.php:621
+#: framework/admin/settings/cmsms-theme-settings.php:971
+msgid "Save Icon"
+msgstr ""
+
+#: framework/admin/options/cmsms-theme-options.php:706
+#: framework/admin/options/cmsms-theme-options.php:775
+#: framework/class/widgets.php:129 framework/class/widgets.php:327
+#: framework/class/widgets.php:522 framework/class/widgets.php:961
+#: framework/class/widgets.php:1066
+msgid "Title"
+msgstr ""
+
+#: framework/admin/options/cmsms-theme-options.php:707
+msgid "Link"
+msgstr ""
+
+#: framework/admin/options/cmsms-theme-options.php:744
+msgid "Blank Field"
+msgstr ""
+
+#: framework/admin/options/cmsms-theme-options.php:745
+msgid "Select Link"
+msgstr ""
+
+#: framework/admin/options/cmsms-theme-options.php:747
+msgid "Posts"
+msgstr ""
+
+#: framework/admin/options/cmsms-theme-options.php:754
+#: framework/post-type/blog/post/fullwidth/aside.php:72
+#: framework/post-type/blog/post/fullwidth/audio.php:81
+#: framework/post-type/blog/post/fullwidth/gallery.php:113
+#: framework/post-type/blog/post/fullwidth/image.php:73
+#: framework/post-type/blog/post/fullwidth/link.php:79
+#: framework/post-type/blog/post/fullwidth/standard.php:69
+#: framework/post-type/blog/post/fullwidth/status.php:72
+#: framework/post-type/blog/post/fullwidth/video.php:112
+#: framework/post-type/blog/post/sidebar/aside.php:72
+#: framework/post-type/blog/post/sidebar/audio.php:81
+#: framework/post-type/blog/post/sidebar/gallery.php:113
+#: framework/post-type/blog/post/sidebar/image.php:73
+#: framework/post-type/blog/post/sidebar/link.php:79
+#: framework/post-type/blog/post/sidebar/standard.php:69
+#: framework/post-type/blog/post/sidebar/status.php:72
+#: framework/post-type/blog/post/sidebar/video.php:112
+#: framework/post-type/portfolio/post/gallery.php:171
+#: framework/post-type/portfolio/post/standard.php:149
+#: framework/post-type/portfolio/post/video.php:144
+#: framework/post-type/profile/post/standard.php:96 page.php:56 sitemap.php:60
+msgid "Pages"
+msgstr ""
+
+#: framework/admin/options/cmsms-theme-options.php:761
+msgid "Projects"
+msgstr ""
+
+#: framework/admin/options/cmsms-theme-options.php:776
+msgid "Values"
+msgstr ""
+
+#: framework/admin/options/cmsms-theme-options.php:821
+msgid "Select Format"
+msgstr ""
+
+#: framework/admin/options/cmsms-theme-options.php:879
+msgid "Edit Gallery"
+msgstr ""
+
+#: framework/admin/options/cmsms-theme-options.php:879
+msgid "Create/Edit Gallery"
+msgstr ""
+
+#: framework/admin/options/cmsms-theme-options.php:879
+msgid "Insert Gallery"
+msgstr ""
+
+#: framework/admin/options/cmsms-theme-options.php:981
+msgid "Theme Options"
+msgstr ""
+
+#: framework/admin/settings/cmsms-theme-settings-color.php:37
+msgid "Color Scheme Options"
+msgstr ""
+
+#: framework/admin/settings/cmsms-theme-settings-color.php:63
+msgid "Text Font Color"
+msgstr ""
+
+#: framework/admin/settings/cmsms-theme-settings-color.php:64
+msgid "Font color for header text"
+msgstr ""
+
+#: framework/admin/settings/cmsms-theme-settings-color.php:72
+#: framework/admin/settings/cmsms-theme-settings-color.php:218
+msgid "Primary Font Color"
+msgstr ""
+
+#: framework/admin/settings/cmsms-theme-settings-color.php:73
+msgid "Font color for header headings, links, etc"
+msgstr ""
+
+#: framework/admin/settings/cmsms-theme-settings-color.php:81
+#: framework/admin/settings/cmsms-theme-settings-color.php:227
+msgid "Rollover Font Color"
+msgstr ""
+
+#: framework/admin/settings/cmsms-theme-settings-color.php:82
+msgid "Font color for header links rollovers, etc"
+msgstr ""
+
+#: framework/admin/settings/cmsms-theme-settings-color.php:90
+msgid "Subtitle Font Color"
+msgstr ""
+
+#: framework/admin/settings/cmsms-theme-settings-color.php:91
+msgid "Font color for navigation subtitle, etc"
+msgstr ""
+
+#: framework/admin/settings/cmsms-theme-settings-color.php:100
+msgid "Header block background color"
+msgstr ""
+
+#: framework/admin/settings/cmsms-theme-settings-color.php:108
+msgid "Background Color on Scroll"
+msgstr ""
+
+#: framework/admin/settings/cmsms-theme-settings-color.php:109
+msgid "Header block background color on scroll"
+msgstr ""
+
+#: framework/admin/settings/cmsms-theme-settings-color.php:117
+msgid "Rollover Background Color"
+msgstr ""
+
+#: framework/admin/settings/cmsms-theme-settings-color.php:118
+msgid ""
+"Background color for main navigation top level links rollovers and some "
+"other elements"
+msgstr ""
+
+#: framework/admin/settings/cmsms-theme-settings-color.php:126
+#: framework/admin/settings/cmsms-theme-settings-color.php:245
+msgid "Border Color"
+msgstr ""
+
+#: framework/admin/settings/cmsms-theme-settings-color.php:127
+msgid "Color for borders in header block"
+msgstr ""
+
+#: framework/admin/settings/cmsms-theme-settings-color.php:135
+#: framework/admin/settings/cmsms-theme-settings-color.php:254
+msgid "Dropdown Links Color"
+msgstr ""
+
+#: framework/admin/settings/cmsms-theme-settings-color.php:136
+msgid "Links color for header main navigation dropdown"
+msgstr ""
+
+#: framework/admin/settings/cmsms-theme-settings-color.php:144
+#: framework/admin/settings/cmsms-theme-settings-color.php:263
+msgid "Dropdown Rollover Font Color"
+msgstr ""
+
+#: framework/admin/settings/cmsms-theme-settings-color.php:145
+msgid "Font color for header links rollovers in main navigation dropdown, etc"
+msgstr ""
+
+#: framework/admin/settings/cmsms-theme-settings-color.php:153
+msgid "Dropdown Subtitle Font Color"
+msgstr ""
+
+#: framework/admin/settings/cmsms-theme-settings-color.php:154
+msgid "Font color for navigation dropdown subtitle, etc"
+msgstr ""
+
+#: framework/admin/settings/cmsms-theme-settings-color.php:162
+#: framework/admin/settings/cmsms-theme-settings-color.php:272
+msgid "Dropdown Background Color"
+msgstr ""
+
+#: framework/admin/settings/cmsms-theme-settings-color.php:163
+msgid "Header block background color for main navigation dropdown"
+msgstr ""
+
+#: framework/admin/settings/cmsms-theme-settings-color.php:171
+msgid "Dropdown Rollover Background Color"
+msgstr ""
+
+#: framework/admin/settings/cmsms-theme-settings-color.php:172
+msgid ""
+"Background color for main navigation dropdown links rollovers and some other "
+"elements"
+msgstr ""
+
+#: framework/admin/settings/cmsms-theme-settings-color.php:180
+#: framework/admin/settings/cmsms-theme-settings-color.php:281
+msgid "Dropdown Border Color"
+msgstr ""
+
+#: framework/admin/settings/cmsms-theme-settings-color.php:181
+msgid "Color for borders for main navigation dropdown in header block "
+msgstr ""
+
+#: framework/admin/settings/cmsms-theme-settings-color.php:189
+#: framework/admin/settings/cmsms-theme-settings-color.php:290
+msgid "Dropdown Shadow"
+msgstr ""
+
+#: framework/admin/settings/cmsms-theme-settings-color.php:190
+#: framework/admin/settings/cmsms-theme-settings-color.php:291
+#: framework/admin/settings/cmsms-theme-settings-general.php:183
+#: framework/admin/settings/cmsms-theme-settings-general.php:205
+#: framework/admin/settings/cmsms-theme-settings-general.php:214
+#: framework/admin/settings/cmsms-theme-settings-general.php:223
+#: framework/admin/settings/cmsms-theme-settings-general.php:232
+#: framework/admin/settings/cmsms-theme-settings-general.php:241
+#: framework/admin/settings/cmsms-theme-settings-general.php:250
+#: framework/admin/settings/cmsms-theme-settings-general.php:281
+#: framework/admin/settings/cmsms-theme-settings-general.php:290
+#: framework/admin/settings/cmsms-theme-settings-single.php:107
+#: framework/admin/settings/cmsms-theme-settings-single.php:116
+#: framework/admin/settings/cmsms-theme-settings-single.php:125
+#: framework/admin/settings/cmsms-theme-settings-single.php:134
+#: framework/admin/settings/cmsms-theme-settings-single.php:143
+#: framework/admin/settings/cmsms-theme-settings-single.php:152
+#: framework/admin/settings/cmsms-theme-settings-single.php:161
+#: framework/admin/settings/cmsms-theme-settings-single.php:170
+#: framework/admin/settings/cmsms-theme-settings-single.php:179
+#: framework/admin/settings/cmsms-theme-settings-single.php:188
+#: framework/admin/settings/cmsms-theme-settings-single.php:230
+#: framework/admin/settings/cmsms-theme-settings-single.php:249
+#: framework/admin/settings/cmsms-theme-settings-single.php:258
+#: framework/admin/settings/cmsms-theme-settings-single.php:267
+#: framework/admin/settings/cmsms-theme-settings-single.php:276
+#: framework/admin/settings/cmsms-theme-settings-single.php:285
+#: framework/admin/settings/cmsms-theme-settings-single.php:294
+#: framework/admin/settings/cmsms-theme-settings-single.php:303
+#: framework/admin/settings/cmsms-theme-settings-single.php:312
+#: framework/admin/settings/cmsms-theme-settings-single.php:321
+#: framework/admin/settings/cmsms-theme-settings-single.php:330
+#: framework/admin/settings/cmsms-theme-settings-single.php:382
+#: framework/admin/settings/cmsms-theme-settings-single.php:401
+#: framework/admin/settings/cmsms-theme-settings-single.php:410
+#: framework/admin/settings/cmsms-theme-settings-single.php:419
+#: framework/admin/settings/cmsms-theme-settings-single.php:428
+#: framework/admin/settings/cmsms-theme-settings-single.php:450
+#: framework/admin/settings/cmsms-theme-settings-single.php:459
+#: framework/admin/settings/cmsms-theme-settings-single.php:468
+#: framework/admin/settings/cmsms-theme-settings-single.php:477
+#: framework/admin/settings/cmsms-theme-settings-single.php:486
+#: framework/admin/settings/cmsms-theme-settings-single.php:495
+#: framework/admin/settings/cmsms-theme-settings-single.php:504
+#: framework/admin/settings/cmsms-theme-settings-single.php:513
+#: framework/admin/settings/cmsms-theme-settings-single.php:522
+#: framework/admin/settings/cmsms-theme-settings-style.php:177
+#: framework/admin/settings/cmsms-theme-settings-style.php:208
+#: framework/admin/settings/cmsms-theme-settings-style.php:314
+#: framework/admin/settings/cmsms-theme-settings-style.php:392
+#: framework/admin/settings/cmsms-theme-settings-style.php:476
+#: framework/admin/settings/cmsms-theme-settings-style.php:557
+#: framework/admin/settings/cmsms-theme-settings-style.php:590
+#: framework/admin/settings/cmsms-theme-settings-style.php:680
+#: framework/admin/settings/cmsms-theme-settings-style.php:711
+#: framework/admin/settings/cmsms-theme-settings-style.php:720
+msgid "show"
+msgstr ""
+
+#: framework/admin/settings/cmsms-theme-settings-color.php:198
+#: framework/admin/settings/cmsms-theme-settings-color.php:299
+msgid "Dropdown Shadow Opacity"
+msgstr ""
+
+#: framework/admin/settings/cmsms-theme-settings-color.php:209
+msgid "Content Font Color"
+msgstr ""
+
+#: framework/admin/settings/cmsms-theme-settings-color.php:210
+msgid "Font color for header top main content, headings, links, etc"
+msgstr ""
+
+#: framework/admin/settings/cmsms-theme-settings-color.php:219
+msgid "Font color for header top headings, links, etc"
+msgstr ""
+
+#: framework/admin/settings/cmsms-theme-settings-color.php:228
+msgid "Font color for header top links rollovers, etc"
+msgstr ""
+
+#: framework/admin/settings/cmsms-theme-settings-color.php:237
+msgid "Header top block background color"
+msgstr ""
+
+#: framework/admin/settings/cmsms-theme-settings-color.php:246
+msgid "Color for borders in header top block"
+msgstr ""
+
+#: framework/admin/settings/cmsms-theme-settings-color.php:255
+msgid "Links color for header top main navigation dropdown"
+msgstr ""
+
+#: framework/admin/settings/cmsms-theme-settings-color.php:264
+msgid ""
+"Font color for header top links rollovers in main navigation dropdown, etc"
+msgstr ""
+
+#: framework/admin/settings/cmsms-theme-settings-color.php:273
+msgid "Header top block background color for main navigation dropdown"
+msgstr ""
+
+#: framework/admin/settings/cmsms-theme-settings-color.php:282
+msgid "Color for borders for main navigation dropdown in header top block "
+msgstr ""
+
+#: framework/admin/settings/cmsms-theme-settings-color.php:310
+msgid "Main Content Font Color"
+msgstr ""
+
+#: framework/admin/settings/cmsms-theme-settings-color.php:311
+msgid "Font color for main content"
+msgstr ""
+
+#: framework/admin/settings/cmsms-theme-settings-color.php:319
+msgid "Primary Color"
+msgstr ""
+
+#: framework/admin/settings/cmsms-theme-settings-color.php:320
+msgid ""
+"Color for links and some other elements (e.g. buttons, icon boxes, ets.)"
+msgstr ""
+
+#: framework/admin/settings/cmsms-theme-settings-color.php:328
+msgid "Secondary Color"
+msgstr ""
+
+#: framework/admin/settings/cmsms-theme-settings-color.php:329
+msgid "Color for some custom elements"
+msgstr ""
+
+#: framework/admin/settings/cmsms-theme-settings-color.php:337
+msgid "Highlight Color"
+msgstr ""
+
+#: framework/admin/settings/cmsms-theme-settings-color.php:338
+msgid "Color for links rollovers, etc"
+msgstr ""
+
+#: framework/admin/settings/cmsms-theme-settings-color.php:346
+msgid "Headings Color"
+msgstr ""
+
+#: framework/admin/settings/cmsms-theme-settings-color.php:347
+msgid "Color for headings and some other elements"
+msgstr ""
+
+#: framework/admin/settings/cmsms-theme-settings-color.php:355
+msgid "Main Background Color"
+msgstr ""
+
+#: framework/admin/settings/cmsms-theme-settings-color.php:356
+msgid "Main background color for some elements (e.g. tabs, toggles, ets.)"
+msgstr ""
+
+#: framework/admin/settings/cmsms-theme-settings-color.php:364
+msgid "Alternate Background Color"
+msgstr ""
+
+#: framework/admin/settings/cmsms-theme-settings-color.php:365
+msgid ""
+"Alternate background color for some elements (e.g. quotes, form fields, ets.)"
+msgstr ""
+
+#: framework/admin/settings/cmsms-theme-settings-color.php:373
+msgid "Background Color for Block Elements"
+msgstr ""
+
+#: framework/admin/settings/cmsms-theme-settings-color.php:382
+msgid "Borders Color"
+msgstr ""
+
+#: framework/admin/settings/cmsms-theme-settings-color.php:383
+msgid "Color for borders (e.g. dividers, form fields, ets.)"
+msgstr ""
+
+#: framework/admin/settings/cmsms-theme-settings-demo.php:17
+msgid "Import"
+msgstr ""
+
+#: framework/admin/settings/cmsms-theme-settings-demo.php:18
+msgid "Export"
+msgstr ""
+
+#: framework/admin/settings/cmsms-theme-settings-demo.php:33
+msgid "Theme Settings Import"
+msgstr ""
+
+#: framework/admin/settings/cmsms-theme-settings-demo.php:40
+msgid "Theme Settings Export"
+msgstr ""
+
+#: framework/admin/settings/cmsms-theme-settings-demo.php:67
+#: framework/admin/settings/cmsms-theme-settings-demo.php:80
+#: framework/admin/settings/cmsms-theme-settings.php:355
+#: framework/admin/settings/cmsms-theme-settings.php:356
+#: framework/admin/settings/cmsms-theme-settings.php:1462
+msgid "Theme Settings"
+msgstr ""
+
+#: framework/admin/settings/cmsms-theme-settings-demo.php:68
+msgid "Enter your theme settings data here and click 'Import' button"
+msgstr ""
+
+#: framework/admin/settings/cmsms-theme-settings-demo.php:81
+msgid "Click here to export your theme settings data to the file"
+msgstr ""
+
+#: framework/admin/settings/cmsms-theme-settings-demo.php:83
+msgid "Export Theme Settings"
+msgstr ""
+
+#: framework/admin/settings/cmsms-theme-settings-font.php:16
+#: framework/admin/settings/cmsms-theme-settings-style.php:25
+msgid "Content"
+msgstr ""
+
+#: framework/admin/settings/cmsms-theme-settings-font.php:17
+msgid "Links"
+msgstr ""
+
+#: framework/admin/settings/cmsms-theme-settings-font.php:18
+msgid "Navigation"
+msgstr ""
+
+#: framework/admin/settings/cmsms-theme-settings-font.php:20
+#: tribe-events/pro/modules/meta/additional-fields.php:23
+msgid "Other"
+msgstr ""
+
+#: framework/admin/settings/cmsms-theme-settings-font.php:21
+#: framework/admin/settings/cmsms-theme-settings-font.php:488
+msgid "Google Fonts"
+msgstr ""
+
+#: framework/admin/settings/cmsms-theme-settings-font.php:34
+msgid "Content Font Options"
+msgstr ""
+
+#: framework/admin/settings/cmsms-theme-settings-font.php:40
+msgid "Links Font Options"
+msgstr ""
+
+#: framework/admin/settings/cmsms-theme-settings-font.php:46
+msgid "Navigation Font Options"
+msgstr ""
+
+#: framework/admin/settings/cmsms-theme-settings-font.php:52
+msgid "Headings Font Options"
+msgstr ""
+
+#: framework/admin/settings/cmsms-theme-settings-font.php:58
+msgid "Other Fonts Options"
+msgstr ""
+
+#: framework/admin/settings/cmsms-theme-settings-font.php:64
+msgid "Serving Google Fonts from CDN"
+msgstr ""
+
+#: framework/admin/settings/cmsms-theme-settings-font.php:96
+msgid "Main Content Font"
+msgstr ""
+
+#: framework/admin/settings/cmsms-theme-settings-font.php:122
+msgid "Links Font"
+msgstr ""
+
+#: framework/admin/settings/cmsms-theme-settings-font.php:150
+msgid "Links Hover Text Decoration"
+msgstr ""
+
+#: framework/admin/settings/cmsms-theme-settings-font.php:162
+msgid "Navigation Title Font"
+msgstr ""
+
+#: framework/admin/settings/cmsms-theme-settings-font.php:188
+msgid "Navigation Dropdown Font"
+msgstr ""
+
+#: framework/admin/settings/cmsms-theme-settings-font.php:216
+msgid "H1 Tag Font"
+msgstr ""
+
+#: framework/admin/settings/cmsms-theme-settings-font.php:244
+msgid "H2 Tag Font"
+msgstr ""
+
+#: framework/admin/settings/cmsms-theme-settings-font.php:272
+msgid "H3 Tag Font"
+msgstr ""
+
+#: framework/admin/settings/cmsms-theme-settings-font.php:300
+msgid "H4 Tag Font"
+msgstr ""
+
+#: framework/admin/settings/cmsms-theme-settings-font.php:328
+msgid "H5 Tag Font"
+msgstr ""
+
+#: framework/admin/settings/cmsms-theme-settings-font.php:356
+msgid "H6 Tag Font"
+msgstr ""
+
+#: framework/admin/settings/cmsms-theme-settings-font.php:386
+msgid "Button Font"
+msgstr ""
+
+#: framework/admin/settings/cmsms-theme-settings-font.php:412
+msgid "Small Tag Font"
+msgstr ""
+
+#: framework/admin/settings/cmsms-theme-settings-font.php:438
+msgid "Text Fields Font"
+msgstr ""
+
+#: framework/admin/settings/cmsms-theme-settings-font.php:462
+msgid "Blockquote Font"
+msgstr ""
+
+#: framework/admin/settings/cmsms-theme-settings-font.php:497
+msgid "Google Fonts Subset"
+msgstr ""
+
+#: framework/admin/settings/cmsms-theme-settings-font.php:502
+msgid "Latin Extended"
+msgstr ""
+
+#: framework/admin/settings/cmsms-theme-settings-font.php:503
+msgid "Arabic"
+msgstr ""
+
+#: framework/admin/settings/cmsms-theme-settings-font.php:504
+msgid "Cyrillic"
+msgstr ""
+
+#: framework/admin/settings/cmsms-theme-settings-font.php:505
+msgid "Cyrillic Extended"
+msgstr ""
+
+#: framework/admin/settings/cmsms-theme-settings-font.php:506
+msgid "Greek"
+msgstr ""
+
+#: framework/admin/settings/cmsms-theme-settings-font.php:507
+msgid "Greek Extended"
+msgstr ""
+
+#: framework/admin/settings/cmsms-theme-settings-font.php:508
+msgid "Vietnamese"
+msgstr ""
+
+#: framework/admin/settings/cmsms-theme-settings-font.php:509
+msgid "Japanese"
+msgstr ""
+
+#: framework/admin/settings/cmsms-theme-settings-font.php:510
+msgid "Korean"
+msgstr ""
+
+#: framework/admin/settings/cmsms-theme-settings-font.php:511
+msgid "Thai"
+msgstr ""
+
+#: framework/admin/settings/cmsms-theme-settings-font.php:512
+msgid "Bengali"
+msgstr ""
+
+#: framework/admin/settings/cmsms-theme-settings-font.php:513
+msgid "Devanagari"
+msgstr ""
+
+#: framework/admin/settings/cmsms-theme-settings-font.php:514
+msgid "Gujarati"
+msgstr ""
+
+#: framework/admin/settings/cmsms-theme-settings-font.php:515
+msgid "Gurmukhi"
+msgstr ""
+
+#: framework/admin/settings/cmsms-theme-settings-font.php:516
+msgid "Hebrew"
+msgstr ""
+
+#: framework/admin/settings/cmsms-theme-settings-font.php:517
+msgid "Kannada"
+msgstr ""
+
+#: framework/admin/settings/cmsms-theme-settings-font.php:518
+msgid "Khmer"
+msgstr ""
+
+#: framework/admin/settings/cmsms-theme-settings-font.php:519
+msgid "Malayalam"
+msgstr ""
+
+#: framework/admin/settings/cmsms-theme-settings-font.php:520
+msgid "Myanmar"
+msgstr ""
+
+#: framework/admin/settings/cmsms-theme-settings-font.php:521
+msgid "Oriya"
+msgstr ""
+
+#: framework/admin/settings/cmsms-theme-settings-font.php:522
+msgid "Sinhala"
+msgstr ""
+
+#: framework/admin/settings/cmsms-theme-settings-font.php:523
+msgid "Tamil"
+msgstr ""
+
+#: framework/admin/settings/cmsms-theme-settings-font.php:524
+msgid "Telugu"
+msgstr ""
+
+#: framework/admin/settings/cmsms-theme-settings-general.php:16
+#: framework/admin/settings/cmsms-theme-settings.php:372
+#: framework/admin/settings/cmsms-theme-settings.php:1470
+msgid "General"
+msgstr ""
+
+#: framework/admin/settings/cmsms-theme-settings-general.php:17
+msgid "Sidebars"
+msgstr ""
+
+#: framework/admin/settings/cmsms-theme-settings-general.php:19
+msgid "404"
+msgstr ""
+
+#: framework/admin/settings/cmsms-theme-settings-general.php:20
+msgid "Lightbox"
+msgstr ""
+
+#: framework/admin/settings/cmsms-theme-settings-general.php:21
+#: framework/admin/settings/cmsms-theme-settings-general.php:68
+msgid "Custom Codes"
+msgstr ""
+
+#: framework/admin/settings/cmsms-theme-settings-general.php:24
+msgid "reCAPTCHA"
+msgstr ""
+
+#: framework/admin/settings/cmsms-theme-settings-general.php:38
+msgid "General Options"
+msgstr ""
+
+#: framework/admin/settings/cmsms-theme-settings-general.php:44
+#: framework/admin/settings/cmsms-theme-settings-general.php:193
+msgid "Custom Sidebars"
+msgstr ""
+
+#: framework/admin/settings/cmsms-theme-settings-general.php:50
+msgid "Sitemap Page Options"
+msgstr ""
+
+#: framework/admin/settings/cmsms-theme-settings-general.php:56
+msgid "404 Error Page Options"
+msgstr ""
+
+#: framework/admin/settings/cmsms-theme-settings-general.php:62
+msgid "Theme Lightbox Options"
+msgstr ""
+
+#: framework/admin/settings/cmsms-theme-settings-general.php:74
+msgid "Form Builder Plugin reCAPTCHA Keys"
+msgstr ""
+
+#: framework/admin/settings/cmsms-theme-settings-general.php:97
+msgid "Theme Layout"
+msgstr ""
+
+#: framework/admin/settings/cmsms-theme-settings-general.php:102
+msgid "Liquid"
+msgstr ""
+
+#: framework/admin/settings/cmsms-theme-settings-general.php:103
+msgid "Boxed"
+msgstr ""
+
+#: framework/admin/settings/cmsms-theme-settings-general.php:110
+msgid "Responsive Layout"
+msgstr ""
+
+#: framework/admin/settings/cmsms-theme-settings-general.php:111
+#: framework/admin/settings/cmsms-theme-settings-general.php:120
+#: framework/admin/settings/cmsms-theme-settings-general.php:129
+#: framework/admin/settings/cmsms-theme-settings-style.php:150
+#: framework/admin/settings/cmsms-theme-settings-style.php:292
+#: framework/admin/settings/cmsms-theme-settings-style.php:661
+msgid "enable"
+msgstr ""
+
+#: framework/admin/settings/cmsms-theme-settings-general.php:119
+msgid "High Resolution"
+msgstr ""
+
+#: framework/admin/settings/cmsms-theme-settings-general.php:128
+msgid "Ajax Preloader"
+msgstr ""
+
+#: framework/admin/settings/cmsms-theme-settings-general.php:137
+msgid "Preloader Background Color"
+msgstr ""
+
+#: framework/admin/settings/cmsms-theme-settings-general.php:146
+msgid "Preloader Bar Color"
+msgstr ""
+
+#: framework/admin/settings/cmsms-theme-settings-general.php:155
+msgid "Preloader Animation Effect"
+msgstr ""
+
+#: framework/admin/settings/cmsms-theme-settings-general.php:160
+msgid "Grow"
+msgstr ""
+
+#: framework/admin/settings/cmsms-theme-settings-general.php:161
+msgid "Fade"
+msgstr ""
+
+#: framework/admin/settings/cmsms-theme-settings-general.php:162
+msgid "Minimal"
+msgstr ""
+
+#: framework/admin/settings/cmsms-theme-settings-general.php:163
+msgid "Flash"
+msgstr ""
+
+#: framework/admin/settings/cmsms-theme-settings-general.php:164
+msgid "Barber Shop"
+msgstr ""
+
+#: framework/admin/settings/cmsms-theme-settings-general.php:165
+msgid "Mac OSX"
+msgstr ""
+
+#: framework/admin/settings/cmsms-theme-settings-general.php:166
+msgid "Fill Left"
+msgstr ""
+
+#: framework/admin/settings/cmsms-theme-settings-general.php:167
+msgid "Flat Top"
+msgstr ""
+
+#: framework/admin/settings/cmsms-theme-settings-general.php:168
+msgid "Big Counter"
+msgstr ""
+
+#: framework/admin/settings/cmsms-theme-settings-general.php:169
+msgid "Corner Indicator"
+msgstr ""
+
+#: framework/admin/settings/cmsms-theme-settings-general.php:170
+msgid "Bounce"
+msgstr ""
+
+#: framework/admin/settings/cmsms-theme-settings-general.php:171
+msgid "Loading Bar"
+msgstr ""
+
+#: framework/admin/settings/cmsms-theme-settings-general.php:172
+msgid "Center Circle"
+msgstr ""
+
+#: framework/admin/settings/cmsms-theme-settings-general.php:173
+msgid "Center Atom"
+msgstr ""
+
+#: framework/admin/settings/cmsms-theme-settings-general.php:174
+msgid "Center Radar"
+msgstr ""
+
+#: framework/admin/settings/cmsms-theme-settings-general.php:175
+msgid "Center Simple"
+msgstr ""
+
+#: framework/admin/settings/cmsms-theme-settings-general.php:182
+msgid "Preloader Percentage"
+msgstr ""
+
+#: framework/admin/settings/cmsms-theme-settings-general.php:204 sitemap.php:69
+msgid "Website Pages"
+msgstr ""
+
+#: framework/admin/settings/cmsms-theme-settings-general.php:213 sitemap.php:82
+msgid "Blog Archives by Categories"
+msgstr ""
+
+#: framework/admin/settings/cmsms-theme-settings-general.php:222
+#: sitemap.php:102
+msgid "Blog Archives by Tags"
+msgstr ""
+
+#: framework/admin/settings/cmsms-theme-settings-general.php:231
+#: sitemap.php:115
+msgid "Blog Archives by Month"
+msgstr ""
+
+#: framework/admin/settings/cmsms-theme-settings-general.php:240
+#: sitemap.php:131
+msgid "Portfolio Archives by Categories"
+msgstr ""
+
+#: framework/admin/settings/cmsms-theme-settings-general.php:249
+#: sitemap.php:147
+msgid "Portfolio Archives by Tags"
+msgstr ""
+
+#: framework/admin/settings/cmsms-theme-settings-general.php:270
+msgid "Choose your custom error page background image."
+msgstr ""
+
+#: framework/admin/settings/cmsms-theme-settings-general.php:280
+msgid "Search Line"
+msgstr ""
+
+#: framework/admin/settings/cmsms-theme-settings-general.php:289
+msgid "Sitemap Button"
+msgstr ""
+
+#: framework/admin/settings/cmsms-theme-settings-general.php:298
+msgid "Sitemap Page URL"
+msgstr ""
+
+#: framework/admin/settings/cmsms-theme-settings-general.php:310
+msgid "Skin"
+msgstr ""
+
+#: framework/admin/settings/cmsms-theme-settings-general.php:315
+msgid "Dark"
+msgstr ""
+
+#: framework/admin/settings/cmsms-theme-settings-general.php:316
+msgid "Light"
+msgstr ""
+
+#: framework/admin/settings/cmsms-theme-settings-general.php:317
+msgid "Mac"
+msgstr ""
+
+#: framework/admin/settings/cmsms-theme-settings-general.php:318
+msgid "Metro Black"
+msgstr ""
+
+#: framework/admin/settings/cmsms-theme-settings-general.php:319
+msgid "Metro White"
+msgstr ""
+
+#: framework/admin/settings/cmsms-theme-settings-general.php:320
+msgid "Parade"
+msgstr ""
+
+#: framework/admin/settings/cmsms-theme-settings-general.php:321
+msgid "Smooth"
+msgstr ""
+
+#: framework/admin/settings/cmsms-theme-settings-general.php:328
+msgid "Path"
+msgstr ""
+
+#: framework/admin/settings/cmsms-theme-settings-general.php:329
+msgid "Sets path for switching windows"
+msgstr ""
+
+#: framework/admin/settings/cmsms-theme-settings-general.php:333
+msgid "Vertical"
+msgstr ""
+
+#: framework/admin/settings/cmsms-theme-settings-general.php:334
+msgid "Horizontal"
+msgstr ""
+
+#: framework/admin/settings/cmsms-theme-settings-general.php:341
+msgid "Infinite"
+msgstr ""
+
+#: framework/admin/settings/cmsms-theme-settings-general.php:342
+msgid "Sets the ability to infinite the group"
+msgstr ""
+
+#: framework/admin/settings/cmsms-theme-settings-general.php:350
+msgid "Keep Aspect Ratio"
+msgstr ""
+
+#: framework/admin/settings/cmsms-theme-settings-general.php:351
+msgid "Sets the resizing method used to keep aspect ratio within the viewport"
+msgstr ""
+
+#: framework/admin/settings/cmsms-theme-settings-general.php:359
+msgid "Mobile Optimizer"
+msgstr ""
+
+#: framework/admin/settings/cmsms-theme-settings-general.php:360
+msgid ""
+"Make lightboxes optimized for giving better experience with mobile devices"
+msgstr ""
+
+#: framework/admin/settings/cmsms-theme-settings-general.php:368
+msgid "Max Scale"
+msgstr ""
+
+#: framework/admin/settings/cmsms-theme-settings-general.php:369
+msgid "Sets the maximum viewport scale of the content"
+msgstr ""
+
+#: framework/admin/settings/cmsms-theme-settings-general.php:380
+msgid "Min Scale"
+msgstr ""
+
+#: framework/admin/settings/cmsms-theme-settings-general.php:381
+msgid "Sets the minimum viewport scale of the content"
+msgstr ""
+
+#: framework/admin/settings/cmsms-theme-settings-general.php:392
+msgid "Inner Toolbar"
+msgstr ""
+
+#: framework/admin/settings/cmsms-theme-settings-general.php:393
+msgid "Bring buttons into windows, or let them be over the overlay"
+msgstr ""
+
+#: framework/admin/settings/cmsms-theme-settings-general.php:401
+msgid "Smart Recognition"
+msgstr ""
+
+#: framework/admin/settings/cmsms-theme-settings-general.php:402
+msgid "Sets content auto recognize from web pages"
+msgstr ""
+
+#: framework/admin/settings/cmsms-theme-settings-general.php:410
+msgid "Fullscreen One Slide"
+msgstr ""
+
+#: framework/admin/settings/cmsms-theme-settings-general.php:411
+msgid "Decide to fullscreen only one slide or hole gallery the fullscreen mode"
+msgstr ""
+
+#: framework/admin/settings/cmsms-theme-settings-general.php:419
+msgid "Fullscreen Viewport"
+msgstr ""
+
+#: framework/admin/settings/cmsms-theme-settings-general.php:420
+msgid "Sets the resizing method used to fit content within the fullscreen mode"
+msgstr ""
+
+#: framework/admin/settings/cmsms-theme-settings-general.php:425
+msgid "Fit"
+msgstr ""
+
+#: framework/admin/settings/cmsms-theme-settings-general.php:426
+msgid "Fill"
+msgstr ""
+
+#: framework/admin/settings/cmsms-theme-settings-general.php:427
+msgid "Stretch"
+msgstr ""
+
+#: framework/admin/settings/cmsms-theme-settings-general.php:434
+msgid "Toolbar Controls"
+msgstr ""
+
+#: framework/admin/settings/cmsms-theme-settings-general.php:435
+msgid "Sets buttons be available or not"
+msgstr ""
+
+#: framework/admin/settings/cmsms-theme-settings-general.php:443
+msgid "Arrow Controls"
+msgstr ""
+
+#: framework/admin/settings/cmsms-theme-settings-general.php:444
+msgid "Enable the arrow buttons"
+msgstr ""
+
+#: framework/admin/settings/cmsms-theme-settings-general.php:452
+msgid "Fullscreen Controls"
+msgstr ""
+
+#: framework/admin/settings/cmsms-theme-settings-general.php:453
+msgid "Sets the fullscreen button"
+msgstr ""
+
+#: framework/admin/settings/cmsms-theme-settings-general.php:461
+msgid "Thumbnails Controls"
+msgstr ""
+
+#: framework/admin/settings/cmsms-theme-settings-general.php:462
+msgid "Sets the thumbnail navigation"
+msgstr ""
+
+#: framework/admin/settings/cmsms-theme-settings-general.php:470
+msgid "Keyboard Controls"
+msgstr ""
+
+#: framework/admin/settings/cmsms-theme-settings-general.php:471
+msgid "Sets the keyboard navigation"
+msgstr ""
+
+#: framework/admin/settings/cmsms-theme-settings-general.php:479
+msgid "Mouse Wheel Controls"
+msgstr ""
+
+#: framework/admin/settings/cmsms-theme-settings-general.php:480
+msgid "Sets the mousewheel navigation"
+msgstr ""
+
+#: framework/admin/settings/cmsms-theme-settings-general.php:488
+msgid "Swipe Controls"
+msgstr ""
+
+#: framework/admin/settings/cmsms-theme-settings-general.php:489
+msgid "Sets the swipe navigation"
+msgstr ""
+
+#: framework/admin/settings/cmsms-theme-settings-general.php:497
+msgid "Slideshow Controls"
+msgstr ""
+
+#: framework/admin/settings/cmsms-theme-settings-general.php:498
+msgid "Enable the slideshow feature and button"
+msgstr ""
+
+#: framework/admin/settings/cmsms-theme-settings-general.php:508
+msgid "Google Analytics"
+msgstr ""
+
+#: framework/admin/settings/cmsms-theme-settings-general.php:518
+msgid "Custom CSS"
+msgstr ""
+
+#: framework/admin/settings/cmsms-theme-settings-general.php:528
+msgid "Custom JavaScript"
+msgstr ""
+
+#: framework/admin/settings/cmsms-theme-settings-general.php:538
+msgid "Google Maps API key"
+msgstr ""
+
+#: framework/admin/settings/cmsms-theme-settings-general.php:548
+msgid "Twitter Access Token"
+msgstr ""
+
+#: framework/admin/settings/cmsms-theme-settings-general.php:551
+#, php-format
+msgid "Generate %s and paste Access Token to this field."
+msgstr ""
+
+#: framework/admin/settings/cmsms-theme-settings-general.php:553
+msgid "twitter access token"
+msgstr ""
+
+#: framework/admin/settings/cmsms-theme-settings-general.php:566
+msgid "reCAPTCHA Public Key"
+msgstr ""
+
+#: framework/admin/settings/cmsms-theme-settings-general.php:576
+msgid "reCAPTCHA Private Key"
+msgstr ""
+
+#: framework/admin/settings/cmsms-theme-settings-single.php:44
+msgid "Blog Post Options"
+msgstr ""
+
+#: framework/admin/settings/cmsms-theme-settings-single.php:51
+msgid "Portfolio Project Options"
+msgstr ""
+
+#: framework/admin/settings/cmsms-theme-settings-single.php:58
+msgid "Person Block Profile Options"
+msgstr ""
+
+#: framework/admin/settings/cmsms-theme-settings-single.php:65
+msgid "Donations Campaign Options"
+msgstr ""
+
+#: framework/admin/settings/cmsms-theme-settings-single.php:92
+msgid "Layout Type"
+msgstr ""
+
+#: framework/admin/settings/cmsms-theme-settings-single.php:115
+msgid "Post Date"
+msgstr ""
+
+#: framework/admin/settings/cmsms-theme-settings-single.php:124
+msgid "Post Categories"
+msgstr ""
+
+#: framework/admin/settings/cmsms-theme-settings-single.php:133
+msgid "Post Author"
+msgstr ""
+
+#: framework/admin/settings/cmsms-theme-settings-single.php:142
+msgid "Post Comments"
+msgstr ""
+
+#: framework/admin/settings/cmsms-theme-settings-single.php:151
+msgid "Post Tags"
+msgstr ""
+
+#: framework/admin/settings/cmsms-theme-settings-single.php:160
+msgid "Post Likes"
+msgstr ""
+
+#: framework/admin/settings/cmsms-theme-settings-single.php:169
+msgid "Posts Navigation Box"
+msgstr ""
+
+#: framework/admin/settings/cmsms-theme-settings-single.php:214
+msgid "Related, Popular & Latest Posts Boxes Items Number"
+msgstr ""
+
+#: framework/admin/settings/cmsms-theme-settings-single.php:215
+msgid "posts"
+msgstr ""
+
+#: framework/admin/settings/cmsms-theme-settings-single.php:239
+msgid "Enter a project details block title"
+msgstr ""
+
+#: framework/admin/settings/cmsms-theme-settings-single.php:248
+msgid "Project Date"
+msgstr ""
+
+#: framework/admin/settings/cmsms-theme-settings-single.php:257
+msgid "Project Categories"
+msgstr ""
+
+#: framework/admin/settings/cmsms-theme-settings-single.php:266
+msgid "Project Author"
+msgstr ""
+
+#: framework/admin/settings/cmsms-theme-settings-single.php:275
+msgid "Project Comments"
+msgstr ""
+
+#: framework/admin/settings/cmsms-theme-settings-single.php:284
+msgid "Project Tags"
+msgstr ""
+
+#: framework/admin/settings/cmsms-theme-settings-single.php:293
+msgid "Project Likes"
+msgstr ""
+
+#: framework/admin/settings/cmsms-theme-settings-single.php:302
+#: framework/function/template-functions-project.php:314
+msgid "Project Link"
+msgstr ""
+
+#: framework/admin/settings/cmsms-theme-settings-single.php:320
+msgid "Projects Navigation Box"
+msgstr ""
+
+#: framework/admin/settings/cmsms-theme-settings-single.php:338
+msgid "More Projects Box"
+msgstr ""
+
+#: framework/admin/settings/cmsms-theme-settings-single.php:356
+msgid "Related, Popular & Latest Projects Boxes Items Number"
+msgstr ""
+
+#: framework/admin/settings/cmsms-theme-settings-single.php:357
+msgid "projects"
+msgstr ""
+
+#: framework/admin/settings/cmsms-theme-settings-single.php:368
+msgid "Project Slug"
+msgstr ""
+
+#: framework/admin/settings/cmsms-theme-settings-single.php:369
+msgid "Enter a page slug that should be used for your projects single item"
+msgstr ""
+
+#: framework/admin/settings/cmsms-theme-settings-single.php:391
+msgid "Enter a profile details block title"
+msgstr ""
+
+#: framework/admin/settings/cmsms-theme-settings-single.php:400
+msgid "Profile Categories"
+msgstr ""
+
+#: framework/admin/settings/cmsms-theme-settings-single.php:409
+msgid "Profile Comments"
+msgstr ""
+
+#: framework/admin/settings/cmsms-theme-settings-single.php:418
+msgid "Profiles Navigation Box"
+msgstr ""
+
+#: framework/admin/settings/cmsms-theme-settings-single.php:436
+msgid "Profile Slug"
+msgstr ""
+
+#: framework/admin/settings/cmsms-theme-settings-single.php:437
+msgid "Enter a page slug that should be used for your profiles single item"
+msgstr ""
+
+#: framework/admin/settings/cmsms-theme-settings-single.php:458
+msgid "Campaign Date"
+msgstr ""
+
+#: framework/admin/settings/cmsms-theme-settings-single.php:467
+msgid "Campaign Categories"
+msgstr ""
+
+#: framework/admin/settings/cmsms-theme-settings-single.php:476
+msgid "Campaign Comments"
+msgstr ""
+
+#: framework/admin/settings/cmsms-theme-settings-single.php:485
+msgid "Campaign Tags"
+msgstr ""
+
+#: framework/admin/settings/cmsms-theme-settings-single.php:494
+msgid "Campaign Likes"
+msgstr ""
+
+#: framework/admin/settings/cmsms-theme-settings-single.php:512
+msgid "Campaign Navigation Box"
+msgstr ""
+
+#: framework/admin/settings/cmsms-theme-settings-single.php:548
+msgid "Related, Popular & Latest Campaigns Boxes Items Number"
+msgstr ""
+
+#: framework/admin/settings/cmsms-theme-settings-single.php:549
+msgid "campaigns"
+msgstr ""
+
+#: framework/admin/settings/cmsms-theme-settings-single.php:560
+msgid "Campaign Slug"
+msgstr ""
+
+#: framework/admin/settings/cmsms-theme-settings-single.php:561
+msgid ""
+"Enter a page slug that should be used for your donations campaign single item"
+msgstr ""
+
+#: framework/admin/settings/cmsms-theme-settings-style.php:18
+msgid "Logo"
+msgstr ""
+
+#: framework/admin/settings/cmsms-theme-settings-style.php:24 functions.php:299
+msgid "Header"
+msgstr ""
+
+#: framework/admin/settings/cmsms-theme-settings-style.php:26 functions.php:302
+msgid "Footer"
+msgstr ""
+
+#: framework/admin/settings/cmsms-theme-settings-style.php:40
+msgid "Logo Options"
+msgstr ""
+
+#: framework/admin/settings/cmsms-theme-settings-style.php:46
+msgid "Background Options"
+msgstr ""
+
+#: framework/admin/settings/cmsms-theme-settings-style.php:52
+msgid "Header Options"
+msgstr ""
+
+#: framework/admin/settings/cmsms-theme-settings-style.php:58
+msgid "Content Options"
+msgstr ""
+
+#: framework/admin/settings/cmsms-theme-settings-style.php:64
+msgid "Footer Options"
+msgstr ""
+
+#: framework/admin/settings/cmsms-theme-settings-style.php:94
+msgid "Logo Type"
+msgstr ""
+
+#: framework/admin/settings/cmsms-theme-settings-style.php:99
+msgid "Image"
+msgstr ""
+
+#: framework/admin/settings/cmsms-theme-settings-style.php:100
+msgid "Text"
+msgstr ""
+
+#: framework/admin/settings/cmsms-theme-settings-style.php:107
+msgid "Logo Image"
+msgstr ""
+
+#: framework/admin/settings/cmsms-theme-settings-style.php:108
+msgid "Choose your website logo image."
+msgstr ""
+
+#: framework/admin/settings/cmsms-theme-settings-style.php:118
+msgid "Retina Logo Image"
+msgstr ""
+
+#: framework/admin/settings/cmsms-theme-settings-style.php:119
+msgid ""
+"Choose logo image for retina displays. Logo for Retina displays should be "
+"twice the size of the default one."
+msgstr ""
+
+#: framework/admin/settings/cmsms-theme-settings-style.php:129
+msgid "Logo Title"
+msgstr ""
+
+#: framework/admin/settings/cmsms-theme-settings-style.php:139
+msgid "Logo Subtitle"
+msgstr ""
+
+#: framework/admin/settings/cmsms-theme-settings-style.php:149
+msgid "Custom Text Colors"
+msgstr ""
+
+#: framework/admin/settings/cmsms-theme-settings-style.php:158
+msgid "Logo Title Color"
+msgstr ""
+
+#: framework/admin/settings/cmsms-theme-settings-style.php:167
+msgid "Logo Subtitle Color"
+msgstr ""
+
+#: framework/admin/settings/cmsms-theme-settings-style.php:176
+msgid "Favicon"
+msgstr ""
+
+#: framework/admin/settings/cmsms-theme-settings-style.php:185
+msgid "Favicon URL"
+msgstr ""
+
+#: framework/admin/settings/cmsms-theme-settings-style.php:186
+msgid "Choose your website favicon image url."
+msgstr ""
+
+#: framework/admin/settings/cmsms-theme-settings-style.php:217
+msgid "Choose your custom website background image url."
+msgstr ""
+
+#: framework/admin/settings/cmsms-theme-settings-style.php:291
+msgid "Fixed Header"
+msgstr ""
+
+#: framework/admin/settings/cmsms-theme-settings-style.php:300
+msgid "Heading/Slider/Content Position"
+msgstr ""
+
+#: framework/admin/settings/cmsms-theme-settings-style.php:305
+msgid "Heading/Slider/Content After Header"
+msgstr ""
+
+#: framework/admin/settings/cmsms-theme-settings-style.php:306
+msgid "Heading/Slider/Content Under Header"
+msgstr ""
+
+#: framework/admin/settings/cmsms-theme-settings-style.php:313
+msgid "Top Line"
+msgstr ""
+
+#: framework/admin/settings/cmsms-theme-settings-style.php:322
+msgid "Top Height"
+msgstr ""
+
+#: framework/admin/settings/cmsms-theme-settings-style.php:332
+msgid "Top Short Info"
+msgstr ""
+
+#: framework/admin/settings/cmsms-theme-settings-style.php:333
+#: framework/admin/settings/cmsms-theme-settings-style.php:415
+#: framework/admin/settings/cmsms-theme-settings-style.php:729
+msgid "HTML tags are allowed!"
+msgstr ""
+
+#: framework/admin/settings/cmsms-theme-settings-style.php:342
+msgid "Top Additional Content"
+msgstr ""
+
+#: framework/admin/settings/cmsms-theme-settings-style.php:347
+#: framework/admin/settings/cmsms-theme-settings-style.php:405
+#: framework/admin/settings/cmsms-theme-settings-style.php:650
+#: framework/function/theme-functions.php:375
+msgid "None"
+msgstr ""
+
+#: framework/admin/settings/cmsms-theme-settings-style.php:348
+msgid "Top Line Social Icons"
+msgstr ""
+
+#: framework/admin/settings/cmsms-theme-settings-style.php:349
+msgid "Top Line Navigation (will be shown if set in Appearance - Menus tab)"
+msgstr ""
+
+#: framework/admin/settings/cmsms-theme-settings-style.php:356
+msgid "Header Styles"
+msgstr ""
+
+#: framework/admin/settings/cmsms-theme-settings-style.php:361
+msgid "Default Style"
+msgstr ""
+
+#: framework/admin/settings/cmsms-theme-settings-style.php:362
+msgid "Compact Style Left Navigation"
+msgstr ""
+
+#: framework/admin/settings/cmsms-theme-settings-style.php:363
+msgid "Compact Style Right Navigation"
+msgstr ""
+
+#: framework/admin/settings/cmsms-theme-settings-style.php:364
+msgid "Compact Style Center Navigation"
+msgstr ""
+
+#: framework/admin/settings/cmsms-theme-settings-style.php:371
+msgid "Header Middle Height"
+msgstr ""
+
+#: framework/admin/settings/cmsms-theme-settings-style.php:381
+msgid "Header Bottom Height"
+msgstr ""
+
+#: framework/admin/settings/cmsms-theme-settings-style.php:391
+msgid "Header Search"
+msgstr ""
+
+#: framework/admin/settings/cmsms-theme-settings-style.php:400
+msgid "Header Additional Content"
+msgstr ""
+
+#: framework/admin/settings/cmsms-theme-settings-style.php:406
+msgid "Header Social Icons"
+msgstr ""
+
+#: framework/admin/settings/cmsms-theme-settings-style.php:407
+#: framework/admin/settings/cmsms-theme-settings-style.php:414
+msgid "Header Custom HTML"
+msgstr ""
+
+#: framework/admin/settings/cmsms-theme-settings-style.php:425
+msgid "Disable WooCommerce Cart"
+msgstr ""
+
+#: framework/admin/settings/cmsms-theme-settings-style.php:437
+msgid "Layout Type by Default"
+msgstr ""
+
+#: framework/admin/settings/cmsms-theme-settings-style.php:438
+msgid ""
+"Choosing layout with a sidebar please make sure to add widgets to the "
+"Sidebar in the Appearance - Widgets tab. The empty sidebar won't be "
+"displayed."
+msgstr ""
+
+#: framework/admin/settings/cmsms-theme-settings-style.php:451
+msgid "Heading Alignment by Default"
+msgstr ""
+
+#: framework/admin/settings/cmsms-theme-settings-style.php:465
+msgid "Heading Color Scheme by Default"
+msgstr ""
+
+#: framework/admin/settings/cmsms-theme-settings-style.php:475
+msgid "Heading Background Image Visibility by Default"
+msgstr ""
+
+#: framework/admin/settings/cmsms-theme-settings-style.php:484
+msgid "Heading Background Image by Default"
+msgstr ""
+
+#: framework/admin/settings/cmsms-theme-settings-style.php:485
+msgid "Choose your custom heading background image by default."
+msgstr ""
+
+#: framework/admin/settings/cmsms-theme-settings-style.php:495
+msgid "Heading Background Repeat by Default"
+msgstr ""
+
+#: framework/admin/settings/cmsms-theme-settings-style.php:510
+msgid "Heading Background Attachment by Default"
+msgstr ""
+
+#: framework/admin/settings/cmsms-theme-settings-style.php:523
+msgid "Heading Background Size by Default"
+msgstr ""
+
+#: framework/admin/settings/cmsms-theme-settings-style.php:537
+msgid "Heading Background Color Overlay by Default"
+msgstr ""
+
+#: framework/admin/settings/cmsms-theme-settings-style.php:538
+msgid "color transparency (percentage)"
+msgstr ""
+
+#: framework/admin/settings/cmsms-theme-settings-style.php:546
+msgid "Heading Height by Default"
+msgstr ""
+
+#: framework/admin/settings/cmsms-theme-settings-style.php:556
+msgid "Breadcrumbs Visibility by Default"
+msgstr ""
+
+#: framework/admin/settings/cmsms-theme-settings-style.php:565
+msgid "Breadcrumbs Alignment by Default"
+msgstr ""
+
+#: framework/admin/settings/cmsms-theme-settings-style.php:579
+msgid "Bottom Color Scheme"
+msgstr ""
+
+#: framework/admin/settings/cmsms-theme-settings-style.php:589
+msgid "Bottom Sidebar Visibility by Default"
+msgstr ""
+
+#: framework/admin/settings/cmsms-theme-settings-style.php:590
+msgid ""
+"Please make sure to add widgets in the Appearance - Widgets tab. The empty "
+"sidebar won't be displayed."
+msgstr ""
+
+#: framework/admin/settings/cmsms-theme-settings-style.php:598
+msgid "Bottom Sidebar Layout by Default"
+msgstr ""
+
+#: framework/admin/settings/cmsms-theme-settings-style.php:622
+msgid "Footer Color Scheme"
+msgstr ""
+
+#: framework/admin/settings/cmsms-theme-settings-style.php:632
+msgid "Footer Type"
+msgstr ""
+
+#: framework/admin/settings/cmsms-theme-settings-style.php:638
+msgid "Small"
+msgstr ""
+
+#: framework/admin/settings/cmsms-theme-settings-style.php:645
+msgid "Footer Additional Content"
+msgstr ""
+
+#: framework/admin/settings/cmsms-theme-settings-style.php:651
+msgid "Footer Navigation (will be shown if set in Appearance - Menus tab)"
+msgstr ""
+
+#: framework/admin/settings/cmsms-theme-settings-style.php:653
+msgid "Custom HTML"
+msgstr ""
+
+#: framework/admin/settings/cmsms-theme-settings-style.php:660
+msgid "Fixed Footer"
+msgstr ""
+
+#: framework/admin/settings/cmsms-theme-settings-style.php:669
+msgid "Footer Height"
+msgstr ""
+
+#: framework/admin/settings/cmsms-theme-settings-style.php:679
+#: framework/admin/settings/cmsms-theme-settings-style.php:688
+msgid "Footer Logo"
+msgstr ""
+
+#: framework/admin/settings/cmsms-theme-settings-style.php:689
+msgid "Choose your website footer logo image."
+msgstr ""
+
+#: framework/admin/settings/cmsms-theme-settings-style.php:699
+msgid "Footer Logo for Retina"
+msgstr ""
+
+#: framework/admin/settings/cmsms-theme-settings-style.php:700
+msgid "Choose your website footer logo image for retina."
+msgstr ""
+
+#: framework/admin/settings/cmsms-theme-settings-style.php:710
+#: framework/function/theme-functions.php:648
+msgid "Footer Navigation"
+msgstr ""
+
+#: framework/admin/settings/cmsms-theme-settings-style.php:719
+msgid "Footer Social Icons"
+msgstr ""
+
+#: framework/admin/settings/cmsms-theme-settings-style.php:728
+msgid "Footer Custom HTML"
+msgstr ""
+
+#: framework/admin/settings/cmsms-theme-settings-style.php:738
+msgid "Copyright Text"
+msgstr ""
+
+#: framework/admin/settings/cmsms-theme-settings-style.php:741
+msgid "All Rights Reserved"
+msgstr ""
+
+#: framework/admin/settings/cmsms-theme-settings-style.php:754
+#: framework/class/widgets.php:999 framework/class/widgets.php:1005
+#: framework/function/template-functions.php:950
+#: framework/function/template-functions.php:1060
+msgid "Twitter"
+msgstr ""
+
+#: framework/admin/settings/cmsms-theme-settings-style.php:755
+#: framework/function/template-functions.php:949
+#: framework/function/template-functions.php:1067
+msgid "Facebook"
+msgstr ""
+
+#: framework/admin/settings/cmsms-theme-settings-style.php:756
+msgid "Google+"
+msgstr ""
+
+#: framework/admin/settings/cmsms-theme-settings-style.php:757
+msgid "Vimeo"
+msgstr ""
+
+#: framework/admin/settings/cmsms-theme-settings-style.php:758
+msgid "Skype"
+msgstr ""
+
+#: framework/admin/settings/cmsms-theme-settings.php:38
+#: framework/admin/settings/cmsms-theme-settings.php:371
+msgid "Theme General Settings"
+msgstr ""
+
+#: framework/admin/settings/cmsms-theme-settings.php:77
+#: framework/admin/settings/cmsms-theme-settings.php:383
+msgid "Theme Appearance"
+msgstr ""
+
+#: framework/admin/settings/cmsms-theme-settings.php:112
+#: framework/admin/settings/cmsms-theme-settings.php:395
+msgid "Theme Fonts Settings"
+msgstr ""
+
+#: framework/admin/settings/cmsms-theme-settings.php:147
+#: framework/admin/settings/cmsms-theme-settings.php:407
+msgid "Theme Color Schemes"
+msgstr ""
+
+#: framework/admin/settings/cmsms-theme-settings.php:159
+#: framework/admin/settings/cmsms-theme-settings.php:419
+msgid "Theme Single Posts Settings"
+msgstr ""
+
+#: framework/admin/settings/cmsms-theme-settings.php:186
+#: framework/admin/settings/cmsms-theme-settings.php:431
+msgid "Theme Settings Import/Export"
+msgstr ""
+
+#: framework/admin/settings/cmsms-theme-settings.php:226
+msgid "Default Field"
+msgstr ""
+
+#: framework/admin/settings/cmsms-theme-settings.php:227
+msgid "This is a default description."
+msgstr ""
+
+#: framework/admin/settings/cmsms-theme-settings.php:322
+msgid "Do you really want to remove this sidebar?"
+msgstr ""
+
+#: framework/admin/settings/cmsms-theme-settings.php:323
+msgid "Do you really want to remove this google web font?"
+msgstr ""
+
+#: framework/admin/settings/cmsms-theme-settings.php:328
+msgid "All theme settings were imported successfully."
+msgstr ""
+
+#: framework/admin/settings/cmsms-theme-settings.php:329
+msgid ""
+"Error on page!!!\n"
+"Please reload page and try again."
+msgstr ""
+
+#: framework/admin/settings/cmsms-theme-settings.php:384
+#: framework/admin/settings/cmsms-theme-settings.php:1477
+msgid "Appearance"
+msgstr ""
+
+#: framework/admin/settings/cmsms-theme-settings.php:396
+#: framework/admin/settings/cmsms-theme-settings.php:1484
+msgid "Fonts"
+msgstr ""
+
+#: framework/admin/settings/cmsms-theme-settings.php:408
+#: framework/admin/settings/cmsms-theme-settings.php:1491
+msgid "Colors"
+msgstr ""
+
+#: framework/admin/settings/cmsms-theme-settings.php:420
+msgid "Single Posts"
+msgstr ""
+
+#: framework/admin/settings/cmsms-theme-settings.php:432
+msgid "Import/Export"
+msgstr ""
+
+#: framework/admin/settings/cmsms-theme-settings.php:452
+#, php-format
+msgid ""
+"<p>To add new Google Font proceed to <a href=\"%1$s\" "
+"target=\"_blank\">fonts.google.com</a>, find needed Google Font and click on "
+"the + to select it: <a href=\"%2$s\" target=\"_blank\">screenshot</a>.<br /"
+">Choose the font style in the Customize tab: <a href=\"%3$s\" "
+"target=\"_blank\">screenshot</a>.<br />Copy the highlighted code and the "
+"font family: <a href=\"%4$s\" target=\"_blank\">screenshot</a>, click on the "
+"Add Font button: <a href=\"%5$s\" target=\"_blank\">screenshot</a>, and past "
+"Font Family and Font Style to the appropriate fields: <a href=\"%6$s\" "
+"target=\"_blank\">screenshot</a>.<br />To add a specific subset choose the "
+"needed one from the Google Fonts Subset list.  To select multiple subsets "
+"hold down the Ctrl key and click on the subsets you need to add: <a "
+"href=\"%7$s\" target=\"_blank\">screenshot</a>.<br /><strong>Don't forget to "
+"Save Changes.</strong><br />Then new Google Font will appear in the Google "
+"Fonts list: <a href=\"%8$s\" target=\"_blank\">screenshot</a></p>"
+msgstr ""
+
+#: framework/admin/settings/cmsms-theme-settings.php:473
+#: framework/admin/settings/cmsms-theme-settings.php:481
+msgid "Save Changes"
+msgstr ""
+
+#: framework/admin/settings/cmsms-theme-settings.php:481
+msgid "Import Settings"
+msgstr ""
+
+#: framework/admin/settings/cmsms-theme-settings.php:688
+msgid "Color opacity"
+msgstr ""
+
+#: framework/admin/settings/cmsms-theme-settings.php:763
+msgid "System Font"
+msgstr ""
+
+#: framework/admin/settings/cmsms-theme-settings.php:778
+msgid "Local Fonts"
+msgstr ""
+
+#: framework/admin/settings/cmsms-theme-settings.php:789
+msgid "Google Web Fonts"
+msgstr ""
+
+#: framework/admin/settings/cmsms-theme-settings.php:800
+msgid "Google Font"
+msgstr ""
+
+#: framework/admin/settings/cmsms-theme-settings.php:808
+msgid "Font Color"
+msgstr ""
+
+#: framework/admin/settings/cmsms-theme-settings.php:816
+msgid "Font Size"
+msgstr ""
+
+#: framework/admin/settings/cmsms-theme-settings.php:816
+#: framework/admin/settings/cmsms-theme-settings.php:824
+msgid "in pixels"
+msgstr ""
+
+#: framework/admin/settings/cmsms-theme-settings.php:824
+msgid "Line Height"
+msgstr ""
+
+#: framework/admin/settings/cmsms-theme-settings.php:838
+msgid "Font Weight"
+msgstr ""
+
+#: framework/admin/settings/cmsms-theme-settings.php:852
+msgid "Font Style"
+msgstr ""
+
+#: framework/admin/settings/cmsms-theme-settings.php:866
+msgid "Text Transform"
+msgstr ""
+
+#: framework/admin/settings/cmsms-theme-settings.php:880
+msgid "Text Decoration"
+msgstr ""
+
+#: framework/admin/settings/cmsms-theme-settings.php:892
+msgid "Add Sidebar"
+msgstr ""
+
+#: framework/admin/settings/cmsms-theme-settings.php:931
+#: framework/admin/settings/cmsms-theme-settings.php:941
+msgid "Font Family (for example: Roboto Slab)"
+msgstr ""
+
+#: framework/admin/settings/cmsms-theme-settings.php:932
+#: framework/admin/settings/cmsms-theme-settings.php:941
+msgid "Font Style (for example: Roboto+Slab:100,300,400,700)"
+msgstr ""
+
+#: framework/admin/settings/cmsms-theme-settings.php:941
+msgid "Add Font"
+msgstr ""
+
+#: framework/admin/settings/cmsms-theme-settings.php:958
+msgid "Icon Link"
+msgstr ""
+
+#: framework/admin/settings/cmsms-theme-settings.php:962
+msgid "Icon Title"
+msgstr ""
+
+#: framework/admin/settings/cmsms-theme-settings.php:1020
+msgid "Expecting a Numeric value!"
+msgstr ""
+
+#: framework/admin/settings/cmsms-theme-settings.php:1026
+#: framework/admin/settings/cmsms-theme-settings.php:1343
+msgid "Expecting a Numeric value! Please fix."
+msgstr ""
+
+#: framework/admin/settings/cmsms-theme-settings.php:1036
+msgid "Expecting comma separated numeric values"
+msgstr ""
+
+#: framework/admin/settings/cmsms-theme-settings.php:1045
+msgid "Expecting comma separated numeric values! Please fix."
+msgstr ""
+
+#: framework/admin/settings/cmsms-theme-settings.php:1067
+msgid "Invalid email! Please re-enter!"
+msgstr ""
+
+#: framework/admin/settings/cmsms-theme-settings.php:1069
+msgid "This setting field cannot be empty! Please enter a valid email address."
+msgstr ""
+
+#: framework/admin/settings/cmsms-theme-settings.php:1076
+msgid "Please enter a valid email address."
+msgstr ""
+
+#: framework/admin/settings/cmsms-theme-settings.php:1337
+msgid "Number!"
+msgstr ""
+
+#: framework/admin/settings/cmsms-theme-settings.php:1498
+msgid "Single"
+msgstr ""
+
+#: framework/admin/settings/inc/cmsms-helper-functions.php:110
+msgid "Custom Fonts"
+msgstr ""
+
+#: framework/class/class-tgm-plugin-activation.php:334
+msgid "Install Required Plugins"
+msgstr ""
+
+#: framework/class/class-tgm-plugin-activation.php:335
+msgid "Install Plugins"
+msgstr ""
+
+#: framework/class/class-tgm-plugin-activation.php:337
+#, php-format
+msgid "Installing Plugin: %s"
+msgstr ""
+
+#: framework/class/class-tgm-plugin-activation.php:339
+#, php-format
+msgid "Updating Plugin: %s"
+msgstr ""
+
+#: framework/class/class-tgm-plugin-activation.php:340
+msgid "Something went wrong with the plugin API."
+msgstr ""
+
+#: framework/class/class-tgm-plugin-activation.php:343
+#, php-format
+msgid "This theme requires the following plugin: %1$s."
+msgid_plural "This theme requires the following plugins: %1$s."
+msgstr[0] ""
+msgstr[1] ""
+
+#: framework/class/class-tgm-plugin-activation.php:349
+#, php-format
+msgid "This theme recommends the following plugin: %1$s."
+msgid_plural "This theme recommends the following plugins: %1$s."
+msgstr[0] ""
+msgstr[1] ""
+
+#: framework/class/class-tgm-plugin-activation.php:355
+#, php-format
+msgid ""
+"The following plugin needs to be updated to its latest version to ensure "
+"maximum compatibility with this theme: %1$s."
+msgid_plural ""
+"The following plugins need to be updated to their latest version to ensure "
+"maximum compatibility with this theme: %1$s."
+msgstr[0] ""
+msgstr[1] ""
+
+#: framework/class/class-tgm-plugin-activation.php:361
+#, php-format
+msgid "There is an update available for: %1$s."
+msgid_plural "There are updates available for the following plugins: %1$s."
+msgstr[0] ""
+msgstr[1] ""
+
+#: framework/class/class-tgm-plugin-activation.php:367
+#, php-format
+msgid "The following required plugin is currently inactive: %1$s."
+msgid_plural "The following required plugins are currently inactive: %1$s."
+msgstr[0] ""
+msgstr[1] ""
+
+#: framework/class/class-tgm-plugin-activation.php:373
+#, php-format
+msgid "The following recommended plugin is currently inactive: %1$s."
+msgid_plural "The following recommended plugins are currently inactive: %1$s."
+msgstr[0] ""
+msgstr[1] ""
+
+#: framework/class/class-tgm-plugin-activation.php:378
+msgid "Begin installing plugin"
+msgid_plural "Begin installing plugins"
+msgstr[0] ""
+msgstr[1] ""
+
+#: framework/class/class-tgm-plugin-activation.php:383
+msgid "Begin updating plugin"
+msgid_plural "Begin updating plugins"
+msgstr[0] ""
+msgstr[1] ""
+
+#: framework/class/class-tgm-plugin-activation.php:388
+msgid "Begin activating plugin"
+msgid_plural "Begin activating plugins"
+msgstr[0] ""
+msgstr[1] ""
+
+#: framework/class/class-tgm-plugin-activation.php:392
+msgid "Return to Required Plugins Installer"
+msgstr ""
+
+#: framework/class/class-tgm-plugin-activation.php:393
+#: framework/class/class-tgm-plugin-activation.php:834
+#: framework/class/class-tgm-plugin-activation.php:2544
+#: framework/class/class-tgm-plugin-activation.php:3591
+msgid "Return to the Dashboard"
+msgstr ""
+
+#: framework/class/class-tgm-plugin-activation.php:394
+#: framework/class/class-tgm-plugin-activation.php:3170
+msgid "Plugin activated successfully."
+msgstr ""
+
+#: framework/class/class-tgm-plugin-activation.php:395
+#: framework/class/class-tgm-plugin-activation.php:2963
+msgid "The following plugin was activated successfully:"
+msgid_plural "The following plugins were activated successfully:"
+msgstr[0] ""
+msgstr[1] ""
+
+#: framework/class/class-tgm-plugin-activation.php:397
+#, php-format
+msgid "No action taken. Plugin %1$s was already active."
+msgstr ""
+
+#: framework/class/class-tgm-plugin-activation.php:399
+#, php-format
+msgid ""
+"Plugin not activated. A higher version of %s is needed for this theme. "
+"Please update the plugin."
+msgstr ""
+
+#: framework/class/class-tgm-plugin-activation.php:401
+#, php-format
+msgid "All plugins installed and activated successfully. %1$s"
+msgstr ""
+
+#: framework/class/class-tgm-plugin-activation.php:402
+msgid "Dismiss this notice"
+msgstr ""
+
+#: framework/class/class-tgm-plugin-activation.php:403
+msgid ""
+"There are one or more required or recommended plugins to install, update or "
+"activate."
+msgstr ""
+
+#: framework/class/class-tgm-plugin-activation.php:404
+msgid "Please contact the administrator of this site for help."
+msgstr ""
+
+#: framework/class/class-tgm-plugin-activation.php:529
+msgid "This plugin needs to be updated to be compatible with your theme."
+msgstr ""
+
+#: framework/class/class-tgm-plugin-activation.php:530
+msgid "Update Required"
+msgstr ""
+
+#: framework/class/class-tgm-plugin-activation.php:941
+msgid ""
+"The remote plugin package does not contain a folder with the desired slug "
+"and renaming did not work."
+msgstr ""
+
+#: framework/class/class-tgm-plugin-activation.php:941
+#: framework/class/class-tgm-plugin-activation.php:944
+msgid ""
+"Please contact the plugin provider and ask them to package their plugin "
+"according to the WordPress guidelines."
+msgstr ""
+
+#: framework/class/class-tgm-plugin-activation.php:944
+msgid ""
+"The remote plugin package consists of more than one file, but the files are "
+"not packaged in a folder."
+msgstr ""
+
+#: framework/class/class-tgm-plugin-activation.php:1131
+#: framework/class/class-tgm-plugin-activation.php:2959
+#: tribe-events/pro/widgets/modules/single-event.php:111
+msgid "and"
+msgstr ""
+
+#: framework/class/class-tgm-plugin-activation.php:1993
+#, php-format
+msgid "TGMPA v%s"
+msgstr ""
+
+#: framework/class/class-tgm-plugin-activation.php:2287
+msgid "Recommended"
+msgstr ""
+
+#: framework/class/class-tgm-plugin-activation.php:2303
+msgid "WordPress Repository"
+msgstr ""
+
+#: framework/class/class-tgm-plugin-activation.php:2306
+msgid "External Source"
+msgstr ""
+
+#: framework/class/class-tgm-plugin-activation.php:2309
+msgid "Pre-Packaged"
+msgstr ""
+
+#: framework/class/class-tgm-plugin-activation.php:2326
+msgid "Not Installed"
+msgstr ""
+
+#: framework/class/class-tgm-plugin-activation.php:2330
+msgid "Installed But Not Activated"
+msgstr ""
+
+#: framework/class/class-tgm-plugin-activation.php:2332
+msgid "Active"
+msgstr ""
+
+#: framework/class/class-tgm-plugin-activation.php:2338
+msgid "Required Update not Available"
+msgstr ""
+
+#: framework/class/class-tgm-plugin-activation.php:2341
+msgid "Requires Update"
+msgstr ""
+
+#: framework/class/class-tgm-plugin-activation.php:2344
+msgid "Update recommended"
+msgstr ""
+
+#: framework/class/class-tgm-plugin-activation.php:2353
+#, php-format
+msgid "%1$s, %2$s"
+msgstr ""
+
+#: framework/class/class-tgm-plugin-activation.php:2399
+#, php-format
+msgid "All <span class=\"count\">(%s)</span>"
+msgid_plural "All <span class=\"count\">(%s)</span>"
+msgstr[0] ""
+msgstr[1] ""
+
+#: framework/class/class-tgm-plugin-activation.php:2403
+#, php-format
+msgid "To Install <span class=\"count\">(%s)</span>"
+msgid_plural "To Install <span class=\"count\">(%s)</span>"
+msgstr[0] ""
+msgstr[1] ""
+
+#: framework/class/class-tgm-plugin-activation.php:2407
+#, php-format
+msgid "Update Available <span class=\"count\">(%s)</span>"
+msgid_plural "Update Available <span class=\"count\">(%s)</span>"
+msgstr[0] ""
+msgstr[1] ""
+
+#: framework/class/class-tgm-plugin-activation.php:2411
+#, php-format
+msgid "To Activate <span class=\"count\">(%s)</span>"
+msgid_plural "To Activate <span class=\"count\">(%s)</span>"
+msgstr[0] ""
+msgstr[1] ""
+
+#: framework/class/class-tgm-plugin-activation.php:2493
+msgid "unknown"
+msgstr ""
+
+#: framework/class/class-tgm-plugin-activation.php:2501
+msgid "Installed version:"
+msgstr ""
+
+#: framework/class/class-tgm-plugin-activation.php:2509
+msgid "Minimum required version:"
+msgstr ""
+
+#: framework/class/class-tgm-plugin-activation.php:2521
+msgid "Available version:"
+msgstr ""
+
+#: framework/class/class-tgm-plugin-activation.php:2544
+msgid "No plugins to install, update or activate."
+msgstr ""
+
+#: framework/class/class-tgm-plugin-activation.php:2558
+msgid "Plugin"
+msgstr ""
+
+#: framework/class/class-tgm-plugin-activation.php:2559
+msgid "Source"
+msgstr ""
+
+#: framework/class/class-tgm-plugin-activation.php:2560
+msgid "Type"
+msgstr ""
+
+#: framework/class/class-tgm-plugin-activation.php:2564
+msgid "Version"
+msgstr ""
+
+#: framework/class/class-tgm-plugin-activation.php:2565
+msgid "Status"
+msgstr ""
+
+#: framework/class/class-tgm-plugin-activation.php:2614
+#, php-format
+msgid "Install %2$s"
+msgstr ""
+
+#: framework/class/class-tgm-plugin-activation.php:2619
+#, php-format
+msgid "Update %2$s"
+msgstr ""
+
+#: framework/class/class-tgm-plugin-activation.php:2625
+#, php-format
+msgid "Activate %2$s"
+msgstr ""
+
+#: framework/class/class-tgm-plugin-activation.php:2695
+msgid "Upgrade message from the plugin author:"
+msgstr ""
+
+#: framework/class/class-tgm-plugin-activation.php:2728
+msgid "Install"
+msgstr ""
+
+#: framework/class/class-tgm-plugin-activation.php:2734
+msgid "Update"
+msgstr ""
+
+#: framework/class/class-tgm-plugin-activation.php:2737
+msgid "Activate"
+msgstr ""
+
+#: framework/class/class-tgm-plugin-activation.php:2768
+msgid "No plugins were selected to be installed. No action taken."
+msgstr ""
+
+#: framework/class/class-tgm-plugin-activation.php:2770
+msgid "No plugins were selected to be updated. No action taken."
+msgstr ""
+
+#: framework/class/class-tgm-plugin-activation.php:2811
+msgid "No plugins are available to be installed at this time."
+msgstr ""
+
+#: framework/class/class-tgm-plugin-activation.php:2813
+msgid "No plugins are available to be updated at this time."
+msgstr ""
+
+#: framework/class/class-tgm-plugin-activation.php:2919
+msgid "No plugins were selected to be activated. No action taken."
+msgstr ""
+
+#: framework/class/class-tgm-plugin-activation.php:2945
+msgid "No plugins are available to be activated at this time."
+msgstr ""
+
+#: framework/class/class-tgm-plugin-activation.php:3169
+msgid "Plugin activation failed."
+msgstr ""
+
+#: framework/class/class-tgm-plugin-activation.php:3509
+#, php-format
+msgid "Updating Plugin %1$s (%2$d/%3$d)"
+msgstr ""
+
+#: framework/class/class-tgm-plugin-activation.php:3512
+#, php-format
+msgid "An error occurred while installing %1$s: <strong>%2$s</strong>."
+msgstr ""
+
+#: framework/class/class-tgm-plugin-activation.php:3514
+#, php-format
+msgid "The installation of %1$s failed."
+msgstr ""
+
+#: framework/class/class-tgm-plugin-activation.php:3518
+msgid ""
+"The installation and activation process is starting. This process may take a "
+"while on some hosts, so please be patient."
+msgstr ""
+
+#: framework/class/class-tgm-plugin-activation.php:3520
+#, php-format
+msgid "%1$s installed and activated successfully."
+msgstr ""
+
+#: framework/class/class-tgm-plugin-activation.php:3521
+msgid "All installations and activations have been completed."
+msgstr ""
+
+#: framework/class/class-tgm-plugin-activation.php:3523
+#, php-format
+msgid "Installing and Activating Plugin %1$s (%2$d/%3$d)"
+msgstr ""
+
+#: framework/class/class-tgm-plugin-activation.php:3526
+msgid ""
+"The installation process is starting. This process may take a while on some "
+"hosts, so please be patient."
+msgstr ""
+
+#: framework/class/class-tgm-plugin-activation.php:3528
+#, php-format
+msgid "%1$s installed successfully."
+msgstr ""
+
+#: framework/class/class-tgm-plugin-activation.php:3529
+msgid "All installations have been completed."
+msgstr ""
+
+#: framework/class/class-tgm-plugin-activation.php:3531
+#, php-format
+msgid "Installing Plugin %1$s (%2$d/%3$d)"
+msgstr ""
+
+#: framework/class/widgets.php:20
+msgid "Your contact information"
+msgstr ""
+
+#: framework/class/widgets.php:27 framework/class/widgets.php:33
+msgid "Contact Information"
+msgstr ""
+
+#: framework/class/widgets.php:88 framework/class/widgets.php:159
+msgid "Phone"
+msgstr ""
+
+#: framework/class/widgets.php:149
+msgid "State"
+msgstr ""
+
+#: framework/class/widgets.php:154
+msgid "Zip"
+msgstr ""
+
+#: framework/class/widgets.php:181
+msgid "Latest projects from your portfolio"
+msgstr ""
+
+#: framework/class/widgets.php:184 framework/class/widgets.php:190
+msgid "Latest Projects"
+msgstr ""
+
+#: framework/class/widgets.php:332 framework/class/widgets.php:527
+msgid "Show Only from Projects Type"
+msgstr ""
+
+#: framework/class/widgets.php:334 framework/class/widgets.php:529
+msgid "Show all projects"
+msgstr ""
+
+#: framework/class/widgets.php:352
+msgid "Enter the number of latest projects you'd like to display"
+msgstr ""
+
+#: framework/class/widgets.php:354 framework/class/widgets.php:549
+#: framework/class/widgets.php:980 framework/class/widgets.php:1078
+msgid "default is"
+msgstr ""
+
+#: framework/class/widgets.php:359 framework/class/widgets.php:554
+msgid "Autoplay"
+msgstr ""
+
+#: framework/class/widgets.php:374
+msgid "Popular projects from your portfolio"
+msgstr ""
+
+#: framework/class/widgets.php:377 framework/class/widgets.php:383
+msgid "Popular Projects"
+msgstr ""
+
+#: framework/class/widgets.php:547
+msgid "Enter the number of popular projects you'd like to display"
+msgstr ""
+
+#: framework/class/widgets.php:569
+msgid "Latest, popular posts & recent comments"
+msgstr ""
+
+#: framework/class/widgets.php:572
+msgid "Posts Tabs"
+msgstr ""
+
+#: framework/class/widgets.php:603 framework/class/widgets.php:621
+#: framework/function/template-functions.php:1157
+msgid "Latest"
+msgstr ""
+
+#: framework/class/widgets.php:609
+#: framework/function/template-functions.php:1142
+msgid "Popular"
+msgstr ""
+
+#: framework/class/widgets.php:722 framework/class/widgets.php:728
+#: framework/class/widgets.php:737 framework/class/widgets.php:746
+#: framework/class/widgets.php:835 framework/class/widgets.php:841
+#: framework/class/widgets.php:850 framework/class/widgets.php:859
+#: framework/class/widgets.php:910 framework/class/widgets.php:1033
+msgid "ago"
+msgstr ""
+
+#: framework/class/widgets.php:908 framework/function/single-comment.php:31
+msgid "on"
+msgstr ""
+
+#: framework/class/widgets.php:967
+msgid "Latest Posts"
+msgstr ""
+
+#: framework/class/widgets.php:971
+msgid "Popular Posts"
+msgstr ""
+
+#: framework/class/widgets.php:975
+msgid "Recent Comments"
+msgstr ""
+
+#: framework/class/widgets.php:978
+msgid ""
+"Enter the number of recent comments, popular and latest posts you'd like to "
+"display"
+msgstr ""
+
+#: framework/class/widgets.php:996
+msgid "Your Twitter account latest tweets"
+msgstr ""
+
+#: framework/class/widgets.php:1040
+msgid "Please add your Twitter API keys"
+msgstr ""
+
+#: framework/class/widgets.php:1040
+msgid "read more how"
+msgstr ""
+
+#: framework/class/widgets.php:1071
+msgid "Twitter Username"
+msgstr ""
+
+#: framework/class/widgets.php:1076
+msgid "Enter the number of latest tweets you'd like to display"
+msgstr ""
+
+#: framework/class/widgets.php:1095
+msgid "PayPal Donation Button"
+msgstr ""
+
+#: framework/class/widgets.php:1127 framework/class/widgets.php:1148
+msgid "Donate"
+msgstr ""
+
+#: framework/class/widgets.php:1177
+msgid "Title:"
+msgstr ""
+
+#: framework/class/widgets.php:1182
+msgid "Text:"
+msgstr ""
+
+#: framework/class/widgets.php:1187
+msgid "Purpose:"
+msgstr ""
+
+#: framework/class/widgets.php:1192
+msgid "Reference:"
+msgstr ""
+
+#: framework/class/widgets.php:1197
+msgid "Amount:"
+msgstr ""
+
+#: framework/class/widgets.php:1202
+msgid "Button Text:"
+msgstr ""
+
+#: framework/function/breadcrumbs.php:19
+msgid "Home"
+msgstr ""
+
+#: framework/function/breadcrumbs.php:90
+msgid "Search Results for"
+msgstr ""
+
+#: framework/function/breadcrumbs.php:115
+msgid "Galleries"
+msgstr ""
+
+#: framework/function/breadcrumbs.php:117
+msgid "Images"
+msgstr ""
+
+#: framework/function/breadcrumbs.php:119
+msgid "Videos"
+msgstr ""
+
+#: framework/function/breadcrumbs.php:121
+msgid "Audio"
+msgstr ""
+
+#: framework/function/breadcrumbs.php:128
+msgid "No Breadcrumbs"
+msgstr ""
+
+#: framework/function/single-comment.php:20
+msgid "Edit"
+msgstr ""
+
+#: framework/function/single-comment.php:27
+msgid "Reply"
+msgstr ""
+
+#: framework/function/single-comment.php:41
+msgid "Your comment is awaiting moderation."
+msgstr ""
+
+#: framework/function/template-functions-profile.php:85
+#: framework/function/template-functions-project.php:79
+msgid "Categories"
+msgstr ""
+
+#: framework/function/template-functions-project.php:168
+msgid "Date"
+msgstr ""
+
+#: framework/function/template-functions-project.php:196
+#: framework/function/template-functions-project.php:207
+msgid "Projects by"
+msgstr ""
+
+#: framework/function/template-functions-project.php:205
+msgid "Author"
+msgstr ""
+
+#: framework/function/template-functions-shortcodes.php:125 search.php:82
+msgid "In "
+msgstr ""
+
+#: framework/function/template-functions.php:113
+msgid "Default Logo Subtitle"
+msgstr ""
+
+#: framework/function/template-functions.php:471
+#, php-format
+msgid "1 search result for: %2$s"
+msgid_plural "%1$d search results for: %2$s"
+msgstr[0] ""
+msgstr[1] ""
+
+#: framework/function/template-functions.php:473
+#, php-format
+msgid "0 search results for: %s"
+msgstr ""
+
+#: framework/function/template-functions.php:478
+#, php-format
+msgid "Author: %1$s (%2$s %3$s)"
+msgstr ""
+
+#: framework/function/template-functions.php:480
+#, php-format
+msgid "Author: %s"
+msgstr ""
+
+#: framework/function/template-functions.php:950
+#, php-format
+msgid "Check out '%s' on %s website"
+msgstr ""
+
+#: framework/function/template-functions.php:951
+msgid "Pinterest"
+msgstr ""
+
+#: framework/function/template-functions.php:1116
+msgid "More posts"
+msgstr ""
+
+#: framework/function/template-functions.php:1118
+msgid "More pets"
+msgstr ""
+
+#: framework/function/template-functions.php:1127
+msgid "Related"
+msgstr ""
+
+#: framework/function/template-functions.php:1228
+msgid "No related posts found"
+msgstr ""
+
+#: framework/function/template-functions.php:1230
+msgid "No related projects found"
+msgstr ""
+
+#: framework/function/template-functions.php:1298
+msgid "No popular posts found"
+msgstr ""
+
+#: framework/function/template-functions.php:1300
+msgid "No popular projects found"
+msgstr ""
+
+#: framework/function/template-functions.php:1365
+msgid "No latest posts found"
+msgstr ""
+
+#: framework/function/template-functions.php:1367
+msgid "No latest projects found"
+msgstr ""
+
+#: framework/function/template-functions.php:1424
+msgid "Trackbacks and Pingbacks"
+msgstr ""
+
+#: framework/function/theme-functions.php:230
+#: framework/function/theme-functions.php:269
+msgid "Close"
+msgstr ""
+
+#: framework/function/theme-functions.php:231
+#: framework/function/theme-functions.php:270
+msgid "Enter Fullscreen (Shift+Enter)"
+msgstr ""
+
+#: framework/function/theme-functions.php:232
+#: framework/function/theme-functions.php:271
+msgid "Exit Fullscreen (Shift+Enter)"
+msgstr ""
+
+#: framework/function/theme-functions.php:233
+#: framework/function/theme-functions.php:272
+msgid "Slideshow"
+msgstr ""
+
+#: framework/function/theme-functions.php:234
+#: framework/function/theme-functions.php:273
+msgid "Next"
+msgstr ""
+
+#: framework/function/theme-functions.php:235
+#: framework/function/theme-functions.php:274
+msgid "Previous"
+msgstr ""
+
+#: framework/function/theme-functions.php:236
+#: framework/function/theme-functions.php:275
+msgid "An error occurred when trying to load photo."
+msgstr ""
+
+#: framework/function/theme-functions.php:237
+#: framework/function/theme-functions.php:276
+msgid "An error occurred when trying to load contents."
+msgstr ""
+
+#: framework/function/theme-functions.php:238
+#: framework/function/theme-functions.php:277
+msgid ""
+"The content your are attempting to view requires the <a href='{pluginspage}' "
+"target='_blank'>{type} plugin<\\/a>."
+msgstr ""
+
+#: framework/function/theme-functions.php:600
+msgid "Sidebar"
+msgstr ""
+
+#: framework/function/theme-functions.php:602
+msgid ""
+"Widgets in this area will be shown in all left and right sidebars till you "
+"don't use custom sidebar."
+msgstr ""
+
+#: framework/function/theme-functions.php:614
+msgid ""
+"Widgets in this area will be shown at the bottom of middle block below the "
+"content and middle sidebar, but above footer."
+msgstr ""
+
+#: framework/function/theme-functions.php:631
+msgid "Custom sidebar created with cmsmasters admin panel."
+msgstr ""
+
+#: framework/function/theme-functions.php:647
+msgid "Primary Navigation"
+msgstr ""
+
+#: framework/function/theme-functions.php:649
+msgid "Top Line Navigation"
+msgstr ""
+
+#: framework/post-type/blog/page/default/aside.php:60
+#: framework/post-type/blog/page/default/quote.php:62
+#: framework/post-type/blog/page/default/status.php:60
+#: framework/post-type/blog/page/masonry/aside.php:73
+#: framework/post-type/blog/page/masonry/quote.php:74
+#: framework/post-type/blog/page/masonry/status.php:72
+#: framework/post-type/blog/page/timeline/aside.php:61
+#: framework/post-type/blog/page/timeline/quote.php:63
+#: framework/post-type/blog/page/timeline/status.php:61
+#: framework/post-type/blog/post/fullwidth/aside.php:45
+#: framework/post-type/blog/post/fullwidth/quote.php:43
+#: framework/post-type/blog/post/fullwidth/status.php:45
+#: framework/post-type/blog/post/sidebar/aside.php:45
+#: framework/post-type/blog/post/sidebar/quote.php:43
+#: framework/post-type/blog/post/sidebar/status.php:45
+#: framework/post-type/posts-slider/blog/aside.php:56
+#: framework/post-type/posts-slider/blog/quote.php:57
+#: framework/post-type/posts-slider/blog/status.php:55
+msgid "There is no excerpt because this is a protected post."
+msgstr ""
+
+#: framework/post-type/blog/page/default/link.php:33
+#: framework/post-type/blog/page/masonry/link.php:33
+#: framework/post-type/blog/page/timeline/link.php:33
+#: framework/post-type/blog/post/fullwidth/link.php:21
+#: framework/post-type/blog/post/sidebar/link.php:21
+#: framework/post-type/posts-slider/blog/link.php:31
+msgid "Enter link text"
+msgstr ""
+
+#: framework/post-type/portfolio/post/gallery.php:214
+#: framework/post-type/portfolio/post/standard.php:192
+#: framework/post-type/portfolio/post/video.php:187
+msgid "Like this project?"
+msgstr ""
+
+#: framework/post-type/profile/post/standard.php:130
+msgid "Socials"
+msgstr ""
+
+#: functions.php:140 functions.php:157
+msgid "none"
+msgstr ""
+
+#: functions.php:141
+msgid "uppercase"
+msgstr ""
+
+#: functions.php:142
+msgid "lowercase"
+msgstr ""
+
+#: functions.php:143
+msgid "capitalize"
+msgstr ""
+
+#: functions.php:158
+msgid "underline"
+msgstr ""
+
+#: functions.php:159
+msgid "overline"
+msgstr ""
+
+#: functions.php:160
+msgid "line-through"
+msgstr ""
+
+#: functions.php:174
+msgid "Custom 1"
+msgstr ""
+
+#: functions.php:175
+msgid "Custom 2"
+msgstr ""
+
+#: functions.php:176
+msgid "Custom 3"
+msgstr ""
+
+#: functions.php:238
+msgid "Square"
+msgstr ""
+
+#: functions.php:244
+msgid "Masonry Blog"
+msgstr ""
+
+#: functions.php:255
+msgid "Masonry Project"
+msgstr ""
+
+#: functions.php:261
+msgid "Featured"
+msgstr ""
+
+#: functions.php:266
+msgid "Masonry"
+msgstr ""
+
+#: functions.php:272
+msgid "Full"
+msgstr ""
+
+#: functions.php:278
+msgid "Project Full"
+msgstr ""
+
+#: functions.php:283
+msgid "Masonry Full"
+msgstr ""
+
+#: functions.php:300
+msgid "Header Top"
+msgstr ""
+
+#: functions.php:301
+msgid "Header Bottom"
+msgstr ""
+
+#: image.php:26
+msgid "Edit Media"
+msgstr ""
+
+#: image.php:28
+msgid "Published"
+msgstr ""
+
+#: image.php:28
+msgid "at"
+msgstr ""
+
+#: image.php:28
+msgid "in"
+msgstr ""
+
+#: image.php:38
+msgid "&larr; Previous"
+msgstr ""
+
+#: image.php:39
+msgid "Next &rarr;"
+msgstr ""
+
+#: search.php:99
+msgid "Tags "
+msgstr ""
+
+#: searchform.php:16
+msgid "enter keywords"
+msgstr ""
+
+#: single-profile.php:39
+msgid "Share this profile?"
+msgstr ""
+
+#: single-project.php:45 single.php:70
+msgid "About author"
+msgstr ""
+
+#: single.php:65
+msgid "Share this post?"
+msgstr ""
+
+#: tribe-events/day/single-event.php:72 tribe-events/list/single-event.php:76
+#: tribe-events/pro/map/single-event.php:81
+msgid "Find out more"
+msgstr ""
+
+#: tribe-events/modules/bar.php:30 tribe-events/modules/bar.php:45
+#, php-format
+msgid "Find %s"
+msgstr ""
+
+#: tribe-events/modules/bar.php:56
+msgid "Event Views Navigation"
+msgstr ""
+
+#: tribe-events/modules/bar.php:57
+msgid "View As"
+msgstr ""
+
+#: tribe-events/modules/meta/details.php:34
+msgid "Details"
+msgstr ""
+
+#: tribe-events/modules/meta/details.php:44
+#: tribe-events/modules/meta/details.php:75
+msgid "Start:"
+msgstr ""
+
+#: tribe-events/modules/meta/details.php:51
+#: tribe-events/modules/meta/details.php:81
+msgid "End:"
+msgstr ""
+
+#: tribe-events/modules/meta/details.php:63
+#: tribe-events/modules/meta/details.php:93
+msgid "Date:"
+msgstr ""
+
+#: tribe-events/modules/meta/details.php:99
+msgid "Time:"
+msgstr ""
+
+#: tribe-events/modules/meta/details.php:118
+msgid "Cost:"
+msgstr ""
+
+#: tribe-events/modules/meta/details.php:136
+#: tribe-events/modules/meta/details.php:140
+#, php-format
+msgid "%s Tags:"
+msgstr ""
+
+#: tribe-events/modules/meta/details.php:150
+#: tribe-events/modules/meta/organizer.php:65
+#: tribe-events/modules/meta/venue.php:57
+msgid "Website:"
+msgstr ""
+
+#: tribe-events/modules/meta/organizer.php:37
+msgid "Organizer Name:"
+msgstr ""
+
+#: tribe-events/modules/meta/organizer.php:47
+#: tribe-events/modules/meta/venue.php:50
+msgid "Phone:"
+msgstr ""
+
+#: tribe-events/modules/meta/organizer.php:56
+msgid "Email:"
+msgstr ""
+
+#: tribe-events/modules/meta/venue.php:31
+msgid "Venue Name:"
+msgstr ""
+
+#: tribe-events/modules/meta/venue.php:37
+msgid "Address:"
+msgstr ""
+
+#: tribe-events/pro/related-events.php:29
+#, php-format
+msgid "Related %s"
+msgstr ""
+
+#: tribe-events/pro/single-organizer.php:54
+#: tribe-events/pro/single-venue.php:79
+#, php-format
+msgid "Back to %s"
+msgstr ""
+
+#: tribe-events/pro/widgets/list-widget.php:64
+#: tribe-events/widgets/list-widget.php:88
+msgid "View More&hellip;"
+msgstr ""
+
+#: tribe-events/pro/widgets/list-widget.php:73
+#: tribe-events/widgets/list-widget.php:95
+#, php-format
+msgid "There are no upcoming %s at this time."
+msgstr ""
+
+#: tribe-events/pro/widgets/venue-widget.php:37
+#, php-format
+msgid "No upcoming %s."
+msgstr ""
+
+#: tribe-events/pro/widgets/venue-widget.php:72
+#, php-format
+msgid "View all %s at this %s"
+msgstr ""
+
+#: tribe-events/single-event.php:53
+#, php-format
+msgid "All %s"
+msgstr ""
+
+#: woocommerce/checkout/form-shipping.php:29
+msgid "Ship to a different address?"
+msgstr ""
+
+#: woocommerce/checkout/form-shipping.php:59
+msgid "Additional information"
+msgstr ""
+
+#: woocommerce/cmsms-woo-functions.php:55
+#: woocommerce/cmsms-woo-functions.php:56
+msgid "Add to Cart"
+msgstr ""
+
+#: woocommerce/cmsms-woo-functions.php:60
+msgid "Show Details"
+msgstr ""
+
+#: woocommerce/cmsms-woo-functions.php:84
+#, php-format
+msgid "Rated %s out of 5"
+msgstr ""
+
+#: woocommerce/cmsms-woo-functions.php:101
+msgid "out of 5"
+msgstr ""
+
+#: woocommerce/single-product-reviews.php:40
+#, php-format
+msgid "%1$s review for %2$s"
+msgid_plural "%1$s reviews for %2$s"
+msgstr[0] ""
+msgstr[1] ""
+
+#: woocommerce/single-product-reviews.php:43
+msgid "Reviews"
+msgstr ""
+
+#: woocommerce/single-product-reviews.php:71
+msgid "There are no reviews yet."
+msgstr ""
+
+#: woocommerce/single-product-reviews.php:82
+msgid "Add a review"
+msgstr ""
+
+#: woocommerce/single-product-reviews.php:82
+#, php-format
+msgid "Be the first to review &ldquo;%s&rdquo;"
+msgstr ""
+
+#: woocommerce/single-product-reviews.php:84
+#, php-format
+msgid "Leave a Reply to %s"
+msgstr ""
+
+#: woocommerce/single-product-reviews.php:127
+#, php-format
+msgid "You must be %1$slogged in%2$s to post a review."
+msgstr ""
+
+#: woocommerce/single-product-reviews.php:131
+msgid "Your Rating"
+msgstr ""
+
+#: woocommerce/single-product-reviews.php:132
+msgid "Rate&hellip;"
+msgstr ""
+
+#: woocommerce/single-product-reviews.php:133
+msgid "Perfect"
+msgstr ""
+
+#: woocommerce/single-product-reviews.php:134
+msgid "Good"
+msgstr ""
+
+#: woocommerce/single-product-reviews.php:135
+msgid "Average"
+msgstr ""
+
+#: woocommerce/single-product-reviews.php:136
+msgid "Not that bad"
+msgstr ""
+
+#: woocommerce/single-product-reviews.php:137
+msgid "Very Poor"
+msgstr ""
+
+#: woocommerce/single-product-reviews.php:141
+msgid "Your Review"
+msgstr ""
+
+#: woocommerce/single-product-reviews.php:148
+msgid ""
+"Only logged in customers who have purchased this product may leave a review."
+msgstr ""
+
+#: woocommerce/single-product/meta.php:34
+msgid "SKU:"
+msgstr ""
+
+#: woocommerce/single-product/meta.php:38
+msgid "N/A"
+msgstr ""
+
+#: woocommerce/single-product/meta.php:44
+msgid "Category:"
+msgid_plural "Categories:"
+msgstr[0] ""
+msgstr[1] ""
+
+#: woocommerce/single-product/meta.php:46
+msgid "Tag:"
+msgid_plural "Tags:"
+msgstr[0] ""
+msgstr[1] ""
+
+#: woocommerce/single-product/product-image.php:79
+msgid "Awaiting product image"
+msgstr ""
+
+#: woocommerce/single-product/review.php:45
+msgid "verified owner"
+msgstr ""
+
+#: woocommerce/single-product/review.php:53
+msgid "Your comment is awaiting approval"
+msgstr ""

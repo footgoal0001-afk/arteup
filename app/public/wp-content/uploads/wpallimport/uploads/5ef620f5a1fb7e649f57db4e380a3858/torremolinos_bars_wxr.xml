@@ -1,0 +1,198 @@
+<?xml version="1.0" encoding="UTF-8" ?>
+<!-- Generated for import into WordPress -->
+<rss version="2.0"
+    xmlns:excerpt="http://wordpress.org/export/1.2/excerpt/"
+    xmlns:content="http://purl.org/rss/1.0/modules/content/"
+    xmlns:wfw="http://wellformedweb.org/CommentAPI/"
+    xmlns:dc="http://purl.org/dc/elements/1.1/"
+    xmlns:wp="http://wordpress.org/export/1.2/"
+>
+<channel>
+    <title>Torremolinos Bars</title>
+    <link>https://example.com</link>
+    <description>Import of bars from Google Maps</description>
+    <pubDate>Tue, 12 Aug 2025 09:26:38 +0000</pubDate>
+    <language>ru-RU</language>
+    <wp:wxr_version>1.2</wp:wxr_version>
+    <wp:base_site_url>https://example.com</wp:base_site_url>
+    <wp:base_blog_url>https://example.com</wp:base_blog_url>
+
+    <wp:category>
+        <wp:term_id>1001</wp:term_id>
+        <wp:category_nicename>torremolinos-bars</wp:category_nicename>
+        <wp:cat_name><![CDATA[Торремолинос · бары]]></wp:cat_name>
+    </wp:category>
+
+    <item>
+        <title>Bar Taperia Golden</title>
+        <link>https://example.com/bar-taperia-golden/</link>
+        <pubDate>Tue, 12 Aug 2025 09:26:38 +0000</pubDate>
+        <dc:creator><![CDATA[importer]]></dc:creator>
+        <guid isPermaLink="false">https://example.com/?p=5000</guid>
+        <description></description>
+        <content:encoded><![CDATA[<h3>Bar Taperia Golden</h3><p><strong>Адрес:</strong> C. Pez Dorado, 33, local 1, Torremolinos, Málaga</p><p><strong>Категория:</strong> Bar de tapas</p><p><strong>Цена:</strong> 1–10 € · <strong>Рейтинг:</strong> 4.7 (62)</p><p><strong>Часы:</strong> Abierto · Cierra a las 16:00 · Próxima apertura: 19:00</p><p><strong>Сервисы:</strong> Comer allí · Para llevar · No hay entrega a domicilio</p><p><a href='https://maps.google.com/?q=Bar+Taperia+Golden+C.+Pez+Dorado%2C+33+Torremolinos'>Открыть на карте</a></p><hr/><p>Небольшой бар тапас в Торремолиносе. Средний чек: 1–10 €. Сервис: поесть на месте, еда на вынос, доставки нет. Адрес: C. Pez Dorado, 33, local 1.</p><p>Bar de tapas en Torremolinos. Precio medio 1–10 €. Servicios: comer allí, para llevar, sin entrega a domicilio. Dirección: C. Pez Dorado, 33, local 1.</p>]]></content:encoded>
+        <excerpt:encoded><![CDATA[]]></excerpt:encoded>
+        <wp:post_id>5000</wp:post_id>
+        <wp:post_date>2025-08-12 09:26:38</wp:post_date>
+        <wp:post_date_gmt>2025-08-12 09:26:38</wp:post_date_gmt>
+        <wp:comment_status>closed</wp:comment_status>
+        <wp:ping_status>closed</wp:ping_status>
+        <wp:post_name>bar-taperia-golden</wp:post_name>
+        <wp:status>publish</wp:status>
+        <wp:post_parent>0</wp:post_parent>
+        <wp:menu_order>0</wp:menu_order>
+        <wp:post_type>post</wp:post_type>
+        <wp:post_password></wp:post_password>
+        <wp:is_sticky>0</wp:is_sticky>
+
+        <category domain="category" nicename="torremolinos-bars"><![CDATA[Торремолинос · бары]]></category>
+        <category domain="post_tag" nicename="torremolinos"><![CDATA[Torremolinos]]></category>
+        <category domain="post_tag" nicename="bar"><![CDATA[bar]]></category>
+
+        <wp:postmeta>
+            <wp:meta_key>_address</wp:meta_key>
+            <wp:meta_value><![CDATA[C. Pez Dorado, 33, local 1, Torremolinos, Málaga]]></wp:meta_value>
+        </wp:postmeta>
+        <wp:postmeta>
+            <wp:meta_key>_price_range</wp:meta_key>
+            <wp:meta_value><![CDATA[1–10 €]]></wp:meta_value>
+        </wp:postmeta>
+        <wp:postmeta>
+            <wp:meta_key>_rating_snapshot</wp:meta_key>
+            <wp:meta_value><![CDATA[4.7 (62)]]></wp:meta_value>
+        </wp:postmeta>
+        <wp:postmeta><wp:meta_key>_hours</wp:meta_key><wp:meta_value><![CDATA[Abierto · Cierra a las 16:00 · Próxima apertura: 19:00]]></wp:meta_value></wp:postmeta>
+        <wp:postmeta><wp:meta_key>_services</wp:meta_key><wp:meta_value><![CDATA[Comer allí · Para llevar · No hay entrega a domicilio]]></wp:meta_value></wp:postmeta>
+        <wp:postmeta><wp:meta_key>_map_link</wp:meta_key><wp:meta_value><![CDATA[https://maps.google.com/?q=Bar+Taperia+Golden+C.+Pez+Dorado%2C+33+Torremolinos]]></wp:meta_value></wp:postmeta>
+    </item>
+    
+    <item>
+        <title>Bar Miguel Diaz</title>
+        <link>https://example.com/bar-miguel-diaz/</link>
+        <pubDate>Tue, 12 Aug 2025 09:26:38 +0000</pubDate>
+        <dc:creator><![CDATA[importer]]></dc:creator>
+        <guid isPermaLink="false">https://example.com/?p=5001</guid>
+        <description></description>
+        <content:encoded><![CDATA[<h3>Bar Miguel Diaz</h3><p><strong>Адрес:</strong> C. Periodista Felipe Sánchez, 3, Torremolinos, Málaga</p><p><strong>Категория:</strong> Bar</p><p><strong>Цена:</strong> 1–10 € · <strong>Рейтинг:</strong> 4.6 (174)</p><p><strong>Часы:</strong> Abierto · Cierra a las 0:00</p><p><strong>Сервисы:</strong> Comer allí</p><p><a href='https://maps.google.com/?q=Bar+Miguel+Diaz+C.+Periodista+Felipe+S%C3%A1nchez%2C+3+Torremolinos'>Открыть на карте</a></p><hr/><p>Классический бар в Торремолиносе. Средний чек: 1–10 €. Открыто до полуночи. Адрес: C. Periodista Felipe Sánchez, 3.</p><p>Bar clásico en Torremolinos. Precio medio 1–10 €. Abierto hasta las 0:00. Dirección: C. Periodista Felipe Sánchez, 3.</p>]]></content:encoded>
+        <excerpt:encoded><![CDATA[]]></excerpt:encoded>
+        <wp:post_id>5001</wp:post_id>
+        <wp:post_date>2025-08-12 09:26:38</wp:post_date>
+        <wp:post_date_gmt>2025-08-12 09:26:38</wp:post_date_gmt>
+        <wp:comment_status>closed</wp:comment_status>
+        <wp:ping_status>closed</wp:ping_status>
+        <wp:post_name>bar-miguel-diaz</wp:post_name>
+        <wp:status>publish</wp:status>
+        <wp:post_parent>0</wp:post_parent>
+        <wp:menu_order>0</wp:menu_order>
+        <wp:post_type>post</wp:post_type>
+        <wp:post_password></wp:post_password>
+        <wp:is_sticky>0</wp:is_sticky>
+
+        <category domain="category" nicename="torremolinos-bars"><![CDATA[Торремолинос · бары]]></category>
+        <category domain="post_tag" nicename="torremolinos"><![CDATA[Torremolinos]]></category>
+        <category domain="post_tag" nicename="bar"><![CDATA[bar]]></category>
+
+        <wp:postmeta>
+            <wp:meta_key>_address</wp:meta_key>
+            <wp:meta_value><![CDATA[C. Periodista Felipe Sánchez, 3, Torremolinos, Málaga]]></wp:meta_value>
+        </wp:postmeta>
+        <wp:postmeta>
+            <wp:meta_key>_price_range</wp:meta_key>
+            <wp:meta_value><![CDATA[1–10 €]]></wp:meta_value>
+        </wp:postmeta>
+        <wp:postmeta>
+            <wp:meta_key>_rating_snapshot</wp:meta_key>
+            <wp:meta_value><![CDATA[4.6 (174)]]></wp:meta_value>
+        </wp:postmeta>
+        <wp:postmeta><wp:meta_key>_hours</wp:meta_key><wp:meta_value><![CDATA[Abierto · Cierra a las 0:00]]></wp:meta_value></wp:postmeta>
+        <wp:postmeta><wp:meta_key>_services</wp:meta_key><wp:meta_value><![CDATA[Comer allí]]></wp:meta_value></wp:postmeta>
+        <wp:postmeta><wp:meta_key>_map_link</wp:meta_key><wp:meta_value><![CDATA[https://maps.google.com/?q=Bar+Miguel+Diaz+C.+Periodista+Felipe+S%C3%A1nchez%2C+3+Torremolinos]]></wp:meta_value></wp:postmeta>
+    </item>
+    
+    <item>
+        <title>El Mico Bar</title>
+        <link>https://example.com/el-mico-bar/</link>
+        <pubDate>Tue, 12 Aug 2025 09:26:38 +0000</pubDate>
+        <dc:creator><![CDATA[importer]]></dc:creator>
+        <guid isPermaLink="false">https://example.com/?p=5002</guid>
+        <description></description>
+        <content:encoded><![CDATA[<h3>El Mico Bar</h3><p><strong>Адрес:</strong> C. Jaén, 2, Local 13, Torremolinos, Málaga</p><p><strong>Категория:</strong> Bar</p><p><strong>Цена:</strong> 10–20 € · <strong>Рейтинг:</strong> 4.8 (208)</p><p><strong>Часы:</strong> Cerrado · Apertura: 17:00</p><p><strong>Сервисы:</strong> Para llevar · No hay entrega a domicilio</p><p><a href='https://maps.google.com/?q=El+Mico+Bar+C.+Ja%C3%A9n%2C+2%2C+Local+13+Torremolinos'>Открыть на карте</a></p><hr/><p>Уютный бар; хорош для вечера. Средний чек: 10–20 €. Открывается в 17:00. Адрес: C. Jaén, 2, Local 13.</p><p>Bar acogedor, ideal por la tarde. Precio medio 10–20 €. Abre a las 17:00. Dirección: C. Jaén, 2, Local 13.</p>]]></content:encoded>
+        <excerpt:encoded><![CDATA[]]></excerpt:encoded>
+        <wp:post_id>5002</wp:post_id>
+        <wp:post_date>2025-08-12 09:26:38</wp:post_date>
+        <wp:post_date_gmt>2025-08-12 09:26:38</wp:post_date_gmt>
+        <wp:comment_status>closed</wp:comment_status>
+        <wp:ping_status>closed</wp:ping_status>
+        <wp:post_name>el-mico-bar</wp:post_name>
+        <wp:status>publish</wp:status>
+        <wp:post_parent>0</wp:post_parent>
+        <wp:menu_order>0</wp:menu_order>
+        <wp:post_type>post</wp:post_type>
+        <wp:post_password></wp:post_password>
+        <wp:is_sticky>0</wp:is_sticky>
+
+        <category domain="category" nicename="torremolinos-bars"><![CDATA[Торремолинос · бары]]></category>
+        <category domain="post_tag" nicename="torremolinos"><![CDATA[Torremolinos]]></category>
+        <category domain="post_tag" nicename="bar"><![CDATA[bar]]></category>
+
+        <wp:postmeta>
+            <wp:meta_key>_address</wp:meta_key>
+            <wp:meta_value><![CDATA[C. Jaén, 2, Local 13, Torremolinos, Málaga]]></wp:meta_value>
+        </wp:postmeta>
+        <wp:postmeta>
+            <wp:meta_key>_price_range</wp:meta_key>
+            <wp:meta_value><![CDATA[10–20 €]]></wp:meta_value>
+        </wp:postmeta>
+        <wp:postmeta>
+            <wp:meta_key>_rating_snapshot</wp:meta_key>
+            <wp:meta_value><![CDATA[4.8 (208)]]></wp:meta_value>
+        </wp:postmeta>
+        <wp:postmeta><wp:meta_key>_hours</wp:meta_key><wp:meta_value><![CDATA[Cerrado · Apertura: 17:00]]></wp:meta_value></wp:postmeta>
+        <wp:postmeta><wp:meta_key>_services</wp:meta_key><wp:meta_value><![CDATA[Para llevar · No hay entrega a domicilio]]></wp:meta_value></wp:postmeta>
+        <wp:postmeta><wp:meta_key>_map_link</wp:meta_key><wp:meta_value><![CDATA[https://maps.google.com/?q=El+Mico+Bar+C.+Ja%C3%A9n%2C+2%2C+Local+13+Torremolinos]]></wp:meta_value></wp:postmeta>
+    </item>
+    
+    <item>
+        <title>Bar Populair</title>
+        <link>https://example.com/bar-populair/</link>
+        <pubDate>Tue, 12 Aug 2025 09:26:38 +0000</pubDate>
+        <dc:creator><![CDATA[importer]]></dc:creator>
+        <guid isPermaLink="false">https://example.com/?p=5003</guid>
+        <description></description>
+        <content:encoded><![CDATA[<h3>Bar Populair</h3><p><strong>Адрес:</strong> Torremolinos, Málaga</p><p><strong>Категория:</strong> Bar</p><p><strong>Цена:</strong> 1–10 € · <strong>Рейтинг:</strong> 4.6 (97)</p><p><a href='https://maps.google.com/?q=Bar+Populair+Torremolinos'>Открыть на карте</a></p><hr/><p>Бар в Торремолиносе с доступными ценами (1–10 €). Подробный адрес не указан на скрине.</p><p>Bar en Torremolinos con precios económicos (1–10 €). La dirección exacta no aparece en la captura.</p>]]></content:encoded>
+        <excerpt:encoded><![CDATA[]]></excerpt:encoded>
+        <wp:post_id>5003</wp:post_id>
+        <wp:post_date>2025-08-12 09:26:38</wp:post_date>
+        <wp:post_date_gmt>2025-08-12 09:26:38</wp:post_date_gmt>
+        <wp:comment_status>closed</wp:comment_status>
+        <wp:ping_status>closed</wp:ping_status>
+        <wp:post_name>bar-populair</wp:post_name>
+        <wp:status>publish</wp:status>
+        <wp:post_parent>0</wp:post_parent>
+        <wp:menu_order>0</wp:menu_order>
+        <wp:post_type>post</wp:post_type>
+        <wp:post_password></wp:post_password>
+        <wp:is_sticky>0</wp:is_sticky>
+
+        <category domain="category" nicename="torremolinos-bars"><![CDATA[Торремолинос · бары]]></category>
+        <category domain="post_tag" nicename="torremolinos"><![CDATA[Torremolinos]]></category>
+        <category domain="post_tag" nicename="bar"><![CDATA[bar]]></category>
+
+        <wp:postmeta>
+            <wp:meta_key>_address</wp:meta_key>
+            <wp:meta_value><![CDATA[Torremolinos, Málaga]]></wp:meta_value>
+        </wp:postmeta>
+        <wp:postmeta>
+            <wp:meta_key>_price_range</wp:meta_key>
+            <wp:meta_value><![CDATA[1–10 €]]></wp:meta_value>
+        </wp:postmeta>
+        <wp:postmeta>
+            <wp:meta_key>_rating_snapshot</wp:meta_key>
+            <wp:meta_value><![CDATA[4.6 (97)]]></wp:meta_value>
+        </wp:postmeta>
+        
+        
+        <wp:postmeta><wp:meta_key>_map_link</wp:meta_key><wp:meta_value><![CDATA[https://maps.google.com/?q=Bar+Populair+Torremolinos]]></wp:meta_value></wp:postmeta>
+    </item>
+    </channel>
+</rss>

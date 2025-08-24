@@ -1,0 +1,522 @@
+# Copyright (C) 2022 gwangi
+# This file is distributed under the same license as the gwangi package.
+msgid ""
+msgstr ""
+"Project-Id-Version: gwangi\n"
+"MIME-Version: 1.0\n"
+"Content-Type: text/plain; charset=UTF-8\n"
+"Content-Transfer-Encoding: 8bit\n"
+"Language-Team: Themosaurus <support@themosaurus.com>\n"
+"X-Poedit-Basepath: ..\n"
+"X-Poedit-KeywordsList: __;_e;_ex:1,2c;_n:1,2;_n_noop:1,2;_nx:1,2,4c;_nx_noop:1,2,3c;_x:1,2c;esc_attr__;esc_attr_e;esc_attr_x:1,2c;esc_html__;esc_html_e;esc_html_x:1,2c\n"
+"X-Poedit-SearchPath-0: .\n"
+"X-Poedit-SearchPathExcluded-0: *.js\n"
+"X-Poedit-SourceCharset: UTF-8\n"
+"Plural-Forms: nplurals=2; plural=(n != 1);\n"
+
+#: ../attachment.php:32
+msgctxt "Used before full size attachment link."
+msgid "Full size"
+msgstr ""
+
+#: ../attachment.php:68, ../inc/template-functions.php:519, ../inc/template-functions.php:570
+msgid "Pages:"
+msgstr ""
+
+#: ../attachment.php:72, ../inc/template-functions.php:523, ../inc/template-functions.php:574
+msgid "Page"
+msgstr ""
+
+#. translators: %s: Name of current post
+#. translators: %s: Name of current post
+#. translators: %s: Name of current post
+#. translators: %s: Name of current post
+#: ../attachment.php:83, ../inc/template-functions.php:351, ../inc/template-functions.php:536, ../inc/template-functions.php:586
+msgid "Edit %s"
+msgstr ""
+
+#: ../attachment.php:95
+msgid "Previous Image"
+msgstr ""
+
+#: ../attachment.php:96
+msgid "Next Image"
+msgstr ""
+
+#. translators: 1: Comment number, 2: Post title
+#: ../comments.php:33
+msgctxt "comments title"
+msgid "One thought on &ldquo;%2$s&rdquo;"
+msgid_plural "%1$s thoughts on &ldquo;%2$s&rdquo;"
+msgstr[0] ""
+msgstr[1] ""
+
+#: ../comments.php:42, ../comments.php:64
+msgid "Comment navigation"
+msgstr ""
+
+#: ../comments.php:45, ../comments.php:67
+msgid "Older Comments"
+msgstr ""
+
+#: ../comments.php:46, ../comments.php:68
+msgid "Newer Comments"
+msgstr ""
+
+#: ../comments.php:79
+msgid "Comments are closed."
+msgstr ""
+
+#: ../functions.php:1202, ../inc/template-functions.php:612, ../inc/template-functions.php:616
+msgid "404"
+msgstr ""
+
+#: ../functions.php:1214, ../inc/template-functions.php:617
+msgid "Page not found."
+msgstr ""
+
+#: ../functions.php:1222, ../inc/template-functions.php:618
+msgid "It looks like nothing was found at this location. Maybe try one of the links below or a search?"
+msgstr ""
+
+#: ../functions.php:1317
+msgid "Community Events"
+msgstr ""
+
+#: ../functions.php:1321
+msgid "Take part in our special community events to meet new people or just have fun!"
+msgstr ""
+
+#: ../functions.php:1362
+msgid "Welcome to the Forum"
+msgstr ""
+
+#: ../functions.php:1366
+msgid "Share your thoughts on several topics like lifestyle, social, leisure or simply learn to know each other!"
+msgstr ""
+
+#: ../header.php:41
+msgid "Skip to main content"
+msgstr ""
+
+#: ../inc/class-gwangi.php:74
+msgid "Primary"
+msgstr ""
+
+#: ../inc/class-gwangi.php:172
+msgid "Secondary"
+msgstr ""
+
+#: ../inc/class-gwangi.php:177
+msgid "Heading"
+msgstr ""
+
+#: ../inc/class-gwangi.php:182
+msgid "Text"
+msgstr ""
+
+#: ../inc/class-gwangi.php:187
+msgid "Info"
+msgstr ""
+
+#: ../inc/class-gwangi.php:192
+msgid "Danger"
+msgstr ""
+
+#: ../inc/class-gwangi.php:197
+msgid "Success"
+msgstr ""
+
+#: ../inc/class-gwangi.php:202
+msgid "Warning"
+msgstr ""
+
+#: ../inc/class-gwangi.php:211
+msgid "Small"
+msgstr ""
+
+#: ../inc/class-gwangi.php:212
+msgid "S"
+msgstr ""
+
+#: ../inc/class-gwangi.php:217
+msgid "Regular"
+msgstr ""
+
+#: ../inc/class-gwangi.php:218
+msgid "M"
+msgstr ""
+
+#: ../inc/class-gwangi.php:223
+msgid "Large"
+msgstr ""
+
+#: ../inc/class-gwangi.php:224
+msgid "L"
+msgstr ""
+
+#: ../inc/class-gwangi.php:229
+msgid "Larger"
+msgstr ""
+
+#: ../inc/class-gwangi.php:230
+msgid "XL"
+msgstr ""
+
+#: ../inc/class-gwangi.php:235
+msgid "Largest"
+msgstr ""
+
+#: ../inc/class-gwangi.php:236
+msgid "XXL"
+msgstr ""
+
+#: ../inc/class-gwangi.php:293
+msgid "Thumbnail: One Column"
+msgstr ""
+
+#: ../inc/class-gwangi.php:294
+msgid "Thumbnail: Two Columns"
+msgstr ""
+
+#: ../inc/class-gwangi.php:295
+msgid "Thumbnail: Three Columns"
+msgstr ""
+
+#: ../inc/class-gwangi.php:296
+msgid "Thumbnail: Four Columns"
+msgstr ""
+
+#: ../inc/class-gwangi.php:297
+msgid "Thumbnail: One Column Lateral"
+msgstr ""
+
+#: ../inc/class-gwangi.php:298
+msgid "Thumbnail: Two Columns Lateral"
+msgstr ""
+
+#: ../inc/class-gwangi.php:323
+msgid "Sidebar 1"
+msgstr ""
+
+#: ../inc/class-gwangi.php:324
+msgid "The left hand area for all pages."
+msgstr ""
+
+#: ../inc/class-gwangi.php:328
+msgid "Footer 1"
+msgstr ""
+
+#: ../inc/class-gwangi.php:329
+msgid "The first area for the footer of all pages."
+msgstr ""
+
+#: ../inc/class-gwangi.php:333
+msgid "Footer 2"
+msgstr ""
+
+#: ../inc/class-gwangi.php:334
+msgid "The second area for the footer of all pages."
+msgstr ""
+
+#: ../inc/class-gwangi.php:338
+msgid "Footer 3"
+msgstr ""
+
+#: ../inc/class-gwangi.php:339
+msgid "The third area for the footer of all pages."
+msgstr ""
+
+#: ../inc/class-gwangi.php:343
+msgid "Footer 4"
+msgstr ""
+
+#: ../inc/class-gwangi.php:344
+msgid "The fourth area for the footer of all pages."
+msgstr ""
+
+#: ../inc/class-gwangi.php:405
+msgctxt "Lato font: on or off"
+msgid "on"
+msgstr ""
+
+#. translators: %s: The search query
+#. translators: %s: The search query
+#: ../inc/template-functions.php:102, ../search.php:24
+msgid "Search Results for: %s"
+msgstr ""
+
+#: ../inc/template-functions.php:327, ../inc/template-functions.php:320, ../inc/template-functions.php:435, ../inc/template-functions.php:428
+msgid "Continue reading"
+msgstr ""
+
+#: ../inc/template-functions.php:620
+msgid "Go back to homepage"
+msgstr ""
+
+#: ../inc/template-functions.php:657
+msgid "Posted on"
+msgstr ""
+
+#: ../inc/template-functions.php:671
+msgid "by"
+msgstr ""
+
+#: ../inc/template-functions.php:687
+msgid "Sticky"
+msgstr ""
+
+#. translators: 1: Name of current post, 2: Right arrow
+#: ../inc/template-functions.php:710
+msgid "Continue reading %1$s %2$s"
+msgstr ""
+
+#. translators: used between list items, there is a space after the comma
+#: ../inc/template-functions.php:727
+msgid ", "
+msgstr ""
+
+#. translators: %s: The post format name
+#: ../inc/template-functions.php:762
+msgid "View posts formatted as %s"
+msgstr ""
+
+#: ../inc/template-functions.php:804
+msgid "By"
+msgstr ""
+
+#. translators: %s: The author name
+#: ../inc/template-functions.php:811
+msgid "View all posts by %s"
+msgstr ""
+
+#. translators: 1: Date, 2: Time
+#: ../inc/template-functions.php:870
+msgctxt "1: date, 2: time"
+msgid "%1$s at %2$s"
+msgstr ""
+
+#: ../inc/template-functions.php:881
+msgid "Your comment is awaiting moderation."
+msgstr ""
+
+#: ../inc/template-functions.php:899
+msgid "Edit"
+msgstr ""
+
+#: ../inc/template-functions.php:840
+msgid "Pingback:"
+msgstr ""
+
+#: ../inc/template-functions.php:966
+msgid "Archives"
+msgstr ""
+
+#: ../inc/template-functions.php:959
+msgid "Chats"
+msgstr ""
+
+#: ../inc/template-functions.php:957
+msgid "Audio"
+msgstr ""
+
+#: ../inc/template-functions.php:955
+msgid "Statuses"
+msgstr ""
+
+#: ../inc/template-functions.php:953
+msgid "Links"
+msgstr ""
+
+#: ../inc/template-functions.php:951
+msgid "Quotes"
+msgstr ""
+
+#: ../inc/template-functions.php:949
+msgid "Videos"
+msgstr ""
+
+#: ../inc/template-functions.php:947
+msgid "Images"
+msgstr ""
+
+#: ../inc/template-functions.php:945
+msgid "Galleries"
+msgstr ""
+
+#: ../inc/template-functions.php:943
+msgid "Asides"
+msgstr ""
+
+#: ../inc/template-functions.php:940
+msgid "F j, Y"
+msgstr ""
+
+#: ../inc/template-functions.php:938
+msgid "F Y"
+msgstr ""
+
+#: ../inc/template-functions.php:936
+msgid "Y"
+msgstr ""
+
+#: ../inc/grimlock/class-gwangi-grimlock.php:211
+msgid "Homepage"
+msgstr ""
+
+#: ../inc/grimlock/class-gwangi-grimlock.php:212
+msgid "The area replacing the content for the homepage template."
+msgstr ""
+
+#: ../inc/grimlock/grimlock-template-functions.php:346
+msgid "Categories: "
+msgstr ""
+
+#: ../inc/grimlock/grimlock-template-functions.php:347
+msgid "All categories"
+msgstr ""
+
+#: ../inc/grimlock/grimlock-template-functions.php:350
+msgid "Post tags: "
+msgstr ""
+
+#: ../inc/grimlock/grimlock-template-functions.php:351
+msgid "All post tags"
+msgstr ""
+
+#: ../inc/grimlock/grimlock-template-functions.php:354
+msgid "Post formats: "
+msgstr ""
+
+#: ../inc/grimlock/grimlock-template-functions.php:355
+msgid "All post formats"
+msgstr ""
+
+#: ../inc/merlin/class-gwangi-merlin.php:34, ../inc/merlin/class-gwangi-merlin.php:115, ../inc/merlin/class-gwangi-merlin.php:197, ../inc/merlin/class-gwangi-merlin.php:278, ../inc/merlin/class-gwangi-merlin.php:346, ../inc/merlin/class-gwangi-merlin.php:427, ../inc/merlin/class-gwangi-merlin.php:513, ../inc/merlin/class-gwangi-merlin.php:599, ../inc/merlin/class-gwangi-merlin.php:699
+msgid "Visit doc.themosaurus.com to get the full documentation for the theme"
+msgstr ""
+
+#. translators: 1: Opening <a> tag 2: Closing <a> tag 3: Opening <strong> tag 4: Closing <strong> tag
+#: ../inc/merlin/class-gwangi-merlin.php:694, ../inc/merlin/class-gwangi-merlin.php:702
+msgid "Heads up!"
+msgstr ""
+
+#: ../inc/merlin/class-gwangi-merlin.php:694
+msgid "This demo is based on the %1$sLearnDash%2$s plugin. This is a paid plugin and it is not included with Gwangi. We recommend that you manually install it %3$sbefore%4$s importing this demo."
+msgstr ""
+
+#: ../inc/merlin/class-gwangi-merlin.php:702
+msgid "To complete this demo setup, don't forget to install the %1$sLearnDash%2$s plugin if you haven't already."
+msgstr ""
+
+#: ../inc/bp-profile-search/customizer/class-gwangi-bp-profile-search-grimlock-hero-customizer.php:83
+msgid "Form Color Scheme"
+msgstr ""
+
+#: ../inc/bp-profile-search/customizer/class-gwangi-bp-profile-search-grimlock-hero-customizer.php:87
+msgid "Light"
+msgstr ""
+
+#: ../inc/bp-profile-search/customizer/class-gwangi-bp-profile-search-grimlock-hero-customizer.php:88
+msgid "Dark"
+msgstr ""
+
+#: ../inc/bp-profile-search/customizer/class-gwangi-bp-profile-search-grimlock-hero-customizer.php:89
+msgid "None"
+msgstr ""
+
+#: ../inc/grimlock/customizer/class-gwangi-grimlock-custom-header-customizer.php:75, ../inc/grimlock-hero/customizer/class-gwangi-grimlock-hero-customizer.php:191
+msgid "Display Bottom Bevel"
+msgstr ""
+
+#: ../inc/grimlock-hero/customizer/class-gwangi-grimlock-hero-customizer.php:42
+msgid "Discover Gwangi"
+msgstr ""
+
+#: ../inc/grimlock-hero/customizer/class-gwangi-grimlock-hero-customizer.php:105
+msgid "Content Background Color"
+msgstr ""
+
+#: ../inc/grimlock-hero/customizer/class-gwangi-grimlock-hero-customizer.php:138
+msgid "Scroll To Content Button Text"
+msgstr ""
+
+#: ../inc/grimlock-hero/customizer/class-gwangi-grimlock-hero-customizer.php:169
+msgid "Display scroll to content button"
+msgstr ""
+
+#: ../inc/grimlock-hero/customizer/class-gwangi-grimlock-hero-customizer.php:275
+msgid "Find out more"
+msgstr ""
+
+#: ../searchform.php:13, ../template-parts/content-search-form.php:20
+msgid "Search everything..."
+msgstr ""
+
+#: ../searchform.php:15
+msgid "Search &hellip;"
+msgstr ""
+
+#: ../searchform.php:15
+msgid "Search for:"
+msgstr ""
+
+#: ../template-classic-12-cols-left.php:5
+msgid "Full Width Template"
+msgstr ""
+
+#: ../template-classic-3-9-cols-left.php:5
+msgid "Sidebar Template: Left"
+msgstr ""
+
+#: ../template-classic-9-3-cols-left.php:5
+msgid "Sidebar Template: Right"
+msgstr ""
+
+#: ../template-homepage-minimal.php:5
+msgid "Homepage Template: Minimal"
+msgstr ""
+
+#: ../template-homepage.php:5
+msgid "Homepage Template"
+msgstr ""
+
+#: ../template-minimal.php:5
+msgid "Minimal Template"
+msgstr ""
+
+#: ../template-narrow-12-cols-left.php:5
+msgid "Full Width Template: Narrow"
+msgstr ""
+
+#: ../template-narrower-12-cols-left.php:5
+msgid "Full Width Template: Narrower"
+msgstr ""
+
+#: ../template-parts/content-none.php:14
+msgid "Nothing Found"
+msgstr ""
+
+#: ../template-parts/content-none.php:39
+msgid "It seems we can&rsquo;t find what you&rsquo;re looking for. Perhaps searching can help."
+msgstr ""
+
+#: ../template-parts/content-none.php:33
+msgid "Sorry, but nothing matched your search terms. Please try again with some different keywords."
+msgstr ""
+
+#: ../template-parts/content-none.php:29
+msgid "Ready to publish your first post? <a href=\"%1$s\">Get started here</a>."
+msgstr ""
+
+#: ../template-parts/content-search-form.php:30
+msgid "Register"
+msgstr ""
+
+#: ../template-parts/content-search-form.php:31
+msgid "Activation"
+msgstr ""
+
+#: ../template-search.php:5
+msgid "Search Template"
+msgstr ""

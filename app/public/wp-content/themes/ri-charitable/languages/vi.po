@@ -1,0 +1,1156 @@
+msgid ""
+msgstr ""
+"Project-Id-Version: Ri Charitable\n"
+"Report-Msgid-Bugs-To: \n"
+"POT-Creation-Date: Thu Jan 21 2016 09:50:31 GMT+0700 (SE Asia Standard Time)\n"
+"PO-Revision-Date: Fri May 13 2016 13:53:03 GMT+0700 (SE Asia Standard Time)\n"
+"Last-Translator: admin <admin@localhost.com>\n"
+"Language-Team: \n"
+"Language: Vietnamese\n"
+"Plural-Forms: nplurals=1; plural=0\n"
+"MIME-Version: 1.0\n"
+"Content-Type: text/plain; charset=UTF-8\n"
+"Content-Transfer-Encoding: 8bit\n"
+"X-Poedit-SourceCharset: UTF-8\n"
+"X-Poedit-Basepath: .\n"
+"X-Poedit-SearchPath-0: ..\n"
+"X-Poedit-KeywordsList: _:1;gettext:1;dgettext:2;ngettext:1,2;dngettext:2,3;"
+"__:1;_e:1;_c:1;_n:1,2;_n_noop:1,2;_nc:1,2;__ngettext:1,2;__ngettext_noop:1,2;"
+"_x:1,2c;_ex:1,2c;_nx:1,2,4c;_nx_noop:1,2,3c;_n_js:1,2;_nx_js:1,2,3c;"
+"esc_attr__:1;esc_html__:1;esc_attr_e:1;esc_html_e:1;esc_attr_x:1,2c;"
+"esc_html_x:1,2c;comments_number_link:2,3;t:1;st:1;trans:1;transChoice:1,2\n"
+"X-Loco-Target-Locale: vi_VN\n"
+"X-Generator: Loco - https://localise.biz/"
+
+#: ../404.php:9
+msgid "404"
+msgstr ""
+
+#: ../404.php:10
+msgid "Oops! That page can&rsquo;t be found."
+msgstr ""
+
+#: ../404.php:12
+msgid "Go To Home"
+msgstr ""
+
+#: ../archive.php:83 ../category.php:78 ../index.php:90 ../search.php:51
+msgid "NEWER POST"
+msgstr ""
+
+#: ../archive.php:85 ../category.php:80 ../index.php:92 ../search.php:53
+msgid "OLDER POST"
+msgstr ""
+
+#: ../author-bio.php:12
+msgid "Published by"
+msgstr ""
+
+#: ../author-bio.php:34
+#, php-format
+msgid "View all posts by %s"
+msgstr ""
+
+#: ../class-tgm-plugin-activation.php:333 ../included/theme-function/rit-function.
+#: php:157
+msgid "Install Required Plugins"
+msgstr ""
+
+#: ../class-tgm-plugin-activation.php:334 ../included/theme-function/rit-function.
+#: php:158
+msgid "Install Plugins"
+msgstr ""
+
+#: ../class-tgm-plugin-activation.php:335 ../included/theme-function/rit-function.
+#: php:159
+#, php-format
+msgid "Installing Plugin: %s"
+msgstr ""
+
+#: ../class-tgm-plugin-activation.php:336 ../included/theme-function/rit-function.
+#: php:160
+msgid "Something went wrong with the plugin API."
+msgstr ""
+
+#: ../class-tgm-plugin-activation.php:337 ../included/theme-function/rit-function.
+#: php:161
+#, php-format
+msgid "This theme requires the following plugin: %1$s."
+msgid_plural "This theme requires the following plugins: %1$s."
+msgstr[0] ""
+msgstr[1] ""
+
+#: ../class-tgm-plugin-activation.php:342 ../included/theme-function/rit-function.
+#: php:166
+#, php-format
+msgid "This theme recommends the following plugin: %1$s."
+msgid_plural "This theme recommends the following plugins: %1$s."
+msgstr[0] ""
+msgstr[1] ""
+
+#: ../class-tgm-plugin-activation.php:347 ../included/theme-function/rit-function.
+#: php:171
+#, php-format
+msgid ""
+"Sorry, but you do not have the correct permissions to install the %1$s "
+"plugin."
+msgid_plural ""
+"Sorry, but you do not have the correct permissions to install the %1$s "
+"plugins."
+msgstr[0] ""
+msgstr[1] ""
+
+#: ../class-tgm-plugin-activation.php:352 ../included/theme-function/rit-function.
+#: php:176
+#, php-format
+msgid ""
+"The following plugin needs to be updated to its latest version to ensure "
+"maximum compatibility with this theme: %1$s."
+msgid_plural ""
+"The following plugins need to be updated to their latest version to ensure "
+"maximum compatibility with this theme: %1$s."
+msgstr[0] ""
+msgstr[1] ""
+
+#: ../class-tgm-plugin-activation.php:357 ../included/theme-function/rit-function.
+#: php:181
+#, php-format
+msgid "There is an update available for: %1$s."
+msgid_plural "There are updates available for the following plugins: %1$s."
+msgstr[0] ""
+msgstr[1] ""
+
+#: ../class-tgm-plugin-activation.php:362 ../included/theme-function/rit-function.
+#: php:186
+#, php-format
+msgid "Sorry, but you do not have the correct permissions to update the %1$s plugin."
+msgid_plural ""
+"Sorry, but you do not have the correct permissions to update the %1$s "
+"plugins."
+msgstr[0] ""
+msgstr[1] ""
+
+#: ../class-tgm-plugin-activation.php:367 ../included/theme-function/rit-function.
+#: php:191
+#, php-format
+msgid "The following required plugin is currently inactive: %1$s."
+msgid_plural "The following required plugins are currently inactive: %1$s."
+msgstr[0] ""
+msgstr[1] ""
+
+#: ../class-tgm-plugin-activation.php:372 ../included/theme-function/rit-function.
+#: php:196
+#, php-format
+msgid "The following recommended plugin is currently inactive: %1$s."
+msgid_plural "The following recommended plugins are currently inactive: %1$s."
+msgstr[0] ""
+msgstr[1] ""
+
+#: ../class-tgm-plugin-activation.php:377 ../included/theme-function/rit-function.
+#: php:201
+#, php-format
+msgid ""
+"Sorry, but you do not have the correct permissions to activate the %1$s "
+"plugin."
+msgid_plural ""
+"Sorry, but you do not have the correct permissions to activate the %1$s "
+"plugins."
+msgstr[0] ""
+msgstr[1] ""
+
+#: ../class-tgm-plugin-activation.php:382 ../included/theme-function/rit-function.
+#: php:206
+msgid "Begin installing plugin"
+msgid_plural "Begin installing plugins"
+msgstr[0] ""
+msgstr[1] ""
+
+#: ../class-tgm-plugin-activation.php:387 ../included/theme-function/rit-function.
+#: php:211
+msgid "Begin updating plugin"
+msgid_plural "Begin updating plugins"
+msgstr[0] ""
+msgstr[1] ""
+
+#: ../class-tgm-plugin-activation.php:392 ../included/theme-function/rit-function.
+#: php:216
+msgid "Begin activating plugin"
+msgid_plural "Begin activating plugins"
+msgstr[0] ""
+msgstr[1] ""
+
+#: ../class-tgm-plugin-activation.php:397 ../included/theme-function/rit-function.
+#: php:221
+msgid "Return to Required Plugins Installer"
+msgstr ""
+
+#: ../class-tgm-plugin-activation.php:398
+msgid "Return to the dashboard"
+msgstr ""
+
+#: ../class-tgm-plugin-activation.php:399 ../class-tgm-plugin-activation.php:3029
+#: ../included/theme-function/rit-function.php:222
+msgid "Plugin activated successfully."
+msgstr ""
+
+#: ../class-tgm-plugin-activation.php:400 ../class-tgm-plugin-activation.php:2832
+#: ../included/theme-function/rit-function.php:223
+msgid "The following plugin was activated successfully:"
+msgid_plural "The following plugins were activated successfully:"
+msgstr[0] ""
+msgstr[1] ""
+
+#: ../class-tgm-plugin-activation.php:401 ../included/theme-function/rit-function.
+#: php:224
+#, php-format
+msgid "No action taken. Plugin %1$s was already active."
+msgstr ""
+
+#: ../class-tgm-plugin-activation.php:402 ../included/theme-function/rit-function.
+#: php:225
+#, php-format
+msgid ""
+"Plugin not activated. A higher version of %s is needed for this theme. "
+"Please update the plugin."
+msgstr ""
+
+#: ../class-tgm-plugin-activation.php:403 ../included/theme-function/rit-function.
+#: php:226
+#, php-format
+msgid "All plugins installed and activated successfully. %1$s"
+msgstr ""
+
+#: ../class-tgm-plugin-activation.php:404
+msgid "Dismiss this notice"
+msgstr ""
+
+#: ../class-tgm-plugin-activation.php:405 ../included/theme-function/rit-function.
+#: php:227
+msgid "Please contact the administrator of this site for help."
+msgstr ""
+
+#: ../class-tgm-plugin-activation.php:520
+msgid "This plugin needs to be updated to be compatible with your theme."
+msgstr ""
+
+#: ../class-tgm-plugin-activation.php:521
+msgid "Update Required"
+msgstr ""
+
+#: ../class-tgm-plugin-activation.php:635
+msgid "Set the parent_slug config variable instead."
+msgstr ""
+
+#: ../class-tgm-plugin-activation.php:828 ../class-tgm-plugin-activation.php:3438
+msgid "Return to the Dashboard"
+msgstr ""
+
+#: ../class-tgm-plugin-activation.php:935
+msgid ""
+"The remote plugin package does not contain a folder with the desired slug "
+"and renaming did not work."
+msgstr ""
+
+#: ../class-tgm-plugin-activation.php:935 ../class-tgm-plugin-activation.php:938
+msgid ""
+"Please contact the plugin provider and ask them to package their plugin "
+"according to the WordPress guidelines."
+msgstr ""
+
+#: ../class-tgm-plugin-activation.php:938
+msgid ""
+"The remote plugin package consists of more than one file, but the files are "
+"not packaged in a folder."
+msgstr ""
+
+#: ../class-tgm-plugin-activation.php:1116 ../class-tgm-plugin-activation.php:2828
+msgctxt "plugin A *and* plugin B"
+msgid "and"
+msgstr ""
+
+#: ../class-tgm-plugin-activation.php:1881
+#, php-format
+msgctxt "%s = version number"
+msgid "TGMPA v%s"
+msgstr ""
+
+#: ../class-tgm-plugin-activation.php:2167
+msgid "Required"
+msgstr ""
+
+#: ../class-tgm-plugin-activation.php:2170
+msgid "Recommended"
+msgstr ""
+
+#: ../class-tgm-plugin-activation.php:2186
+msgid "WordPress Repository"
+msgstr ""
+
+#: ../class-tgm-plugin-activation.php:2189
+msgid "External Source"
+msgstr ""
+
+#: ../class-tgm-plugin-activation.php:2192
+msgid "Pre-Packaged"
+msgstr ""
+
+#: ../class-tgm-plugin-activation.php:2209
+msgid "Not Installed"
+msgstr ""
+
+#: ../class-tgm-plugin-activation.php:2213
+msgid "Installed But Not Activated"
+msgstr ""
+
+#: ../class-tgm-plugin-activation.php:2215
+msgid "Active"
+msgstr ""
+
+#: ../class-tgm-plugin-activation.php:2221
+msgid "Required Update not Available"
+msgstr ""
+
+#: ../class-tgm-plugin-activation.php:2224
+msgid "Requires Update"
+msgstr ""
+
+#: ../class-tgm-plugin-activation.php:2227
+msgid "Update recommended"
+msgstr ""
+
+#: ../class-tgm-plugin-activation.php:2235
+#, php-format
+msgctxt "%1$s = install status, %2$s = update status"
+msgid "%1$s, %2$s"
+msgstr ""
+
+#: ../class-tgm-plugin-activation.php:2280
+#, php-format
+msgctxt "plugins"
+msgid "All <span class=\"count\">(%s)</span>"
+msgid_plural "All <span class=\"count\">(%s)</span>"
+msgstr[0] ""
+msgstr[1] ""
+
+#: ../class-tgm-plugin-activation.php:2283
+#, php-format
+msgid "To Install <span class=\"count\">(%s)</span>"
+msgid_plural "To Install <span class=\"count\">(%s)</span>"
+msgstr[0] ""
+msgstr[1] ""
+
+#: ../class-tgm-plugin-activation.php:2286
+#, php-format
+msgid "Update Available <span class=\"count\">(%s)</span>"
+msgid_plural "Update Available <span class=\"count\">(%s)</span>"
+msgstr[0] ""
+msgstr[1] ""
+
+#: ../class-tgm-plugin-activation.php:2289
+#, php-format
+msgid "To Activate <span class=\"count\">(%s)</span>"
+msgid_plural "To Activate <span class=\"count\">(%s)</span>"
+msgstr[0] ""
+msgstr[1] ""
+
+#: ../class-tgm-plugin-activation.php:2371
+msgctxt "as in: \"version nr unknown\""
+msgid "unknown"
+msgstr ""
+
+#: ../class-tgm-plugin-activation.php:2379
+msgid "Installed version:"
+msgstr ""
+
+#: ../class-tgm-plugin-activation.php:2387
+msgid "Minimum required version:"
+msgstr ""
+
+#: ../class-tgm-plugin-activation.php:2399
+msgid "Available version:"
+msgstr ""
+
+#: ../class-tgm-plugin-activation.php:2422
+#, php-format
+msgid ""
+"No plugins to install, update or activate. <a href=\"%1$s\">Return to the "
+"Dashboard</a>"
+msgstr ""
+
+#: ../class-tgm-plugin-activation.php:2436
+msgid "Plugin"
+msgstr ""
+
+#: ../class-tgm-plugin-activation.php:2437
+msgid "Source"
+msgstr ""
+
+#: ../class-tgm-plugin-activation.php:2438
+msgid "Type"
+msgstr ""
+
+#: ../class-tgm-plugin-activation.php:2442
+msgid "Version"
+msgstr ""
+
+#: ../class-tgm-plugin-activation.php:2443
+msgid "Status"
+msgstr ""
+
+#: ../class-tgm-plugin-activation.php:2491
+#, php-format
+msgctxt "%2$s = plugin name in screen reader markup"
+msgid "Install %2$s"
+msgstr ""
+
+#: ../class-tgm-plugin-activation.php:2495
+#, php-format
+msgctxt "%2$s = plugin name in screen reader markup"
+msgid "Update %2$s"
+msgstr ""
+
+#: ../class-tgm-plugin-activation.php:2500
+#, php-format
+msgctxt "%2$s = plugin name in screen reader markup"
+msgid "Activate %2$s"
+msgstr ""
+
+#: ../class-tgm-plugin-activation.php:2570
+msgid "Upgrade message from the plugin author:"
+msgstr ""
+
+#: ../class-tgm-plugin-activation.php:2603
+msgid "Install"
+msgstr ""
+
+#: ../class-tgm-plugin-activation.php:2609
+msgid "Update"
+msgstr ""
+
+#: ../class-tgm-plugin-activation.php:2612
+msgid "Activate"
+msgstr ""
+
+#: ../class-tgm-plugin-activation.php:2643
+msgid "No plugins were selected to be installed. No action taken."
+msgstr ""
+
+#: ../class-tgm-plugin-activation.php:2645
+msgid "No plugins were selected to be updated. No action taken."
+msgstr ""
+
+#: ../class-tgm-plugin-activation.php:2681
+msgid "No plugins are available to be installed at this time."
+msgstr ""
+
+#: ../class-tgm-plugin-activation.php:2683
+msgid "No plugins are available to be updated at this time."
+msgstr ""
+
+#: ../class-tgm-plugin-activation.php:2788
+msgid "No plugins were selected to be activated. No action taken."
+msgstr ""
+
+#: ../class-tgm-plugin-activation.php:2814
+msgid "No plugins are available to be activated at this time."
+msgstr ""
+
+#: ../class-tgm-plugin-activation.php:3028
+msgid "Plugin activation failed."
+msgstr ""
+
+#: ../class-tgm-plugin-activation.php:3362
+#, php-format
+msgid "Updating Plugin %1$s (%2$d/%3$d)"
+msgstr ""
+
+#: ../class-tgm-plugin-activation.php:3364
+#, php-format
+msgid "An error occurred while installing %1$s: <strong>%2$s</strong>."
+msgstr ""
+
+#: ../class-tgm-plugin-activation.php:3365
+#, php-format
+msgid "The installation of %1$s failed."
+msgstr ""
+
+#: ../class-tgm-plugin-activation.php:3369
+msgid ""
+"The installation and activation process is starting. This process may take a "
+"while on some hosts, so please be patient."
+msgstr ""
+
+#: ../class-tgm-plugin-activation.php:3370
+#, php-format
+msgid "%1$s installed and activated successfully."
+msgstr ""
+
+#: ../class-tgm-plugin-activation.php:3370 ../class-tgm-plugin-activation.php:3376
+msgid "Show Details"
+msgstr ""
+
+#: ../class-tgm-plugin-activation.php:3370 ../class-tgm-plugin-activation.php:3376
+msgid "Hide Details"
+msgstr ""
+
+#: ../class-tgm-plugin-activation.php:3371
+msgid "All installations and activations have been completed."
+msgstr ""
+
+#: ../class-tgm-plugin-activation.php:3372
+#, php-format
+msgid "Installing and Activating Plugin %1$s (%2$d/%3$d)"
+msgstr ""
+
+#: ../class-tgm-plugin-activation.php:3375
+msgid ""
+"The installation process is starting. This process may take a while on some "
+"hosts, so please be patient."
+msgstr ""
+
+#: ../class-tgm-plugin-activation.php:3376
+#, php-format
+msgid "%1$s installed successfully."
+msgstr ""
+
+#: ../class-tgm-plugin-activation.php:3377
+msgid "All installations have been completed."
+msgstr ""
+
+#: ../class-tgm-plugin-activation.php:3378
+#, php-format
+msgid "Installing Plugin %1$s (%2$d/%3$d)"
+msgstr ""
+
+#: ../comments.php:11
+msgid "Please do not load this page directly. Thanks!"
+msgstr ""
+
+#: ../comments.php:17
+msgid "This post is password protected. Enter the password to view any comments."
+msgstr ""
+
+#: ../comments.php:30
+msgid "0 Comments"
+msgstr ""
+
+#: ../comments.php:30
+msgid "1 Comment"
+msgstr ""
+
+#: ../comments.php:30
+#, php-format
+msgid "% Comments"
+msgstr ""
+
+#: ../comments.php:39 ../comments.php:48
+msgid "<i class=\"ss-navigateleft\"></i> Previous"
+msgstr ""
+
+#: ../comments.php:40 ../comments.php:49
+msgid "Next <i class=\"ss-navigateright\"></i>"
+msgstr ""
+
+#: ../comments.php:73
+msgid "Your name"
+msgstr ""
+
+#: ../comments.php:74
+msgid "Your Email"
+msgstr ""
+
+#: ../comments.php:75
+msgid "Website"
+msgstr ""
+
+#: ../comments.php:79
+#, php-format
+msgid ""
+"Logged in as <a href=\"%1$s\">%2$s</a>. <a href=\"%3$s\" title=\"Log out of this "
+"account\">Log out?</a>"
+msgstr ""
+
+#: ../comments.php:81
+msgid "leave a comment"
+msgstr ""
+
+#: ../comments.php:82
+#, php-format
+msgid "Leave a reply to %s"
+msgstr ""
+
+#: ../comments.php:83
+msgid "Click here to cancel the reply"
+msgstr ""
+
+#: ../comments.php:84
+msgid "Post Message"
+msgstr ""
+
+#: ../comments.php:85
+msgid "Your comment"
+msgstr ""
+
+#: ../comments.php:86
+#, php-format
+msgid "You must be <a href=\"%s\">logged in</a> to post a comment."
+msgstr ""
+
+#: ../content-course.php:99 ../content-full.php:51 ../content-single.php:69 ..
+#: included/widgets/recent-post.php:71 ../rit-core/shortcode-blog-grid-alt.php:
+#: 51 ../rit-core/shortcode-blog-large.php:47 ../rit-core/shortcode-blog-large.
+#: php:90 ../rit-core/shortcode-course.php:90 ../rit-core/shortcode-recent-posts.
+#: php:74 ../vc_templates/vc_single_image.php:207
+msgid "Image Placeholder"
+msgstr ""
+
+#: ../content-course.php:121 ../content-full.php:69 ../content-grid.php:27 ..
+#: content-list.php:28 ../content-search.php:17 ../content-single.php:88 ..
+#: content.php:21 ../functions.php:187 ../included/widgets/recent-post.php:78 ..
+#: rit-core/shortcode-blog-grid-alt.php:71 ../rit-core/shortcode-blog-large.php:
+#: 113
+msgid "bookmark"
+msgstr ""
+
+#: ../content-course.php:128 ../rit-core/shortcode-course.php:98
+msgid "%"
+msgstr ""
+
+#: ../content-course.php:161
+msgid "Campaign Duration: "
+msgstr ""
+
+#: ../content-course.php:164
+msgid "Days"
+msgstr ""
+
+#: ../content-course.php:210
+msgid "become a volunteer"
+msgstr ""
+
+#: ../content-full.php:108 ../rit-core/shortcode-blog-grid-alt.php:116 ../rit-
+#: core/shortcode-blog-large.php:158 ../rit-core/shortcode-recent-posts.php:161
+msgid "Read more"
+msgstr ""
+
+#: ../content-link.php:30
+#, php-format
+msgid "Continue reading %s"
+msgstr ""
+
+#: ../content-link.php:35 ../content-page.php:15 ../image.php:59
+msgid "Pages:"
+msgstr ""
+
+#: ../content-link.php:39 ../content-page.php:19 ../image.php:63
+msgid "Page"
+msgstr ""
+
+#: ../content-link.php:55 ../content-page.php:24 ../content-search.php:28 ..
+#: content-search.php:33 ../image.php:71 ../included/theme-function/rit-function.
+#: php:675 ../included/theme-function/rit-function.php:701
+msgid "Edit"
+msgstr ""
+
+#: ../content-list.php:81 ../content.php:131 ../rit-core/shortcode-parallax.php:73
+msgid "Read More"
+msgstr ""
+
+#: ../content-none.php:15
+msgid "Nothing Found"
+msgstr ""
+
+#: ../content-none.php:22
+#, php-format
+msgid "Ready to publish your first post? <a href=\"%1$s\">Get started here</a>."
+msgstr ""
+
+#: ../content-none.php:26
+msgid ""
+"Sorry, but nothing matched your search terms. Please try again with some "
+"different keywords."
+msgstr ""
+
+#: ../content-none.php:31
+msgid ""
+"It seems we can&rsquo;t find what you&rsquo;re looking for. Perhaps "
+"searching can help."
+msgstr ""
+
+#: ../content.php:30
+msgid "Posted in "
+msgstr ""
+
+#: ../content.php:31
+msgid "By "
+msgstr ""
+
+#: ../functions.php:90
+msgid "Primary Menu"
+msgstr ""
+
+#: ../functions.php:91
+msgid "Social Links Menu"
+msgstr ""
+
+#: ../functions.php:123
+msgid "Widget Area"
+msgstr ""
+
+#: ../functions.php:125
+msgid "Add widgets here to appear in your sidebar."
+msgstr ""
+
+#: ../functions.php:161
+msgid "Featured"
+msgstr ""
+
+#: ../functions.php:167
+msgctxt "Used before post format."
+msgid "Format"
+msgstr ""
+
+#: ../functions.php:188
+msgctxt "Used before publish date."
+msgid "Posted on"
+msgstr ""
+
+#: ../functions.php:197
+msgctxt "Used before post author name."
+msgid "Author"
+msgstr ""
+
+#: ../functions.php:203 ../functions.php:211
+msgctxt "Used between list items, there is a space after the comma."
+msgid ", "
+msgstr ""
+
+#: ../functions.php:206
+msgctxt "Used before category names."
+msgid "Categories"
+msgstr ""
+
+#: ../functions.php:214
+msgctxt "Used before tag names."
+msgid "Tags"
+msgstr ""
+
+#: ../functions.php:225
+msgctxt "Used before full size attachment link."
+msgid "Full size"
+msgstr ""
+
+#. translators: %s: post title
+#: ../functions.php:235
+#, php-format
+msgid "Leave a comment<span class=\"screen-reader-text\"> on %s</span>"
+msgstr ""
+
+#: ../functions.php:372
+msgid "expand child menu"
+msgstr ""
+
+#: ../functions.php:373
+msgid "collapse child menu"
+msgstr ""
+
+#: ../image.php:24
+msgid "Previous Image"
+msgstr ""
+
+#: ../image.php:24
+msgid "Next Image"
+msgstr ""
+
+#: ../image.php:84
+msgctxt "Parent post link"
+msgid ""
+"<span class=\"meta-nav\">Published in</span><span class=\"post-"
+"title\">%title</span>"
+msgstr ""
+
+#: ../search.php:18
+#, php-format
+msgid "Search Results for: %s"
+msgstr ""
+
+#: ../included/customize/customize.php:10
+msgid "Export/Import"
+msgstr ""
+
+#: ../included/customize/customize.php:20
+msgid "Default Meta Options"
+msgstr ""
+
+#: ../included/customize/customize.php:26
+msgid "Default Post Layout"
+msgstr ""
+
+#: ../included/customize/customize.php:30
+msgid "Full"
+msgstr ""
+
+#: ../included/customize/customize.php:31
+msgid "Grid"
+msgstr ""
+
+#: ../included/customize/customize.php:32
+msgid "List"
+msgstr ""
+
+#: ../included/customize/customize.php:40
+msgid "Default Show Page Heading"
+msgstr ""
+
+#: ../included/customize/customize.php:49
+msgid "Enable place holder"
+msgstr ""
+
+#: ../included/customize/customize.php:59
+msgid "Sidebar Options"
+msgstr ""
+
+#: ../included/customize/customize.php:65
+msgid "Default Sidebar Config"
+msgstr ""
+
+#: ../included/customize/customize.php:69 ../included/customize/customize.php:119
+#: ../included/customize/customize.php:163
+msgid "No Sidebar"
+msgstr ""
+
+#: ../included/customize/customize.php:70 ../included/customize/customize.php:116
+#: ../included/customize/customize.php:160
+msgid "Left Sidebar"
+msgstr ""
+
+#: ../included/customize/customize.php:71 ../included/customize/customize.php:117
+#: ../included/customize/customize.php:161
+msgid "Right Sidebar"
+msgstr ""
+
+#: ../included/customize/customize.php:72 ../included/customize/customize.php:118
+#: ../included/customize/customize.php:162
+msgid "Both Sidebar"
+msgstr ""
+
+#: ../included/customize/customize.php:80
+msgid "Default Left Sidebar"
+msgstr ""
+
+#: ../included/customize/customize.php:90
+msgid "Default Right Sidebar"
+msgstr ""
+
+#: ../included/customize/customize.php:101
+msgid "Woocommerce Options"
+msgstr ""
+
+#: ../included/customize/customize.php:107
+msgid "Shop Page"
+msgstr ""
+
+#: ../included/customize/customize.php:112
+msgid "Shop Page Layout"
+msgstr ""
+
+#: ../included/customize/customize.php:127
+msgid "Banner Shop"
+msgstr ""
+
+#: ../included/customize/customize.php:128 ../included/customize/customize.php:172
+msgid "Upload Banner Shop Image"
+msgstr ""
+
+#: ../included/customize/customize.php:133 ../included/customize/customize.php:177
+msgid "Title Shop"
+msgstr ""
+
+#: ../included/customize/customize.php:142 ../included/customize/customize.php:186
+msgid "Description Shop"
+msgstr ""
+
+#: ../included/customize/customize.php:151
+msgid "Product Single Page"
+msgstr ""
+
+#: ../included/customize/customize.php:156
+msgid "Product Single Layout"
+msgstr ""
+
+#: ../included/customize/customize.php:171
+msgid "Banner Product Single"
+msgstr ""
+
+#: ../included/templates/related_posts.php:17
+msgid "Related Post"
+msgstr ""
+
+#: ../included/templates/search-mini.php:4
+msgid "Search..."
+msgstr ""
+
+#: ../included/templates/search.php:4
+msgid "type & hit enter..."
+msgstr ""
+
+#: ../included/templates/share.php:11
+msgid "Share:"
+msgstr ""
+
+#: ../included/templates/tag.php:3
+msgid "Tags: "
+msgstr ""
+
+#: ../included/theme-function/rit-function.php:253
+msgid "Twitter Username"
+msgstr ""
+
+#: ../included/theme-function/rit-function.php:254
+msgid "Facebook Username"
+msgstr ""
+
+#: ../included/theme-function/rit-function.php:255
+msgid "Google Plus Username"
+msgstr ""
+
+#: ../included/theme-function/rit-function.php:256
+msgid "Tumblr Username"
+msgstr ""
+
+#: ../included/theme-function/rit-function.php:257
+msgid "Instagram Username"
+msgstr ""
+
+#: ../included/theme-function/rit-function.php:258
+msgid "Pinterest Username"
+msgstr ""
+
+#: ../included/theme-function/rit-function.php:391 ../included/theme-function/rit-
+#: function.php:394
+#, php-format
+msgid "View all posts in %s"
+msgstr ""
+
+#: ../included/theme-function/rit-function.php:451
+msgid "Sidebar 1"
+msgstr ""
+
+#: ../included/theme-function/rit-function.php:453
+msgid "Add widgets here to appear in your sidebar 1."
+msgstr ""
+
+#: ../included/theme-function/rit-function.php:460
+msgid "Sidebar 2"
+msgstr ""
+
+#: ../included/theme-function/rit-function.php:462
+msgid "Add widgets here to appear in your sidebar 2."
+msgstr ""
+
+#: ../included/theme-function/rit-function.php:469
+msgid "Footer 1"
+msgstr ""
+
+#: ../included/theme-function/rit-function.php:471
+msgid "Add widgets here to appear in your sidebar footer 1."
+msgstr ""
+
+#: ../included/theme-function/rit-function.php:478
+msgid "Footer 2"
+msgstr ""
+
+#: ../included/theme-function/rit-function.php:480
+msgid "Add widgets here to appear in your sidebar footer 2."
+msgstr ""
+
+#: ../included/theme-function/rit-function.php:487
+msgid "Footer 3"
+msgstr ""
+
+#: ../included/theme-function/rit-function.php:489
+msgid "Add widgets here to appear in your sidebar footer 3."
+msgstr ""
+
+#: ../included/theme-function/rit-function.php:496
+msgid "Footer 4"
+msgstr ""
+
+#: ../included/theme-function/rit-function.php:498
+msgid "Add widgets here to appear in your sidebar footer 4."
+msgstr ""
+
+#: ../included/theme-function/rit-function.php:505
+msgid "Newsletter Footer"
+msgstr ""
+
+#: ../included/theme-function/rit-function.php:507
+msgid "Add widgets here to appear in your sidebar newsletter."
+msgstr ""
+
+#: ../included/theme-function/rit-function.php:514
+msgid "Charitable Shop Widget"
+msgstr ""
+
+#: ../included/theme-function/rit-function.php:516
+msgid "Add widgets here to appear in your sidebar shop."
+msgstr ""
+
+#: ../included/theme-function/rit-function.php:605
+msgctxt "breadcrumb"
+msgid "Home"
+msgstr ""
+
+#: ../included/theme-function/rit-function.php:679
+msgid "Reply"
+msgstr ""
+
+#: ../included/theme-function/rit-function.php:680
+msgid "Log in to reply."
+msgstr ""
+
+#: ../included/theme-function/rit-function.php:697
+#, php-format
+msgid "By %1$s on %2$s at %3$s"
+msgstr ""
+
+#: ../included/widgets/recent-post.php:19
+msgid "A widget that displays your latest posts from all categories or a certain"
+msgstr ""
+
+#: ../included/widgets/recent-post.php:25
+msgid "RIT: Latest Posts"
+msgstr ""
+
+#: ../included/widgets/recent-post.php:78
+msgid "Permanent Link:"
+msgstr ""
+
+#: ../included/widgets/recent-post.php:115
+msgid "Latest Posts"
+msgstr ""
+
+#: ../included/widgets/recent-post.php:120
+msgid "Title:"
+msgstr ""
+
+#: ../included/widgets/recent-post.php:126
+msgid "Filter by Category:"
+msgstr ""
+
+#: ../included/widgets/recent-post.php:128
+msgid "All categories"
+msgstr ""
+
+#: ../included/widgets/recent-post.php:138
+msgid "Number of posts to show:"
+msgstr ""
+
+#: ../rit-core/shortcode-course.php:202
+msgid "Join Us Now"
+msgstr ""
+
+#: ../rit-core/shortcode-course.php:225
+msgid "See all course"
+msgstr ""
+
+#: ../rit-core/course/button-donate-.php:31
+msgid "How much would you like to donate?"
+msgstr ""
+
+#: ../rit-core/course/button-donate-.php:66
+msgid "Or Your Amount"
+msgstr ""
+
+#: ../rit-core/course/button-donate-.php:71
+msgid "Name *"
+msgstr ""
+
+#: ../rit-core/course/button-donate-.php:74
+msgid "Last Name *"
+msgstr ""
+
+#: ../rit-core/course/button-donate-.php:78
+msgid "Email *"
+msgstr ""
+
+#: ../rit-core/course/button-donate-.php:81
+msgid "Phone"
+msgstr ""
+
+#: ../rit-core/course/button-donate-.php:85
+msgid "Address"
+msgstr ""
+
+#: ../rit-core/course/button-donate-.php:88
+msgid "Additional Note"
+msgstr ""
+
+#: ../rit-core/course/button-donate-.php:115
+msgid "Invalid Email Address "
+msgstr ""
+
+#: ../rit-core/course/button-donate-.php:116
+msgid "Please fill all required fields"
+msgstr ""
+
+#: ../vc_templates/custom_param.php:6
+msgid "Custom Height"
+msgstr ""
+
+#: ../vc_templates/custom_param.php:9
+msgid "Add custom height, Note: include \"px\" after value."
+msgstr ""
+
+#: ../vc_templates/custom_param.php:15
+msgid "Background Attachment"
+msgstr ""
+
+#: ../vc_templates/custom_param.php:19
+msgid "Scroll"
+msgstr ""
+
+#: ../vc_templates/custom_param.php:20
+msgid "Fixed"
+msgstr ""
+
+#: ../vc_templates/custom_param.php:21
+msgid "Local"
+msgstr ""
+
+#. Name of the theme
+msgid "Ri Charitable"
+msgstr ""
+
+#. Theme URI of the theme
+msgid "http://www.rivertheme.com/"
+msgstr ""
+
+#. Description of the theme
+msgid ""
+"Our 2015 default theme is clean, blog-focused, and designed for clarity. Ri "
+"Charitable simple, straightforward typography is readable on a wide variety "
+"of screen sizes, and suitable for multiple languages. We designed it using a "
+"mobile-first approach, meaning your content takes center-stage, regardless "
+"of whether your visitors arrive by smartphone, tablet, laptop, or desktop "
+"computer."
+msgstr ""
+
+#. Author of the theme
+msgid "River theme"
+msgstr ""
+
+msgid "Donate now"
+msgstr ""
+
+#: ../content-course.php:153 ../rit-core/shortcode-course.php:109
+msgid "Raised: "
+msgstr "dddsdsdsdsds"
+
+#: ../rit-core/course/button-donate-.php:19
+msgid "You are donating to:"
+msgstr "aaaaa aaaa"
+
+#: ../rit-core/course/button-donate-.php:119
+msgid "Donate"
+msgstr "góp"

@@ -1,0 +1,771 @@
+#, fuzzy
+msgid ""
+msgstr ""
+"Project-Id-Version: Affiliate Eye\n"
+"Report-Msgid-Bugs-To: \n"
+"POT-Creation-Date: 2022-12-06 04:57+0000\n"
+"PO-Revision-Date: YEAR-MO-DA HO:MI+ZONE\n"
+"Last-Translator: FULL NAME <EMAIL@ADDRESS>\n"
+"Language-Team: \n"
+"Language: \n"
+"Plural-Forms: nplurals=INTEGER; plural=EXPRESSION;\n"
+"MIME-Version: 1.0\n"
+"Content-Type: text/plain; charset=UTF-8\n"
+"Content-Transfer-Encoding: 8bit\n"
+"X-Generator: Loco https://localise.biz/\n"
+"X-Loco-Version: 2.6.3; wp-6.1.1\n"
+"X-Domain: affiliate-eye"
+
+#: inc/about/about.php:186
+msgid " Pro"
+msgstr ""
+
+#: inc/about/about.php:40
+#, php-format
+msgid ""
+"%1$s is now installed and ready to use. We want to make sure you have the "
+"best experience using the theme and that is why we gathered here all the "
+"necessary information for you. Thanks for using our theme!"
+msgstr ""
+
+#: inc/about/about.php:33 inc/about/about.php:35
+#, php-format
+msgid "%s Info"
+msgstr ""
+
+#. used between list items, there is a space after the comma
+#: inc/template-tags.php:67
+msgid ", "
+msgstr ""
+
+#: inc/about/about.php:314
+msgid ""
+"<strong>Upgrade Pro!! upgrade the Affiliate Eye Pro theme to get the next "
+"level of experience.!!<br /> Only active the Pro theme and install demo only "
+"one click then your site will be ready with lots of advanced features. Now "
+"create your site with the pro the por version!!!! So why late get pro now."
+"</strong> "
+msgstr ""
+
+#: inc/about/about.php:129 inc/about/about.php:165
+msgid "Activate"
+msgstr ""
+
+#: inc/about/class.about.php:848
+msgid "Activating"
+msgstr ""
+
+#: inc/about/about.php:99
+msgid "Add Widgets"
+msgstr ""
+
+#: functions.php:144
+msgid "Add widgets here."
+msgstr ""
+
+#: inc/about/about.php:270
+msgid ""
+"Advance control for each element gives you different way of customization "
+"and maintained you site as you like and makes you feel different."
+msgstr ""
+
+#: inc/about/about.php:269
+msgid "Advance Customizer Options"
+msgstr ""
+
+#: inc/about/about.php:275
+msgid "Advance Pagination"
+msgstr ""
+
+#: inc/about/about.php:239
+msgid "Advanced News Filter"
+msgstr ""
+
+#: inc/recomended-plugin.php:81
+msgid "Advanced Newx/Posts Display"
+msgstr ""
+
+#. Name of the theme
+msgid "Affiliate Eye"
+msgstr ""
+
+#: inc/customizer.php:352
+msgid "Affiliate Eye Blog Settings"
+msgstr ""
+
+#: inc/about/about.php:211
+msgid ""
+"Affiliate Eye comes with a widget-based flexible system which allows you to "
+"add your favorite widgets over the Sidebar as well as on offcanvas too."
+msgstr ""
+
+#: inc/about/about.php:205
+msgid ""
+"Affiliate Eye gives you extra slider feature. You can create awesome home "
+"slider in this theme."
+msgstr ""
+
+#: inc/about/about.php:223
+msgid ""
+"Affiliate Eye gives you extra ways to showcase your header with miltiple "
+"layout option you can change it on the basis of your requirement"
+msgstr ""
+
+#: inc/customizer.php:94
+msgid "Affiliate Eye Header Settings"
+msgstr ""
+
+#. Description of the theme
+msgid ""
+"Affiliate Eye is a great WordPress theme for affiliate websites and blogs "
+"with a very cool and unique design and a very clean, modern and simple look. "
+"The theme is built with Bootstrap, HTM5 and CSS3. It is packed with features "
+"and options that make it easy to get started and customize your site. The "
+"theme is responsive and looks great on all devices. It is also SEO friendly "
+"and loads fast."
+msgstr ""
+
+#: inc/about/about.php:199
+msgid ""
+"Affiliate Eye makes room for your readers to enjoy your articles on the go, "
+"no matter the device their using. We shaped everything to look amazing to "
+"your audience."
+msgstr ""
+
+#: inc/customizer.php:416
+msgid "Affiliate Eye Page Settings"
+msgstr ""
+
+#: inc/about/about.php:318
+msgid "Affiliate Eye Pro Details"
+msgstr ""
+
+#: inc/about/about.php:59
+msgid "Affiliate Eye PRO Video"
+msgstr ""
+
+#: actions/header-actions.php:196
+msgid "Affiliate Eye Theme"
+msgstr ""
+
+#: inc/customizer.php:354 inc/customizer.php:418
+msgid "Affiliate Eye theme blog settings"
+msgstr ""
+
+#: actions/header-actions.php:196
+msgid "Affiliate Eye Theme By"
+msgstr ""
+
+#: inc/customizer.php:96
+msgid "Affiliate Eye theme header settings"
+msgstr ""
+
+#: inc/customizer.php:90
+msgid "Affiliate Eye Theme settings"
+msgstr ""
+
+#: inc/about/about.php:193
+msgid ""
+"Affiliate Eye's design helps you stand out from the crowd and create an "
+"experience that your readers will love and talk about. With a flexible home "
+"page you have the chance to easily showcase appealing content with ease."
+msgstr ""
+
+#: inc/customizer.php:91
+msgid "All Affiliate Eye theme settings"
+msgstr ""
+
+#: inc/about/about.php:126
+msgid "Already activated"
+msgstr ""
+
+#: inc/about/about.php:264
+msgid "Animation Home Text"
+msgstr ""
+
+#: inc/about/about.php:216
+msgid "Auto Set-up Feature"
+msgstr ""
+
+#: inc/info/class-customize.php:84
+msgid "Buy Pro"
+msgstr ""
+
+#: inc/customizer.php:411
+msgid "Classic Style"
+msgstr ""
+
+#: inc/recomended-plugin.php:66
+msgid "Click To Top"
+msgstr ""
+
+#: actions/header-actions.php:223
+msgid "Close"
+msgstr ""
+
+#: comments.php:69
+msgid "Comments are closed."
+msgstr ""
+
+#. 1: comment count number, 2: title.
+#: comments.php:42
+#, php-format
+msgctxt "comments title"
+msgid "%1$s thought on &ldquo;%2$s&rdquo;"
+msgid_plural "%1$s thoughts on &ldquo;%2$s&rdquo;"
+msgstr[0] ""
+msgstr[1] ""
+
+#: inc/about/about.php:114 inc/about/about.php:117
+msgid "Contact Support"
+msgstr ""
+
+#: inc/customizer.php:366
+msgid "Container type"
+msgstr ""
+
+#: template-parts/content-grid.php:52
+msgid "Continue Reading "
+msgstr ""
+
+#. %s: Name of current post. Only visible to screen readers
+#: template-parts/content.php:55
+#, php-format
+msgid "Continue reading<span class=\"screen-reader-text\"> \"%s\"</span>"
+msgstr ""
+
+#. Copyright date format, see https://www.php.net/date
+#: footer.php:22
+msgctxt "copyright date format"
+msgid "Y"
+msgstr ""
+
+#: inc/about/about.php:82
+msgid "Customize"
+msgstr ""
+
+#: inc/about/about.php:192
+msgid "Daring Design for Devoted Readers"
+msgstr ""
+
+#: inc/customizer.php:137
+msgid "Date Show?"
+msgstr ""
+
+#: inc/about/about.php:130 inc/about/about.php:166
+msgid "Deactivate"
+msgstr ""
+
+#: inc/about/about.php:69
+msgid "Demo Content"
+msgstr ""
+
+#: inc/about/about.php:71
+#, php-format
+msgid ""
+"Demo content is pro feature. To import sample demo content, %1$s plugin "
+"should be installed and activated. After plugin is activated, visit Import "
+"Demo Data menu under Appearance."
+msgstr ""
+
+#: inc/about/about.php:249
+msgid "Diffrent Style Blog"
+msgstr ""
+
+#: inc/about/about.php:318
+msgid "Dismiss the notice"
+msgstr ""
+
+#: inc/recomended-plugin.php:76
+msgid "Easy Share"
+msgstr ""
+
+#. %s: Name of current post. Only visible to screen readers
+#: inc/template-tags.php:104 template-parts/content-page.php:41
+#, php-format
+msgid "Edit <span class=\"screen-reader-text\">%s</span>"
+msgstr ""
+
+#: inc/recomended-plugin.php:71
+msgid "Elementor"
+msgstr ""
+
+#: inc/about/about.php:234
+msgid "Extra Drag and drop support"
+msgstr ""
+
+#: inc/about/about.php:254
+msgid "Flexible Home Page Design"
+msgstr ""
+
+#: inc/about/about.php:47
+msgid "Free Vs Pro"
+msgstr ""
+
+#: inc/customizer.php:373 inc/customizer.php:437
+msgid "Full width Container"
+msgstr ""
+
+#: inc/recomended-plugin.php:91
+msgid "Gallery Box"
+msgstr ""
+
+#. View link
+#: inc/about/about.php:189
+#, php-format
+msgid "Get %s"
+msgstr ""
+
+#: inc/about/about.php:44
+msgid "Getting Started"
+msgstr ""
+
+#: inc/about/about.php:116
+msgid ""
+"Got theme support question or found bug or got some feedbacks? Best place to "
+"ask your query is the dedicated Support forum for the theme."
+msgstr ""
+
+#: inc/customizer.php:409
+msgid "Grid Style"
+msgstr ""
+
+#: inc/customizer.php:211
+msgid "Header Facebook url"
+msgstr ""
+
+#: inc/customizer.php:281
+msgid "Header Instagram url"
+msgstr ""
+
+#: inc/customizer.php:239
+msgid "Header Linkedin url"
+msgstr ""
+
+#: inc/customizer.php:267
+msgid "Header Pinterest url"
+msgstr ""
+
+#: inc/customizer.php:225
+msgid "Header Twitter url"
+msgstr ""
+
+#: inc/customizer.php:253
+msgid "Header Youtube url"
+msgstr ""
+
+#: inc/customizer.php:455
+msgid "Hide All Pages"
+msgstr ""
+
+#: inc/customizer.php:454
+msgid "Hide Only Front Page"
+msgstr ""
+
+#: inc/customizer.php:82
+msgid "Hide Site Tagline?"
+msgstr ""
+
+#: inc/about/about.php:204
+msgid "Home slider"
+msgstr ""
+
+#. Author URI of the theme
+msgid "https://wpthemespace.com/"
+msgstr ""
+
+#. URI of the theme
+msgid "https://wpthemespace.com/product/affiliate-eye/"
+msgstr ""
+
+#: inc/about/about.php:128 inc/about/about.php:164
+msgid "Install and Activate"
+msgstr ""
+
+#: 404.php:23
+msgid ""
+"It looks like nothing was found at this location. Maybe try one of the links "
+"below or a search?"
+msgstr ""
+
+#: template-parts/content-none.php:45
+msgid ""
+"It seems we can&rsquo;t find what you&rsquo;re looking for. Perhaps "
+"searching can help."
+msgstr ""
+
+#: actions/header-actions.php:34
+msgid "Latest"
+msgstr ""
+
+#. %s: post title
+#: inc/template-tags.php:87
+#, php-format
+msgid "Leave a Comment<span class=\"screen-reader-text\"> on %s</span>"
+msgstr ""
+
+#: inc/customizer.php:392
+msgid "Left Sidebar"
+msgstr ""
+
+#. used between list items, there is a space after the comma
+#: inc/template-tags.php:74
+msgctxt "list item separator"
+msgid ", "
+msgstr ""
+
+#: inc/customizer.php:410
+msgid "List Style"
+msgstr ""
+
+#: inc/about/about.php:169
+msgid "Magical Posts Display"
+msgstr ""
+
+#: functions.php:57
+msgid "Main Menu"
+msgstr ""
+
+#: actions/header-actions.php:222
+msgid "Menu"
+msgstr ""
+
+#: inc/recomended-plugin.php:86
+msgid "MG Elementor"
+msgstr ""
+
+#: inc/about/about.php:198
+msgid "Mobile-Ready For All Devices"
+msgstr ""
+
+#: inc/about/about.php:222
+msgid "Multiple Header Layout"
+msgstr ""
+
+#: inc/about/about.php:276
+msgid ""
+"Multiple Option of pagination via customizer can be obtained on your site "
+"like Infinite scroll, Ajax Button On Click, Number as well as classical "
+"option are available."
+msgstr ""
+
+#: inc/about/about.php:244
+msgid "News/posts Carousel"
+msgstr ""
+
+#: single.php:41
+msgid "Next:"
+msgstr ""
+
+#: inc/about/about.php:288
+msgid "No Credit Footer Link"
+msgstr ""
+
+#: inc/customizer.php:393
+msgid "No Sidebar"
+msgstr ""
+
+#. Author of the theme
+msgid "Noor Alam"
+msgstr ""
+
+#: template-parts/content-none.php:15
+msgid "Nothing Found"
+msgstr ""
+
+#: inc/about/about.php:170
+msgid ""
+"Now you can add or update your site elements very easily by Magical Products "
+"Display. Supercharge your Elementor block with highly customizable Magical "
+"Blocks For WooCommerce."
+msgstr ""
+
+#: inc/about/about.php:71 inc/about/about.php:89
+msgid "One Click Demo Import"
+msgstr ""
+
+#: inc/about/about.php:228
+msgid "One Click Demo install"
+msgstr ""
+
+#. 1: title.
+#: comments.php:36
+#, php-format
+msgid "One thought on &ldquo;%1$s&rdquo;"
+msgstr ""
+
+#: 404.php:19
+msgid "Oops! That page can&rsquo;t be found."
+msgstr ""
+
+#: inc/customizer.php:430
+msgid "Page Container type"
+msgstr ""
+
+#: template-parts/content-page.php:27 template-parts/content.php:68
+msgid "Pages:"
+msgstr ""
+
+#. %s: post author.
+#: inc/template-tags.php:49
+#, php-format
+msgctxt "post author"
+msgid "by %s"
+msgstr ""
+
+#. %s: post date.
+#: inc/template-tags.php:32
+#, php-format
+msgctxt "post date"
+msgid "Posted on %s"
+msgstr ""
+
+#. 1: list of categories.
+#: inc/template-tags.php:70
+#, php-format
+msgid "Posted in: %1$s"
+msgstr ""
+
+#: inc/about/about.php:282
+msgid "Premium Support and Assistance"
+msgstr ""
+
+#: single.php:40
+msgid "Previous:"
+msgstr ""
+
+#: inc/about/about.php:259
+msgid "Pro Service Section"
+msgstr ""
+
+#: template-parts/content-list.php:38
+msgid "READ MORE"
+msgstr ""
+
+#. 1: link to WP admin new post page.
+#: template-parts/content-none.php:25
+#, php-format
+msgid ""
+"Ready to publish your first post? <a href=\"%1$s\">Get started here</a>."
+msgstr ""
+
+#: inc/about/about.php:45
+msgid "Recommended Actions"
+msgstr ""
+
+#: inc/customizer.php:386
+msgid "Right and Left sidebar only show when sidebar widget is available. "
+msgstr ""
+
+#: inc/customizer.php:391
+msgid "Right Sidebar"
+msgstr ""
+
+#. %s: search query.
+#: search.php:40
+#, php-format
+msgid "Search Results for: %s"
+msgstr ""
+
+#: inc/customizer.php:385
+msgid "Select Blog Layout"
+msgstr ""
+
+#: inc/customizer.php:404
+msgid "Select Blog Style"
+msgstr ""
+
+#: inc/about/about.php:96
+msgid "Set Widgets"
+msgstr ""
+
+#: inc/about/about.php:98
+msgid "Set widgets in your sidebar, Offcanvas as well as footer."
+msgstr ""
+
+#: inc/customizer.php:453
+msgid "Show all pages"
+msgstr ""
+
+#: inc/customizer.php:109
+msgid "Show Header Area Top?"
+msgstr ""
+
+#: inc/customizer.php:165
+msgid "Show Header Middle Logo?"
+msgstr ""
+
+#: inc/customizer.php:152
+msgid "Show Header Middle?"
+msgstr ""
+
+#: inc/customizer.php:180
+msgid "Show Header Search?"
+msgstr ""
+
+#: inc/customizer.php:195
+msgid "Show Header Social?"
+msgstr ""
+
+#: inc/customizer.php:123
+msgid "Show Latest News Ticker?"
+msgstr ""
+
+#: inc/customizer.php:326
+msgid "Show Main Menu?"
+msgstr ""
+
+#: inc/customizer.php:311
+msgid "Show Menubar Logo?"
+msgstr ""
+
+#: inc/customizer.php:341
+msgid "Show Menubar Search Icon?"
+msgstr ""
+
+#: inc/customizer.php:297
+msgid "Show Menubar Section?"
+msgstr ""
+
+#: inc/customizer.php:448
+msgid "Show Page header"
+msgstr ""
+
+#: inc/about/about.php:87
+msgid "Show Video"
+msgstr ""
+
+#: inc/about/about.php:90
+msgid "Show video"
+msgstr ""
+
+#: functions.php:142
+msgid "Sidebar"
+msgstr ""
+
+#: header.php:29
+msgid "Skip to content"
+msgstr ""
+
+#: template-parts/content-none.php:38
+msgid ""
+"Sorry, but nothing matched your search terms. Please try again with some "
+"different keywords."
+msgstr ""
+
+#: inc/customizer.php:372 inc/customizer.php:436
+msgid "Standard Container"
+msgstr ""
+
+#. 1: list of tags.
+#: inc/template-tags.php:77
+#, php-format
+msgid "Tagged: %1$s"
+msgstr ""
+
+#: inc/about/about.php:79
+msgid "Theme Options"
+msgstr ""
+
+#: inc/about/about.php:105
+msgid "Theme Preview"
+msgstr ""
+
+#: inc/about/about.php:125
+msgid ""
+"Theme supports some helpful WordPress plugins to enhance your site. But, "
+"please enable only those plugins which you need in your site. For example, "
+"enable WooCommerce only if you are using e-commerce."
+msgstr ""
+
+#: inc/about/about.php:81
+msgid ""
+"Theme uses Customizer API for theme options. Using the Customizer you can "
+"easily customize different aspects of the theme."
+msgstr ""
+
+#: inc/about/about.php:53 inc/about/about.php:175
+msgid "UPGRADE Affiliate Eye PRO"
+msgstr ""
+
+#: inc/info/class-customize.php:83
+msgid "Upgrade Affiliate Eye Pro"
+msgstr ""
+
+#: inc/about/about.php:72
+msgid "UPGRADE For  Demo Content"
+msgstr ""
+
+#: inc/about/about.php:318
+msgid "Upgrade Pro"
+msgstr ""
+
+#: inc/about/about.php:46
+msgid "Useful Plugins"
+msgstr ""
+
+#: inc/about/about.php:127
+msgid "Version: "
+msgstr ""
+
+#: inc/about/about.php:108
+msgid "View Demo"
+msgstr ""
+
+#: inc/about/about.php:283
+msgid ""
+"We offer ongoing customer support to help you get things done in due time. "
+"This way, you save energy and time, and focus on what brings you happiness. "
+"We know our products inside-out and we can lend a hand to help you save "
+"resources of all kinds."
+msgstr ""
+
+#. Main welcome title
+#: inc/about/about.php:37
+#, php-format
+msgid "Welcome to %s! - Version "
+msgstr ""
+
+#: inc/about/about.php:210
+msgid "Widgetized Sidebars To Keep Attention"
+msgstr ""
+
+#: actions/header-actions.php:196
+msgid "Wp Theme Space"
+msgstr ""
+
+#: inc/about/about.php:107
+msgid ""
+"You can check out the theme demos for reference to find out what you can "
+"achieve using the theme and how it can be customized. Theme demo only work "
+"in pro theme"
+msgstr ""
+
+#: inc/about/about.php:289
+msgid ""
+"You can easily remove the Theme: Affiliate Eye by Affiliate Eye copyright "
+"from the footer area and make the theme yours from start to finish."
+msgstr ""
+
+#: inc/about/about.php:217 inc/about/about.php:229
+msgid ""
+"You can import demo site only one click so you can setup your site like demo "
+"very easily."
+msgstr ""
+
+#: inc/customizer.php:431
+msgid "You can set standard container or full width container for page. "
+msgstr ""
+
+#: inc/customizer.php:367
+msgid "You can set standard container or full width container. "
+msgstr ""
+
+#: inc/about/about.php:89
+msgid "You may show Affiliate Eye short video for better understanding"
+msgstr ""
+
+#: inc/about/about.php:176
+msgid ""
+"You will get more frequent updates and quicker support with the Pro version."
+msgstr ""

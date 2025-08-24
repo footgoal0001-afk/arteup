@@ -1,0 +1,62 @@
+
+---Downloaded files---
+The import files for: Second demo were successfully downloaded!
+Initial max execution time = 1200
+Files info:
+Site URL = http://qa.arteup.local
+Data file = /Users/admin/LOCAL/arteup/app/public/wp-content/uploads/sites/2/2025/08/demo-content-import-file_2025-08-24__02-47-35.xml
+Widget file = /Users/admin/LOCAL/arteup/app/public/wp-content/uploads/sites/2/2025/08/demo-widgets-import-file_2025-08-24__02-47-35.json
+Customizer file = not defined!
+Redux files:
+not defined!
+
+---pt-ocdi/before_widgets_import---
+
+
+---Importing widgets---
+Sidebar : 
+
+WPQA - Buttons - Ask question - Imported
+WPQA - Stats - No Title - Imported
+WPQA - Tabs - Tabs - Imported
+WPQA - Related Questions or Posts - Related Questions - Imported
+WPQA - Activities log - Recent Activities - Imported
+WPQA - Users - Top Members - Imported
+Tag Cloud - Trending Tags - Imported
+
+Widgets : 
+
+widget_counter - Social Statistics - Site does not support widget
+WPQA - Login - Login - Imported
+WPQA - Notifications - Notifications - Imported
+Discy - Facebook - Facebook - Imported
+WPQA - Signup - Signup - Imported
+WPQA - Stats - Stats - Imported
+Discy - Subscribe - Subscribe - Imported
+twitter-widget - Latest Tweets - Site does not support widget
+Discy - Video - Video - Imported
+
+First footer widget area : 
+
+Discy - About - empty - Imported
+
+Second footer widget area : 
+
+Navigation Menu - About Us - Imported
+
+Third footer widget area : 
+
+Navigation Menu - Legal Stuff - Imported
+
+Fourth footer widget area : 
+
+Navigation Menu - Help - Imported
+
+Fifth footer widget area : 
+
+Discy - Social media - Follow - Imported
+
+
+
+---pt-ocdi/after_import---
+

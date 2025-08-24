@@ -1,0 +1,57 @@
+<wpml-config>
+ <custom-types>
+    <custom-type translate="1">wpkites_portfolio</custom-type>
+  </custom-types>
+  <admin-texts>
+    <key name="current_theme"/>
+    <key name="theme_mods_wpkites">
+      <key name="0"/>
+      <key name="nav_menu_locations"/>
+      <key name="after_menu_btn_txt"/>
+      <key name="after_menu_btn_link"/>
+      <key name="after_menu_html"/>
+      <key name="custom_logo"/>
+      <key name="header_textcolor"/>
+      <key name="custom_css_post_id"/>
+      <key name="wpkites_blog_button_title"/>
+      <key name="wpkites_related_post_title"/>
+      <key name="advance_footer_bar_section"/>
+      <key name="footer_copyright"/>
+      <key name="footer_bar_sec2"/>
+      <key name="footer_copyright_2"/>
+      <key name="wpkites_plus_scroll_icon_class"/>
+      <key name="slide_variation"/>
+      <key name="slide_video_url"/>
+      <key name="wpkites_plus_slider_content"/>
+      <key name="home_cta1_title"/>
+      <key name="home_cta1_btn_text"/>
+      <key name="home_cta1_btn_link"/>
+      <key name="home_cta1_btn_link_target"/>
+      <key name="home_service_section_title"/>
+      <key name="home_service_section_discription"/>
+      <key name="wpkites_service_content"/>
+      <key name="wpkites_team_content"/>
+      <key name="wpkites_funfact_content"/>
+      <key name="wpkites_testimonial_content"/>
+      <key name="wpkites_clients_content"/>
+      <key name="wpkites_plus_contact_content"/>
+      <key name="wpkites_social_links"/>
+      <key name="home_portfolio_section_title"/>
+      <key name="home_portfolio_section_subtitle"/>
+      <key name="home_portfolio_numbers_options"/>
+      <key name="home_cta2_title"/>
+      <key name="home_cta2_desc"/>
+      <key name="home_cta2_btn1_link"/>
+      <key name="about_section_content"/>
+      <key name="home_team_section_title"/>
+      <key name="home_testimonial_section_title"/>
+      <key name="home_testimonial_section_discription"/>
+      <key name="home_news_section_title"/>
+      <key name="home_news_section_discription"/>
+      <key name="home_news_button_title"/>
+      <key name="home_shop_section_discription"/>
+      <key name="home_shop_section_title"/>
+      <key name="home_team_section_discription"/>
+    </key>
+  </admin-texts>
+</wpml-config>

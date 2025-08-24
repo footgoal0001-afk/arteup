@@ -1,0 +1,97 @@
+.sliderbox h1, .sliderbox p, .featured-box p, .featured-box h2,.service-box h3, .service-box h4,.service-box p,
+.sliderbox .block-editor-rich-text__editable.wp-block-button__link, .wp-block{
+  font-family: 'Montserrat', sans-serif !important;
+  margin-top: 5px;
+  margin-bottom: 5px;
+}
+.sliderbox h1, .service-box h4{
+  font-weight: 700 !important;
+  margin-top: 5px;
+  margin-bottom: 5px;
+}
+.wp-block{
+  margin-top: 0px;
+  margin-bottom: 0px;
+}
+.sliderbox {
+  min-height: 600px;
+}
+/*slider css*/
+.sliderbox .block-editor-rich-text__editable.wp-block-button__link{
+  padding: 10px;
+  font-weight: bold;
+  font-size: 12px;
+  border-radius: 0;
+}
+.sliderbox .block-editor-rich-text__editable.wp-block-button__link:hover{
+  background: #fff !important;
+  color: #f75e61 !important;
+}
+.sliderbox h1 {
+  color: #fff !important;
+}
+.sliderbox p {
+  color: #fff !important;
+}
+.sliderbox h1:after{
+  content: "";
+  border-bottom: 2px solid #f75e61;
+  width: 40%;
+  display: block;
+  margin-top: 5px;
+}
+.sliderbox .wp-block-button .wp-block-button__link{
+  color: #fff !important
+  border:2px solid #f75e61 !important;
+}
+.sliderbox .wp-block-cover{
+  opacity: 0.9 !important;
+}
+.sliderbox .block-editor-block-list__block, .service-box .block-editor-block-list__block{
+  margin-top: 10px !important;
+  margin-bottom: 10px !important
+}
+.featured-box .block-editor-block-list__block{
+  margin-top: 2px !important;
+  margin-bottom: 2px !important
+}
+/*featured section*/
+.featured-box{
+  margin-bottom: 0 !important;
+  margin-top: 0 !important;
+}
+.feature-content img{
+  width: auto !important;
+}
+.feature-content h2, .feature-content p{
+  color: #fff !important;
+}
+.featured-box p{
+  line-height: 1.8 !important;
+}
+.featured-box h2:after{
+  content: "";
+  border-bottom: 2px solid #fff;
+  width: 40%;
+  display: block;
+}
+.service-box h3:after, .service-box h4:after{
+  content: "";
+  border-bottom: 2px solid #f75e61;
+  width: 5%;
+  display: block;
+  text-align: center;
+  margin: 0 auto;
+}
+.service-box h4:after{
+  width: 15% !important;
+}
+.services-box h4{
+  font-weight: bold;
+}
+.featured-box {
+  background: #f75e61;
+  position: relative !important;
+  margin-top: -126px !important;
+  padding: 15px;
+}
