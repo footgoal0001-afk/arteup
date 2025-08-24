@@ -1,0 +1,34 @@
+# Игнорируем ядро WordPress
+app/public/wp-admin/
+app/public/wp-includes/
+app/public/wp-content/plugins/hello.php
+
+# Игнорируем стандартные темы WordPress
+app/public/wp-content/themes/twenty*/
+!app/public/wp-content/themes/ВАША_ТЕМА/
+
+# Игнорируем загруженные медиа (опционально, если не нужно хранить файлы из /uploads)
+app/public/wp-content/uploads/
+
+# Игнорируем файлы конфигурации окружения LocalWP (генерируются автоматически)
+conf/
+logs/
+app/sql/
+
+# Игнорируем системные файлы и бэкапы
+*.log
+*.tmp
+*.zip
+*.tar
+*.tar.gz
+*.sql
+
+# Игнорируем IDE и системные файлы
+.vscode/
+.idea/
+.DS_Store
+Thumbs.db
+
+# Игнорируем composer/npm кэш, node_modules, vendor
+node_modules/
+vendor/
