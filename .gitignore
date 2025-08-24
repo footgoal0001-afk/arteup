@@ -1,34 +1,62 @@
-# Игнорируем ядро WordPress
+# ==========================
+# WordPress (LocalWP)
+# ==========================
+
+# Ядро WordPress (не храним в Git)
 app/public/wp-admin/
 app/public/wp-includes/
-app/public/wp-content/plugins/hello.php
 
-# Игнорируем стандартные темы WordPress
+# Стандартные темы и плагины
 app/public/wp-content/themes/twenty*/
-!app/public/wp-content/themes/ВАША_ТЕМА/
+app/public/wp-content/plugins/hello.php
+app/public/wp-content/plugins/akismet/
 
-# Игнорируем загруженные медиа (опционально, если не нужно хранить файлы из /uploads)
+# Загрузки (опционально)
 app/public/wp-content/uploads/
 
-# Игнорируем файлы конфигурации окружения LocalWP (генерируются автоматически)
-conf/
-logs/
+# SQL-дампы LocalWP
 app/sql/
 
-# Игнорируем системные файлы и бэкапы
-*.log
-*.tmp
-*.zip
-*.tar
-*.tar.gz
-*.sql
+# Конфиги окружения LocalWP
+conf/
+logs/
 
-# Игнорируем IDE и системные файлы
+# ==========================
+# PHP / Xdebug
+# ==========================
+*.log
+*.cache
+*.tmp
+*.sock
+*.pid
+
+# ==========================
+# Node.js / Frontend
+# ==========================
+node_modules/
+npm-debug.log*
+yarn-debug.log*
+yarn-error.log*
+package-lock.json
+
+# ==========================
+# Composer (PHP-пакеты)
+# ==========================
+vendor/
+composer.lock
+
+# ==========================
+# IDE / OS Files
+# ==========================
 .vscode/
 .idea/
 .DS_Store
 Thumbs.db
 
-# Игнорируем composer/npm кэш, node_modules, vendor
-node_modules/
-vendor/
+# ==========================
+# Misc
+# ==========================
+*.zip
+*.tar
+*.tar.gz
+*.sql
