@@ -1,0 +1,22 @@
+{
+  "name": "Nano OffBeat Dance Trainer",
+  "short_name": "DanceTrainer",
+  "description": "Интерактивный тренер по Cha-Cha и Rumba",
+  "theme_color": "#0f172a",
+  "background_color": "#0f172a",
+  "display": "standalone",
+  "start_url": "/",
+  "lang": "ru-RU",
+  "icons": [
+    {
+      "src": "icon-192.png",
+      "sizes": "192x192",
+      "type": "image/png"
+    },
+    {
+      "src": "icon-512.png",
+      "sizes": "512x512",
+      "type": "image/png"
+    }
+  ]
+}

@@ -1,0 +1,5 @@
+export * from './Home'
+export * from './Training'
+export * from './Progress'
+export * from './Exercises'
+export * from './Settings'
